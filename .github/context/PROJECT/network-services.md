@@ -54,6 +54,8 @@ below. Database data remain intact.
 
 ## Boot Recovery
 
+For the current unit behavior, see [service readiness checks](#service-readiness-checks).
+
 **Observed reboot failure, 2026-09-10 22:07 PDT.** Docker was not yet active at
 user login, so EasyLlama and `hindsight-db.service` failed their immediate
 `ExecStartPre` checks. Each recovered after one restart. Their ordered `Requires`
@@ -128,6 +130,32 @@ PostgreSQL stayed untouched. Router/EasyLlama helper receipts were refreshed.
 isolated rehearsal and mock results do not prove corrected full-host boot
 recovery. Images, keys, authentication, policy, native daemons and persistent
 data are preserved.
+
+### Service Readiness Checks
+
+`9router.service`, `hindsight-db.service`, and `hindsight.service` each run
+an `ExecStartPost` check before systemd marks the unit active. 9router verifies
+authenticated discovery of `qwen-combo` and `qwen3-chat/qwen3-embeddings`.
+PostgreSQL must accept TCP connections on the same loopback listener Hindsight
+uses. Hindsight checks the authenticated API and verifies that anonymous API
+and dashboard data requests return HTTP 401.
+
+Each unit allows up to 180 seconds for prerequisites and 180 seconds for the
+post-start check, within a 390-second systemd start timeout. The units keep
+their `Wants`, `After`, and `PartOf` relationships, so Hindsight starts after
+both dependencies are ready and follows an explicit restart of either one.
+
+On 2026-12-09 (PST), a coordinated restart of 9router and PostgreSQL also
+restarted Hindsight through `PartOf`. All three became active with zero
+automatic retries. Hindsight reached active after both dependencies. The
+container images and PostgreSQL storage were unchanged, and EasyLlama was not
+restarted. A Qwen embedding through 9router, PostgreSQL SQL, the Hindsight
+shared-bank CLI, and private HTTPS dashboard authentication passed. This was
+a service restart, not a host reboot.
+
+The host's one-time `hindsight-reimport.service` is disabled after verifying
+all 1,619 batches were accepted. Its unit and receipts are retained. Acceptance
+does not establish that background processing finished.
 
 ## EasyLlama Snapshot
 

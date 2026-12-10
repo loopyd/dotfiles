@@ -258,6 +258,8 @@ The helper verifies recipe, receipt and image identity without changing services
 
 With activation enabled, it enables/starts Docker, pulls only the missing digest-pinned database image, reloads/enables user units and starts the database before the app. Install leaves active units running; update restarts only the app, without restarting the database. `--no-start` builds/stages with Docker already available and makes no service changes, including reload or enable. `check` and `--dry-run` are read-only. Routine lifecycle actions never reset a bank, delete database or volume data, rotate credentials or enable lingering.
 
+Use separately named app and database containers for an upgrade rehearsal. When the rehearsal ends, even if a check fails, save any logs you need. Stop and remove both rehearsal containers by name before cleaning up their scratch files. Verify both containers are gone. Keep the verified database backup and leave the live containers running.
+
 The CLI checksums come from the official [Hindsight v1.3.1 release](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1). Review new checksums when changing the CLI version. The app recipe pins the upstream v1.3.1 source commit, and the database image is pinned separately.
 
 ### User toolchains and versionless packages

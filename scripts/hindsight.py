@@ -10,14 +10,12 @@ import re
 import subprocess
 import sys
 import tempfile
-import time
 import tomllib
-import urllib.error
-import urllib.request
 
 sys.dont_write_bytecode = True
 
 from dotfiles import beneath, materialize
+from readiness import wait
 from snapshot import private_write
 
 
@@ -292,26 +290,9 @@ def preflight():
 
 
 def health():
-    _home, key = configuration()
-    checks = [('http://127.0.0.1:8888/v1/default/banks', key, 200), ('http://127.0.0.1:8888/v1/default/banks', None, 401), ('http://127.0.0.1:9999/api/list', None, 401)]
-    for attempt in range(60):
-        healthy = True
-        for url, token, expected in checks:
-            headers = {'Authorization': 'Bearer ' + token} if token else {}
-            try:
-                with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=3) as response:
-                    status = response.status
-            except urllib.error.HTTPError as error:
-                status = error.code
-            except (OSError, urllib.error.URLError):
-                status = None
-            healthy = healthy and status == expected
-        if healthy:
-            print('Authenticated API is ready; anonymous API and dashboard data requests are rejected')
-            return
-        if attempt < 59:
-            time.sleep(2)
-    raise ValueError('Hindsight did not become healthy/authenticated; inspect user service logs (no credentials printed)')
+    configuration()
+    wait('hindsight-api', 120)
+    print('Authenticated API is ready; anonymous API and dashboard data requests are rejected')
 
 
 def wire_pi():

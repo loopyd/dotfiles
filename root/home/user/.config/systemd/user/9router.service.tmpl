@@ -11,11 +11,12 @@ ExecStartPre=/usr/bin/python3 %h/.local/lib/dotfiles/readiness.py wait router
 ExecStartPre=/usr/bin/python3 %h/.local/lib/dotfiles/router.py preflight
 ExecStartPre=/usr/bin/python3 %h/.local/lib/dotfiles/router.py stage
 ExecStart=/usr/bin/docker start --attach 9router
-ExecStop=-/usr/bin/docker stop --time 60 9router
+ExecStartPost=/usr/bin/python3 %h/.local/lib/dotfiles/readiness.py wait router-api
+ExecStop=-/usr/bin/docker stop --timeout 60 9router
 SuccessExitStatus=130 137 143
 Restart=always
 RestartSec=15
-TimeoutStartSec=210
+TimeoutStartSec=390
 TimeoutStopSec=90
 
 [Install]
