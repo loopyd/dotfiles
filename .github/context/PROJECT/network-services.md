@@ -1328,6 +1328,34 @@ private recovery snapshots are at `~/.local/share/easyllama/backups/profile-2026
 Three configuration templates and manifest hashes changed. Checks: renderer **864 files/
 7 links/no missing values**, secrets guard **945 files/zero findings**.
 
+## Hindsight v1.3.1 Upgrade
+
+The app and CLI are pinned to [Hindsight v1.3.1](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1).
+The app uses upstream commit `931ace5ed911be6e988ed388f115823eb25109f6`
+and verified local image ID
+`sha256:4333418195bbc2d86a07de2746ba0b0f5c3daeaf3ac34915416df3cf2d58fa5f`.
+The coding-agent runtime remains on 0.9.1, with one `shared` bank. The app
+recipe keeps local ML dependencies without preloading models.
+
+Before cutover, a checksum-verified production PostgreSQL dump was restored
+to a separate loopback instance. The new image applied all 23 migrations from
+`e2f4a6c8b0d1` to `d4f8b2e6a1c9`. The snapshot contained 394,128 shared-bank
+memories before and after schema migration, with 1,024-dimensional embeddings.
+On that snapshot, recall returned existing memories, and a synthetic document
+was retained and recalled through the configured model clients. The test
+document was never submitted to production.
+The unused official 0.9.2 image and unused Docker build cache were pruned.
+No new Docker image rollback archive was made. The tested database dump and
+its checksum are stored privately outside this repository.
+
+Production verification on 2026-12-09 (PST) found the same 394,050 shared-bank
+memories immediately before and after cutover, with vector width 1,024. The
+PostgreSQL and 9router containers kept their image IDs and start times. Live
+recall returned five matches, and the v1.3.1 CLI and Codex MCP could read the
+shared bank and its pages. The API and both dashboard routes reject anonymous
+data requests with HTTP 401. Authenticated dashboard requests passed on loopback
+and over private tailnet HTTPS. Background ingestion was still in progress.
+
 ## Hindsight 0.6B Migration
 
 Unmodified source and 0.6B CPU embeddings replace the historical 8B requirements.

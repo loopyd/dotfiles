@@ -244,21 +244,21 @@ python3 scripts/dotfiles.py install --values ~/.config/dotfiles/values.json
 
 Alternatively, use `./bootstrap.sh install --with-dotfiles --with-hindsight` with your private `--dotfiles-values` path. Hindsight is opt-in; when requested, bootstrap installs Docker even with `--no-gpu` or the minimal profile. The local stack selects EasyLlama, 9router and their Docker/NVIDIA prerequisites in order. Add `--with-user-tools` to restore Node/npm and your other user tools before Hindsight. A newly granted Docker group membership requires a fresh login before the Hindsight installer can proceed.
 
-The installer verifies SHA256-pinned official CLI 0.9.2 binaries for Linux amd64 or arm64. It stages the official coding-agent 0.8.2 runtime via npm when missing or older; a newer compatible installed runtime is retained, preserving automatic updates. The captured Codex hooks, MCP configuration and skills are restored by the renderer, not rewritten by the runtime-only updater. No Codex session is launched.
+The installer verifies the official CLI 1.3.1 binary for Linux amd64 or arm64 against its SHA-256 pin. It installs the official coding-agent runtime 0.9.1 from npm if the runtime is missing or older. Newer compatible versions stay installed. The renderer restores the captured Codex hooks, MCP configuration, and skills. The runtime updater leaves that wiring alone and does not launch Codex.
 
 Pi loads the managed `~/.local/lib/dotfiles/hindsight-pi.mjs` adapter. It lets standalone Pi start custom-message runs without a `prompt` field while preserving Hindsight injection. The installer reapplies this wiring after upstream Pi registration. Restart Pi after installation to load the adapter.
 
 The `root/home/user/.config/hindsight/build.json` recipe builds or reuses unmodified pinned source. After rendering transferred private values, install builds if the local image is absent, then updates private `HINDSIGHT_IMAGE` and Compose to the resulting immutable ID. Source pinning is not bit-reproducible because upstream base images and OS dependencies float. Existing-build adoption requires recipe attestation. Preserve user data/backups, the exact-image archive and matching build receipt `~/.local/state/dotfiles/hindsight-build.json`, plus component lifecycle receipt `~/.local/state/dotfiles/lifecycle/hindsight.json`; these are separate from the configuration snapshot. With Docker available, transferred private values rendered, archive checksum verified and matching receipt restored, recover the image with:
 
 ```bash
-python3 scripts/hindsight.py build-image --archive ~/.local/share/hindsight/images/hindsight-48b62ee08170.tar
+python3 scripts/hindsight.py build-image --archive /path/to/verified-hindsight-image.tar
 ```
 
 The helper verifies recipe, receipt and image identity without changing services; database/user-data recovery and activation are separate.
 
 With activation enabled, it enables/starts Docker, pulls only the missing digest-pinned database image, reloads/enables user units and starts the database before the app. Install leaves active units running; update restarts only the app, without restarting the database. `--no-start` builds/stages with Docker already available and makes no service changes, including reload or enable. `check` and `--dry-run` are read-only. Routine lifecycle actions never reset a bank, delete database or volume data, rotate credentials or enable lingering.
 
-The CLI checksum pins come from the official [Hindsight v0.9.2 release](https://github.com/vectorize-io/hindsight/releases/tag/v0.9.2). Changing the CLI version requires reviewing new checksums; app source/recipe pins and database image digests remain explicit reviewed changes.
+The CLI checksums come from the official [Hindsight v1.3.1 release](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1). Review new checksums when changing the CLI version. The app recipe pins the upstream v1.3.1 source commit, and the database image is pinned separately.
 
 ### User toolchains and versionless packages
 
