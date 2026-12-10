@@ -1527,6 +1527,33 @@ digest for pinned builds, are recorded in `~/.local/state/9router/build.json`. T
 the previous `9router:<tag>` image and private backups; stop the gateway before
 any database recovery, never overwrite a live database.
 
+### Router update to v0.5.131 (2026-12-09)
+
+Dotfiles pins the fork merge `c0ad53550ffaeaa108e9193f035ba5bbc3eb650d`.
+The merge keeps PR #4396's function-tool strict behavior and uses upstream's
+shared billing-header helper. Two downloads of the published fork archive
+matched the SHA-256 in `scripts/router-build.json`. The upstream Dockerfile is
+unchanged since v0.5.112, so the vendored recipe keeps the same build steps.
+
+All 113 focused fork tests and 20 dotfiles tests passed. The broader suite
+reported the same 50 failed tests and three suite load errors on the fork and
+on clean upstream v0.5.131 in this test environment. The Docker image built
+successfully. A fresh container with no network access passed `/api/health`
+and resolved `wreq-js`, `playwright-core`, and the SQL.js WASM file.
+
+The exact deployment image passed rehearsal against a private database copy on
+loopback port `20129`. After the restart, the managed container and build receipt
+matched image `sha256:955507fee6820d74f0d6e9aaa544d2ee0152d70157e5f41d5ca952481c199b73`.
+Docker health, the private HTTPS dashboard login, discovery of 106 models, Qwen
+chat, and 1,024-dimensional Qwen embeddings passed. Anonymous chat and embedding
+requests returned HTTP 401. Hindsight returned to active and passed its
+authenticated health check.
+
+SQLite integrity passed before and after the restart, with the same schema.
+The verified backup, previous build receipt, and logs are private under
+`~/.local/state/9router/update-v0.5.131/`. The previous image remains under
+`9router:rollback-pre-v0.5.131`. The disposable rehearsal copy was removed.
+
 ### Router update to v0.5.112 (2026-11-06)
 
 Merged upstream `v0.5.112` into `loopyd/9router-custom` at
