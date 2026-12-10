@@ -16,6 +16,13 @@ def decode_tables(document):
         raise ValueError('Unsupported router export format')
     if set(tables) != {'settings', 'providerNodes', 'providerConnections', 'combos', 'apiKeys', 'proxyPools'}:
         raise ValueError('Unexpected router tables')
+    for name, models in document.get('combo_models', {}).items():
+        if not isinstance(models, list) or not models or not all(isinstance(model, str) and model for model in models):
+            raise ValueError('Expected nonempty router model IDs')
+        matching = [row for row in tables['combos'] if row['name'] == name]
+        if len(matching) != 1:
+            raise ValueError('Router override requires exactly one captured combo')
+        matching[0]['models'] = json.dumps(models)
     return tables
 
 

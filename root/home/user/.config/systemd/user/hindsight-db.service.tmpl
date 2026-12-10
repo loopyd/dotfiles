@@ -1,6 +1,7 @@
 [Unit]
 Description=Hindsight persistent VectorChord PostgreSQL database (Docker)
 Documentation=https://docs.vectorchord.ai/
+After=easyllama.service
 ConditionPathIsDirectory=%h/.local/share/hindsight/postgres
 
 [Service]

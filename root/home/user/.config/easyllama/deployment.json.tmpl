@@ -1,50 +1,50 @@
 {
   "format": 1,
-  "captured_at": "2026-10-02T18:53:25.421301+00:00",
+  "captured_at": "2026-12-10T20:49:13.998213+00:00",
   "source": "https://github.com/loopyd/easyllama",
-  "source_commit": "16f19f98719c5e7bc7b7bdd01bab9d1b8bd233f3",
-  "source_version": "0.6.3",
-  "mode": "bonsai",
+  "source_commit": "107a802628a9e22ed02e01ac13e91921c721cd68",
+  "source_version": "0.6.4",
+  "mode": "qwen",
   "chat_slots": 1,
-  "context_tokens": 262144,
-  "draft_type": "draft-dflash",
-  "draft_depth": 7,
+  "context_tokens": 1048576,
+  "draft_type": "mtp",
+  "draft_depth": 8,
   "containers": [
     {
       "name": "easyllama-server-swap",
-      "image_id": "sha256:6606262fd2de5cbcca510b2d9ff688f4d0ed6bbc39836b92dc119a31ef724082",
+      "image_id": "sha256:85f9a6338e00eee146803e1fe6e154bbc764a82996233c115d16226b4310d3ab",
       "image_tag": "easyllama:cuda13-llamaswap",
-      "network_mode": "easyllama-bonsai",
+      "network_mode": "easyllama-qwen",
       "memory_bytes": 8589934592,
       "memory_swap_bytes": 12884901888,
       "nano_cpus": 2000000000,
       "shm_bytes": 67108864
     },
     {
-      "name": "easyllama-bonsai-llamacpp-bonsai-chat",
-      "image_id": "sha256:18d312619186aee90d2632b3757811d517a4cf5f0c8421645f72c6210132c117",
-      "image_tag": "easyllama:cuda13-bonsai-llamacpp",
-      "network_mode": "easyllama-bonsai",
+      "name": "easyllama-qwen-llamacpp-qwen3-chat",
+      "image_id": "sha256:6a737e00af310fbeba78feb9015b08fb11d5d751fd19b0bdd717f14ee203e252",
+      "image_tag": "easyllama:cuda13-qwen-llamacpp",
+      "network_mode": "easyllama-qwen",
       "memory_bytes": 67108864000,
       "memory_swap_bytes": 101468602368,
       "nano_cpus": 24000000000,
       "shm_bytes": 67108864
     },
     {
-      "name": "easyllama-bonsai-llamacpp-qwen3-embeddings",
-      "image_id": "sha256:18d312619186aee90d2632b3757811d517a4cf5f0c8421645f72c6210132c117",
-      "image_tag": "easyllama:cuda13-bonsai-llamacpp",
-      "network_mode": "easyllama-bonsai",
+      "name": "easyllama-qwen-llamacpp-qwen3-embeddings",
+      "image_id": "sha256:6a737e00af310fbeba78feb9015b08fb11d5d751fd19b0bdd717f14ee203e252",
+      "image_tag": "easyllama:cuda13-qwen-llamacpp",
+      "network_mode": "easyllama-qwen",
       "memory_bytes": 67108864000,
       "memory_swap_bytes": 101468602368,
       "nano_cpus": 24000000000,
       "shm_bytes": 67108864
     },
     {
-      "name": "easyllama-bonsai-llamacpp-qwen3-reranker",
-      "image_id": "sha256:18d312619186aee90d2632b3757811d517a4cf5f0c8421645f72c6210132c117",
-      "image_tag": "easyllama:cuda13-bonsai-llamacpp",
-      "network_mode": "easyllama-bonsai",
+      "name": "easyllama-qwen-llamacpp-qwen3-reranker",
+      "image_id": "sha256:6a737e00af310fbeba78feb9015b08fb11d5d751fd19b0bdd717f14ee203e252",
+      "image_tag": "easyllama:cuda13-qwen-llamacpp",
+      "network_mode": "easyllama-qwen",
       "memory_bytes": 67108864000,
       "memory_swap_bytes": 101468602368,
       "nano_cpus": 24000000000,
@@ -54,7 +54,7 @@
   "files": [
     {
       "path": "config.json",
-      "template_sha256": "8c4931a58bc694d1e57534b0dc8f94a0f47a6ba9fde4532d83b97fb179fc54db"
+      "template_sha256": "4f21241005d63d4c2785bc20b2197031322a0bdee6fda7b3b388bdf9d81094d8"
     },
     {
       "path": "config/config.bonsai.yml",
@@ -74,7 +74,7 @@
     },
     {
       "path": "config/config.qwen.yml",
-      "template_sha256": "f83a4e70006996f877564ee8dc9274db2122eacdd4cb7101ee75d5a70b1544dc"
+      "template_sha256": "bb0d213e4388385d96c5406816d4719becf958fe98c59b3228c0e943f0ebce73"
     },
     {
       "path": "config/config.spiritbuun.yml",
@@ -110,7 +110,7 @@
     },
     {
       "path": "config/config.qwen.yml.example",
-      "template_sha256": "f83a4e70006996f877564ee8dc9274db2122eacdd4cb7101ee75d5a70b1544dc"
+      "template_sha256": "bb0d213e4388385d96c5406816d4719becf958fe98c59b3228c0e943f0ebce73"
     },
     {
       "path": "config/config.spiritbuun.yml.example",
@@ -136,5 +136,8 @@
       "path": "chat_template/qwen3.8.jinja",
       "template_sha256": "12827f24b742ea4e80cdc12dbcf9622227056b9f797252a3149263d4f9aaadce"
     }
-  ]
+  ],
+  "chat_model": "Qwen4-35B-A3B Heretic NVFP4",
+  "chat_id": "qwen3-chat",
+  "chat_backend": "Basalt v0.7.2"
 }

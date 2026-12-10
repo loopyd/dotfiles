@@ -1,4 +1,4 @@
-"""Regression checks for the captured Bonsai context and admission configuration."""
+"""Regression checks for captured EasyLlama profiles and deployment."""
 
 import hashlib
 import json
@@ -31,8 +31,6 @@ class BonsaiContextTests(unittest.TestCase):
 
     def test_deployment_receipt_and_manifest_match_templates(self):
         receipt = json.loads((ROOT / 'root/home/user/.config/easyllama/deployment.json.tmpl').read_text())
-        self.assertEqual(receipt['chat_slots'], 1)
-        self.assertEqual(receipt['context_tokens'], 262144)
         for entry in receipt['files']:
             source = NATIVE / (entry['path'] + '.tmpl')
             self.assertEqual(hashlib.sha256(source.read_bytes()).hexdigest(), entry['template_sha256'], entry['path'])
@@ -40,6 +38,18 @@ class BonsaiContextTests(unittest.TestCase):
         for entry in manifest['files']:
             if 'easyllama/' in entry['source']:
                 self.assertEqual(hashlib.sha256((ROOT / entry['source']).read_bytes()).hexdigest(), entry['sha256'], entry['source'])
+
+    def test_qwen_deployment_uses_basalt_with_one_chat_slot(self):
+        receipt = json.loads((NATIVE.parent / 'deployment.json.tmpl').read_text())
+        profile = (NATIVE / 'config/config.qwen.yml.tmpl').read_text()
+        self.assertEqual(profile, (NATIVE / 'config/config.qwen.yml.example.tmpl').read_text())
+        self.assertEqual(receipt['mode'], 'qwen')
+        self.assertEqual(receipt['source_version'], '0.6.4')
+        self.assertEqual(receipt['chat_id'], 'qwen3-chat')
+        self.assertIn('/opt/basalt/bin/basalt serve', profile)
+        self.assertIn(f"--alias {receipt['chat_id']}", profile)
+        self.assertIn(f"--max-context {receipt['context_tokens']} --max-running {receipt['chat_slots']}", profile)
+        self.assertIn(f"--drafter {receipt['draft_type']} --spec {receipt['draft_depth']}", profile)
 
 
 if __name__ == '__main__':

@@ -10,7 +10,7 @@ import sys
 import time
 
 
-COMPONENTS = ('docker', 'router', 'hindsight', 'router-api', 'hindsight-db', 'hindsight-api')
+COMPONENTS = ('docker', 'easyllama-api', 'router', 'hindsight', 'router-api', 'hindsight-db', 'hindsight-api')
 
 
 def command_ready(command, timeout):
@@ -28,6 +28,13 @@ def http_status(port, path, timeout, key):
         connection.request('GET', path, headers=headers)
         with connection.getresponse() as response:
             return response.status
+
+
+def easyllama_api_ready(timeout):
+    try:
+        return http_status(8080, '/health', timeout, None) == 200
+    except (OSError, http.client.HTTPException):
+        return False
 
 
 def hindsight_api_ready(timeout):
@@ -57,12 +64,15 @@ def probes(component):
     router = ['/usr/bin/python3', str(helpers / 'router.py'), 'health']
     database = ['/usr/bin/docker', 'exec', 'hindsight-db', 'pg_isready', '-q',
                 '-h', '127.0.0.1', '-U', 'hindsight', '-d', 'hindsight']
+    if component == 'easyllama-api':
+        return [easyllama_api_ready]
     if component == 'hindsight-api':
         return [hindsight_api_ready]
     commands = {
         'docker': docker,
         'router': [*docker, ['/usr/bin/python3', str(helpers / 'tailscale.py'), 'check']],
         'hindsight': [*docker,
+            ['/usr/bin/systemctl', '--user', 'is-active', '--quiet', 'easyllama.service'],
             ['/usr/bin/systemctl', '--user', 'is-active', '--quiet', 'hindsight-db.service'],
             ['/usr/bin/systemctl', '--user', 'is-active', '--quiet', '9router.service'],
             database, router,
@@ -70,7 +80,10 @@ def probes(component):
         'router-api': [router],
         'hindsight-db': [database],
     }
-    return [partial(command_ready, command) for command in commands[component]]
+    checks = [partial(command_ready, command) for command in commands[component]]
+    if component == 'hindsight':
+        checks.append(easyllama_api_ready)
+    return checks
 
 
 def wait(component, timeout):

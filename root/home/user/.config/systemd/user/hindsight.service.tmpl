@@ -1,7 +1,8 @@
 [Unit]
 Wants=hindsight-db.service 9router.service
-After=hindsight-db.service 9router.service
-PartOf=hindsight-db.service 9router.service
+Requires=easyllama.service
+After=easyllama.service hindsight-db.service 9router.service
+PartOf=easyllama.service hindsight-db.service 9router.service
 Description=Hindsight local memory server and dashboard (Docker)
 Documentation=https://hindsight.vectorize.io/developer/installation
 

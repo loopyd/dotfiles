@@ -1037,7 +1037,7 @@
       "source": "root/home/user/.config/9router/README.md.tmpl",
       "target": ".config/9router/README.md",
       "mode": "0600",
-      "sha256": "550e91a60ec6b9e3200a91d7b10c8455b8d82f5ca62e1c0e66196f2a8d99d43d"
+      "sha256": "7e2d8de789fa52a646875f0b48f17765d26fcccc4f8fa0f93789a66f10c9fdf2"
     },
     {
       "source": "root/home/user/.config/9router/client.env.tmpl",
@@ -1055,7 +1055,7 @@
       "source": "root/home/user/.config/9router/restore.json.tmpl",
       "target": ".config/9router/restore.json",
       "mode": "0600",
-      "sha256": "44405c882a392c40e90ff59f8c34ae70c43fd3cf7b05666fb9cc2c2b2e42db94"
+      "sha256": "3e4cb86c3a69d7c2d8cd81d00b2c9867c7f709f556ec4bb825fff1e783300d4f"
     },
     {
       "source": "root/home/user/.config/9router/runtime.env.tmpl",
@@ -2855,7 +2855,7 @@
       "source": "root/home/user/.config/hindsight/README.md.tmpl",
       "target": ".config/hindsight/README.md",
       "mode": "0600",
-      "sha256": "24bae80c01a0e6c7e9f9f06f06ce395ad9eb53eb634013306766afb8ad73df09"
+      "sha256": "e6736a97558734eea7784f2f6f51f521c3e881f8620bd1f06b0751dbdc5c730c"
     },
     {
       "source": "root/home/user/.config/hindsight/compose.yaml.tmpl",
@@ -2885,7 +2885,7 @@
       "source": "root/home/user/.config/hindsight/server.env.tmpl",
       "target": ".config/hindsight/server.env",
       "mode": "0600",
-      "sha256": "153eba9ab014541b95700af4f16d0106fffce489b729d0442b0bdd2784c0bb5a"
+      "sha256": "2cce2ff8908da349b1e2f648becf4355292e2f89b9b5155ec455baf23119f363"
     },
     {
       "source": "root/home/user/.config/htop/htoprc.tmpl",
@@ -3149,13 +3149,13 @@
       "source": "root/home/user/.config/systemd/user/hindsight-db.service.tmpl",
       "target": ".config/systemd/user/hindsight-db.service",
       "mode": "0600",
-      "sha256": "29678f90fe332236d509bb5b24e446b6a7c846f1336aa8a3340591b526a51df6"
+      "sha256": "894d9727390bb8b04762a0207a9b13ff59e271fef3d43a4187804cf71dcb4565"
     },
     {
       "source": "root/home/user/.config/systemd/user/hindsight.service.tmpl",
       "target": ".config/systemd/user/hindsight.service",
       "mode": "0600",
-      "sha256": "a37b3048d36afff563336c2cbd7b3c2ef6d8fec741df51559cf567a1f6d71abf"
+      "sha256": "2cb99c0a938fac30aaa19f1cb2ce6bd6a2cb9fb702e18595febfb449fc69db7b"
     },
     {
       "source": "root/home/user/.config/tmux/tmux.conf.tmpl",
@@ -3341,7 +3341,7 @@
       "source": "root/home/user/.config/systemd/user/9router.service.tmpl",
       "target": ".config/systemd/user/9router.service",
       "mode": "0600",
-      "sha256": "5b87610bade9bfd057b695a1c1beb1d005c5dfb2a60624696f6e5a113a2cee05"
+      "sha256": "640320e4ce580f4707f521d6320e759b27408f3525e7c11671c37d2e2b1e2f5d"
     },
     {
       "source": "root/home/user/.config/systemd/user/tailscale.service.tmpl",
@@ -3377,7 +3377,7 @@
       "source": "root/home/user/.config/systemd/user/easyllama.service.tmpl",
       "target": ".config/systemd/user/easyllama.service",
       "mode": "0600",
-      "sha256": "9107d06eff79540957898745c6cabbdf71bc2322a5d300ec94441c9d7b7a7a96"
+      "sha256": "eed3266f27ba3fe57fb1522b74999741a5ee9ceb14504855c7b60cd5f6786182"
     },
     {
       "source": "root/home/user/.config/tailscale/owner.json.tmpl",
@@ -4559,7 +4559,7 @@
       "source": "root/home/user/.config/easyllama/deployment.json.tmpl",
       "target": ".config/easyllama/deployment.json",
       "mode": "0600",
-      "sha256": "3802d8729df1700e70ce499029f8463d7fcea28b1641be3314d7a5d57c85ce38"
+      "sha256": "0c6b1f2709bad49f7a51ab3419a8ed444885a7438f2b313d853dcf1addc9e3d8"
     },
     {
       "source": "root/home/user/.config/easyllama/native/chat_template/qwen3.5.jinja.tmpl",
@@ -4589,7 +4589,7 @@
       "source": "root/home/user/.config/easyllama/native/config.json.tmpl",
       "target": ".config/easyllama/native/config.json",
       "mode": "0600",
-      "sha256": "8c4931a58bc694d1e57534b0dc8f94a0f47a6ba9fde4532d83b97fb179fc54db"
+      "sha256": "4f21241005d63d4c2785bc20b2197031322a0bdee6fda7b3b388bdf9d81094d8"
     },
     {
       "source": "root/home/user/.config/easyllama/native/config/config.bonsai-dflash2.yml.example.tmpl",
@@ -4655,13 +4655,13 @@
       "source": "root/home/user/.config/easyllama/native/config/config.qwen.yml.tmpl",
       "target": ".config/easyllama/native/config/config.qwen.yml",
       "mode": "0600",
-      "sha256": "f83a4e70006996f877564ee8dc9274db2122eacdd4cb7101ee75d5a70b1544dc"
+      "sha256": "bb0d213e4388385d96c5406816d4719becf958fe98c59b3228c0e943f0ebce73"
     },
     {
       "source": "root/home/user/.config/easyllama/native/config/config.qwen.yml.example.tmpl",
       "target": ".config/easyllama/native/config/config.qwen.yml.example",
       "mode": "0600",
-      "sha256": "f83a4e70006996f877564ee8dc9274db2122eacdd4cb7101ee75d5a70b1544dc"
+      "sha256": "bb0d213e4388385d96c5406816d4719becf958fe98c59b3228c0e943f0ebce73"
     },
     {
       "source": "root/home/user/.config/easyllama/native/config/config.spiritbuun.yml.tmpl",

@@ -12,6 +12,17 @@ SPEC.loader.exec_module(readiness)
 
 
 class ReadinessTests(unittest.TestCase):
+    def test_easyllama_post_start_probe_checks_local_proxy(self):
+        with patch.object(readiness, 'http_status', return_value=200) as status:
+            probe, = readiness.probes('easyllama-api')
+            self.assertTrue(probe(5))
+        status.assert_called_once_with(8080, '/health', 5, None)
+
+    def test_easyllama_probe_rejects_an_unready_proxy(self):
+        with patch.object(readiness, 'http_status', return_value=503):
+            probe, = readiness.probes('easyllama-api')
+            self.assertFalse(probe(5))
+
     def test_postgresql_probe_uses_app_tcp_endpoint(self):
         with patch.object(readiness, 'command_ready', return_value=True) as run:
             probe, = readiness.probes('hindsight-db')

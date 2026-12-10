@@ -171,7 +171,7 @@ Do not print, share or commit environment/initialization files. Upgrades are man
 
 ## Models and database
 
-- LLM: `qwen-combo` through local 9Router's Responses API at `http://127.0.0.1:20128/v1`. The combo selects `qwen3-chat/bonsai-chat` through EasyLlama's Chat Completions API at `http://127.0.0.1:8080/v1`.
+- LLM: `qwen-combo` through local 9Router's Responses API at `http://127.0.0.1:20128/v1`. The combo selects `qwen3-chat/qwen3-chat` through EasyLlama's Chat Completions API at `http://127.0.0.1:8080/v1`. The served model is Qwen4-35B-A3B Heretic on Basalt.
 - Embeddings: direct EasyLlama `qwen3-embeddings`, preserving 1024 dimensions.
 - Reranker: direct EasyLlama `qwen3-reranker` through its Cohere-compatible `/v1/rerank` API.
 - Database: VectorChord 1.1.1 / PostgreSQL 18, configured as `vchord`.

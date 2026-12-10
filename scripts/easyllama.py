@@ -24,12 +24,9 @@ import signal
 import subprocess
 import sys
 import threading
-import time
 from pathlib import Path
-from urllib.request import urlopen
 
 ORCHESTRATOR = 'easyllama-server-swap'
-PROXY_HEALTH = 'http://127.0.0.1:8080/health'
 
 
 def root() -> Path:
@@ -62,30 +59,14 @@ def running(name: str = ORCHESTRATOR) -> bool:
     return bool(container and container['State'].get('Running'))
 
 
-def healthy(timeout: float = 1800.0) -> bool:
-    """Wait until the published proxy answers its health endpoint."""
-    deadline = time.monotonic() + timeout
-    while time.monotonic() < deadline:
-        try:
-            with urlopen(PROXY_HEALTH, timeout=5) as response:
-                if response.status == 200:
-                    return True
-        except Exception:
-            pass
-        time.sleep(2)
-    return False
-
-
 def ensure() -> None:
-    """Adopt a running stack, or start it, and wait for the proxy."""
+    """Adopt a running stack or start it. Systemd gates readiness separately."""
     if running():
         print('latching onto the running EasyLlama stack', flush=True)
         return
     print('starting the EasyLlama stack via run.sh', flush=True)
     if run_script('start').returncode:
         raise SystemExit('run.sh start failed')
-    if not healthy():
-        raise SystemExit('EasyLlama proxy did not become healthy')
 
 
 def unit_stopping() -> bool:

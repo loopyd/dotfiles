@@ -14,7 +14,7 @@
   },
   "runtime": {
     "environment": "host",
-    "mode": "bonsai",
+    "mode": "qwen",
     "host": "127.0.0.1",
     "host_port": 8080,
     "container_port": 8080,
@@ -118,12 +118,10 @@
     "qwen": {
       "repo": {
         "url": "https://github.com/ggml-org/llama.cpp.git",
-        "ref": "master"
+        "ref": "b13146"
       },
       "services": [
         "llamaswap",
-        "vllm",
-        "lmcache",
         "llamacpp"
       ]
     },
