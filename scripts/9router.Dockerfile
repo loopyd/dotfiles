@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.7
-# Reviewed against decolua/9router v0.6.1. Keep the regional npm mirror and
+# Reviewed against decolua/9router v0.6.3. Keep the regional npm mirror and
 # apk upgrades. scripts/router.py supplies the image version label.
 # Review runtime COPY steps and dependencies on every source pin update.
 ARG NODE_IMAGE=node:22.23.4-alpine

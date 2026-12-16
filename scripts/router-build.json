@@ -1,9 +1,9 @@
 {
-  "tag": "v0.6.1-fork-ec522b9d",
-  "revision": "ec522b9d8e26c6726a301314fb036f271bd94727",
-  "archive_sha256": "8d70b3ff01d006362400aeb85af2ce683513abf1d068140e0510350f9f9d0777",
+  "tag": "v0.6.3-fork-f9967351",
+  "revision": "f9967351434f08c0f92180dbfe52955057198afa",
+  "archive_sha256": "abb26f13ed002865c223608f1c900c4a10cff51007e829192c9b8d122c6277f9",
   "repository": "loopyd/9router-custom",
-  "upstream_base": "v0.6.1",
+  "upstream_base": "v0.6.3",
   "merged_pull_requests": [
     "https://github.com/decolua/9router/pull/4396"
   ]

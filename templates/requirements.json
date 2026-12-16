@@ -1,5 +1,5 @@
 {
-  "router": "Dotfiles builds the loopyd/9router-custom merge of upstream v0.6.1, which retains the function-tool strict behavior from decolua/9router PR #4396. scripts/router-build.json records the immutable source revision and archive SHA-256. scripts/router.sh install and update use that pin unless you pass --tag to select a release from the fork. scripts/router.py and scripts/9router.Dockerfile build 9router:local with source and revision labels and write a private receipt to ~/.local/state/9router/build.json. The container uses host networking, a loopback backend, 2 CPUs, and 4 GiB /dev/shm. It preserves ~/.9router.",
+  "router": "Dotfiles builds the loopyd/9router-custom merge of upstream v0.6.3, which retains the function-tool strict behavior from decolua/9router PR #4396. scripts/router-build.json records the immutable source revision and archive SHA-256. scripts/router.sh install and update use that pin unless you pass --tag to select a release from the fork. scripts/router.py and scripts/9router.Dockerfile build 9router:local with source and revision labels and write a private receipt to ~/.local/state/9router/build.json. The container uses host networking, a loopback backend, 2 CPUs, and 4 GiB /dev/shm. It preserves ~/.9router.",
   "tailscale": "Native tailscaled; captured identity/exposure/preferences from 1.102.3. Private fixed-allowlist export completed; user exposure-check unit enabled. Restore node identity only with the source node offline.",
   "python": ">=3.11",
   "herdr": "0.8.2 fresh-install binary; install preserves existing binary, update converges to pin; scripts/herdr.sh install|update|uninstall|check",
@@ -7,8 +7,8 @@
   "departure_mono_nerd_font": "3.4.0, verified against the installed regular font",
   "mise_installer": "2026.5.0 (verified fresh-install binary; existing installations preserved)",
   "user_packages": "templates/packages.json is versionless; scripts/tools.sh restores it after private rendering. Configured runtime defaults remain in the mise/rustup templates.",
-  "9router": "0.6.1-fork-ec522b9d",
-  "9router_verified_image": "sha256:99f1a85bb2954070b5120a1798a07ab42ed8c9f0c2a5b48924b701f762d5222b (local v0.6.1-fork-ec522b9d source build deployed and verified 2026-12-11. 106 authenticated models, Qwen chat, Responses, and 1024-dimensional embeddings passed.)",
+  "9router": "0.6.3-fork-f9967351",
+  "9router_verified_image": "sha256:8164910a9748185b62fae130296b1c9c26ae84dcce7deed8a58921dd0ff835ca (local v0.6.3-fork-f9967351 source build deployed and verified 2026-12-15. 107 authenticated models, Qwen chat, Responses, and 1024-dimensional embeddings passed.)",
   "easyllama": "Native Bonsai DFlash2 checkout at EASYLLAMA_ROOT; restore rendered .config/easyllama/native into the checkout pinned by .config/easyllama/deployment.json. One queued chat slot, 262144-token unified context, draft-dflash depth 7; exact local image IDs and resources are captured in that receipt. scripts/easyllama.sh installs the systemd latch; native run.sh owns start/stop/restart.",
   "hindsight_cli": "1.3.1",
   "hindsight_coding_agents": "0.9.1 minimum; keep newer compatible auto-updates",
