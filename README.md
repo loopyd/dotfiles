@@ -133,7 +133,7 @@ Keep `tool_timeout_sec = 720` under `[mcp_servers.hindsight]` and the server's 1
 
 ### Hindsight LLM route
 
-EasyLlama v0.6.4 serves Qwen4-35B-A3B Heretic on Basalt v0.7.2. The text-only profile uses native MTP, has one chat slot and keeps Qwen3 embeddings and BGE reranking on the same GPU. It does not use LMCache.
+EasyLlama serves Qwen4-35B-A3B Abliterated NVFP4 on Basalt v0.8.0. The text-only profile uses DFlash 2 drafting with an NVFP4 KV cache, the full 10,240-expert cache, one chat slot at a 1,048,576-token window, and co-resident Qwen3 embeddings and BGE reranking. It does not use LMCache.
 
 Hindsight uses 9router's authenticated Responses API at `http://127.0.0.1:20128/v1` for all LLM scopes. The `qwen-combo` route selects `qwen3-chat/qwen3-chat`. The first component identifies the EasyLlama Chat Completions provider and the second is the served model ID. Hindsight calls EasyLlama directly at `http://127.0.0.1:8080/v1` for 1,024-dimensional embeddings and Cohere-compatible reranking. Retain and consolidation continue to request thinking-free output.
 
@@ -185,7 +185,7 @@ The default Codex model is GPT-6.1 Sol at `xhigh`. Native compaction starts at 2
 
 `~/.pi/agent/settings.json` installs `npm:@nguyenquangthai/pi-ask@0.2.1` globally at that pinned version. The extension adds `ask_user_question`, a keyboard-driven terminal questionnaire with up to four questions and a review tab. It registers only in Pi's TUI, so run `/reload` or restart Pi before it is available.
 
-Compaction is enabled with `keepRecentTokens: 24000`. The `ninerouter/qwen-combo` override sets `reserveTokens: 131072`, so Pi compacts above 131072 tokens within its 262144-token window. For GPT-6.1 Sol, `ninerouter/gpt-combo` reserves 210000 tokens in its 1050000-token window and compacts above 840000 tokens. Direct `openai-codex/gpt-6.1-sol` uses Pi's bundled 272000-token window, reserves 52000 tokens, and compacts at about 220000 tokens. Other models use the base 32768-token reserve. Revisit the direct-provider reserve if Pi's catalog changes its context window.
+Compaction is enabled with `keepRecentTokens: 24000`. Both Qwen entries (`ninerouter/qwen-combo` and `llama-cpp-local/qwen3-chat`) declare a 258048-token window. The `ninerouter/qwen-combo` override sets `reserveTokens: 98304`, so Pi compacts above 159744 tokens. For GPT-6.1 Sol, `ninerouter/gpt-combo` reserves 210000 tokens in its 1050000-token window and compacts above 840000 tokens. Direct `openai-codex/gpt-6.1-sol` uses Pi's bundled 272000-token window, reserves 52000 tokens, and compacts at about 220000 tokens. Other models use the base 32768-token reserve. Revisit the direct-provider reserve if Pi's catalog changes its context window.
 
 Pi installs `npm:@sting8k/pi-vcc@0.10.0`, following the [upstream installation instructions](https://github.com/sting8k/pi-vcc#install). `pi-vcc-config.json` enables algorithmic VCC compaction for `/compact`, automatic compaction, and `/pi-vcc` across all Pi providers, including `openai-codex`. Run `/reload` after installation. Use `/pi-vcc keep:1` to compact manually, and `vcc_recall` or `/pi-vcc-recall` to retrieve older session entries. For the gateway GPT-6.1 Sol profile, launch `pi --model ninerouter/gpt-combo`. Direct Codex models require Pi's own `/login openai-codex`, followed by `/model openai-codex/gpt-6.1-sol`. The pinned upstream package is a Pi extension and supplies no standalone Codex CLI wrapper.
 
