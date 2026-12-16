@@ -1583,6 +1583,27 @@ digest for pinned builds, are recorded in `~/.local/state/9router/build.json`. T
 the previous `9router:<tag>` image and private backups; stop the gateway before
 any database recovery, never overwrite a live database.
 
+### Router pin to v0.6.3-fork-0716890d (2026-12-15)
+
+Dotfiles pins fork revision `0716890dd0e9f22657a93b5c03f1a86623aa9ed5`, tagged
+`v0.6.3-fork-0716890d`. Two downloads of the published fork archive matched the
+SHA-256 in `scripts/router-build.json`. This revision differs from the previous
+pin `f9967351434f08c0f92180dbfe52955057198afa` only in `CLAUDE.md` and
+`tests/__baseline__/`: the re-triaged test baseline and the regression gate that
+now reports suites which fail to load. No runtime path changed, so the
+Dockerfile needed no reconciliation.
+
+Verification after `bash scripts/router.sh update`: image `sha256:01297705…`
+tagged `9router:v0.6.3-fork-0716890d` and `9router:local`, container healthy
+with zero restarts, and the build receipt records the pinned revision and
+archive digest. 107 authenticated models, required Qwen discovery, a `qwen-combo`
+chat completion, a `/v1/responses` completion and 1024-dimensional embeddings
+passed. Anonymous `/v1/chat/completions` and `/v1/responses` return 401, and the
+tailnet endpoint returns 401 without a key and 200 with one. Hindsight reports
+healthy through the same stack. The pre-update SQLite backup is
+`~/.9router/db/pre-v0.6.3-fork-0716890d-20261215T214518.sqlite` (integrity ok)
+and `9router:v0.6.3-fork-f9967351` remains the rollback image.
+
 ### Router update to v0.5.131 (2026-12-09)
 
 Dotfiles pins the fork merge `c0ad53550ffaeaa108e9193f035ba5bbc3eb650d`.

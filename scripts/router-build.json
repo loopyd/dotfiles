@@ -1,7 +1,7 @@
 {
-  "tag": "v0.6.3-fork-f9967351",
-  "revision": "f9967351434f08c0f92180dbfe52955057198afa",
-  "archive_sha256": "abb26f13ed002865c223608f1c900c4a10cff51007e829192c9b8d122c6277f9",
+  "tag": "v0.6.3-fork-0716890d",
+  "revision": "0716890dd0e9f22657a93b5c03f1a86623aa9ed5",
+  "archive_sha256": "dcfdf54abe6848f27fdb2153bcbdc8f6d7ef97aeb972d6b2e5cfe726413d9c64",
   "repository": "loopyd/9router-custom",
   "upstream_base": "v0.6.3",
   "merged_pull_requests": [
