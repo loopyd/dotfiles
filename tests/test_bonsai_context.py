@@ -44,7 +44,7 @@ class BonsaiContextTests(unittest.TestCase):
         profile = (NATIVE / 'config/config.qwen.yml.tmpl').read_text()
         self.assertEqual(profile, (NATIVE / 'config/config.qwen.yml.example.tmpl').read_text())
         self.assertEqual(receipt['mode'], 'qwen')
-        self.assertEqual(receipt['source_version'], '0.6.5')
+        self.assertEqual(receipt['source_version'], '0.6.6')
         self.assertEqual(receipt['chat_id'], 'qwen3-chat')
         self.assertIn('/opt/basalt/bin/basalt serve', profile)
         self.assertIn(f"--alias {receipt['chat_id']}", profile)
