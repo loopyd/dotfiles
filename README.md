@@ -133,7 +133,7 @@ Keep `tool_timeout_sec = 720` under `[mcp_servers.hindsight]` and the server's 1
 
 ### Hindsight LLM route
 
-EasyLlama serves Qwen4-35B-A3B Abliterated NVFP4 on Basalt v0.8.0. The text-only profile uses DFlash 2 drafting with an NVFP4 KV cache, the full 10,240-expert cache, one chat slot at a 1,048,576-token window, and co-resident Qwen3 embeddings and BGE reranking. It does not use LMCache.
+EasyLlama v0.6.5 serves Qwen4-35B-A3B Abliterated NVFP4 on Basalt v0.8.0. The text-only profile uses DFlash 2 drafting with an NVFP4 KV cache, the full 10,240-expert cache, one chat slot at a 1,048,576-token window, and co-resident Qwen3 embeddings and BGE reranking. It does not use LMCache.
 
 Hindsight uses 9router's authenticated Responses API at `http://127.0.0.1:20128/v1` for all LLM scopes. The `qwen-combo` route selects `qwen3-chat/qwen3-chat`. The first component identifies the EasyLlama Chat Completions provider and the second is the served model ID. Hindsight calls EasyLlama directly at `http://127.0.0.1:8080/v1` for 1,024-dimensional embeddings and Cohere-compatible reranking. Retain and consolidation continue to request thinking-free output.
 
