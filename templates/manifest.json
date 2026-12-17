@@ -3551,13 +3551,13 @@
       "source": "root/home/user/.pi/agent/models.json.tmpl",
       "target": ".pi/agent/models.json",
       "mode": "0600",
-      "sha256": "c8b32848e48f78a2ee24a55ea542e6d3df408d7cf2a584b4e4693b75f097c5a5"
+      "sha256": "d48af4b3b16acd47fd7df1aeb82012dbf9a98c0ac90806f806aa71d631e26800"
     },
     {
       "source": "root/home/user/.pi/agent/settings.json.tmpl",
       "target": ".pi/agent/settings.json",
       "mode": "0600",
-      "sha256": "751db0f5f91c5065c28722ac157e398a03dbdc8078e6c446459379eb203c349d"
+      "sha256": "91b4fa6c3fbf1e4ad420e311153f0c7e9f0c71860f788efe9a8ad6e01be1c707"
     },
     {
       "source": "root/home/user/.config/openspec/config.json.tmpl",
@@ -4559,7 +4559,7 @@
       "source": "root/home/user/.config/easyllama/deployment.json.tmpl",
       "target": ".config/easyllama/deployment.json",
       "mode": "0600",
-      "sha256": "ecfe894566427ab13ea82b36b099d6fb44471b7f502fadec3a2b05542968d933"
+      "sha256": "9834375313db29ec48fef6e834eb0a0357d4c9bd0070712ae2754996da8a01d6"
     },
     {
       "source": "root/home/user/.config/easyllama/native/chat_template/qwen3.5.jinja.tmpl",
@@ -4655,13 +4655,13 @@
       "source": "root/home/user/.config/easyllama/native/config/config.qwen.yml.tmpl",
       "target": ".config/easyllama/native/config/config.qwen.yml",
       "mode": "0600",
-      "sha256": "e4ccb84e73e8bb036d14e4ad468d44019eafaf78184613f0631f859b06f6ccd2"
+      "sha256": "cdd9b45b835d8ee07c0b209359a69d66b49f7a55045bb6f7caaf7884d9e70811"
     },
     {
       "source": "root/home/user/.config/easyllama/native/config/config.qwen.yml.example.tmpl",
       "target": ".config/easyllama/native/config/config.qwen.yml.example",
       "mode": "0600",
-      "sha256": "e4ccb84e73e8bb036d14e4ad468d44019eafaf78184613f0631f859b06f6ccd2"
+      "sha256": "cdd9b45b835d8ee07c0b209359a69d66b49f7a55045bb6f7caaf7884d9e70811"
     },
     {
       "source": "root/home/user/.config/easyllama/native/config/config.spiritbuun.yml.tmpl",
