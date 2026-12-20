@@ -1,5 +1,21 @@
 # Host performance settings
 
+From the repository root, select this optional component independently or
+add `--with-host-performance` to a normal bootstrap install. It requires
+`powerprofilesctl` with a performance profile, `sysctl` and sudo for changes.
+It runs before EasyLlama and creates no service.
+
+```bash
+./bootstrap.sh install --only host-performance --dry-run
+./bootstrap.sh install --only host-performance
+./bootstrap.sh check --only host-performance
+./bootstrap.sh update --only host-performance
+```
+
+Bootstrap leaves disk swap and zram configuration untouched. Like the other
+configuration components, uninstall removes the lifecycle receipt and retains
+system configuration. Follow the rollback steps below to change the host back.
+
 From this directory run `bash configure.sh` to preview and `bash configure.sh --apply`
 to persist the performance profile through the existing power-profiles-daemon and
 set swappiness through sysctl.d. The changes apply to all workloads and survive

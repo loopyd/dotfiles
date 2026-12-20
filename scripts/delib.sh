@@ -223,7 +223,7 @@ lifecycle_payload() {
         easyllama) LIFECYCLE_PATHS=("${HOME}/.local/lib/dotfiles/easyllama.py") ;;
         tailscale) LIFECYCLE_PATHS=("${HOME}/.local/lib/dotfiles/tailscale.py") ;;
         openspec) LIFECYCLE_PATHS=("${HOME}/.local/lib/dotfiles/openspec.py" "${HOME}/.local/lib/dotfiles/openspec-config.yaml") ;;
-        hooks|tools) ;;
+        hooks|tools|host-performance) ;;
         *) err "Unknown component: ${LIFECYCLE_COMPONENT}"; return 1 ;;
     esac
 }
@@ -256,6 +256,7 @@ lifecycle_check() {
         hooks) [[ "$(git -C "${SCRIPT_DIR}/.." config --local core.hooksPath)" == .githooks ]] && [[ -x "${SCRIPT_DIR}/../.githooks/pre-commit" ]] ;;
         neovim) /usr/local/bin/nvim --version ;;
         8bitdo) test -f "${UDEV_RULES_PATH}" ;;
+        host-performance) check_host_performance ;;
         backup) check_backup ;;
     esac
     log "${LIFECYCLE_COMPONENT}: check passed"

@@ -13,6 +13,7 @@ ONLY=""
 WITH_GPU=""
 WITH_GIT_HOOKS=true
 WITH_8BITDO=false
+WITH_HOST_PERFORMANCE=false
 WITH_DOTFILES=false
 WITH_HINDSIGHT=false
 WITH_EASYLLAMA=false
@@ -36,6 +37,7 @@ Usage: ./bootstrap.sh <install|update|uninstall|check> [options]
   --no-gpu             Skip Docker/NVIDIA unless the selected local AI stack needs them
   --no-git-hooks       Skip repository hooks
   --with-8bitdo        Include controller support
+  --with-host-performance  Set the system power profile and swappiness
   --with-dotfiles      Render configuration before user software
   --with-user-tools    Include mise-managed runtimes and user packages
   --with-openspec      Include the global OpenSpec Pi and Codex agent integration
@@ -48,7 +50,7 @@ Usage: ./bootstrap.sh <install|update|uninstall|check> [options]
   --desktop-backup <path>  Explicit pre-install settings snapshot for removal
   --dotfiles-values <path>  Private renderer values outside the repository
 
-Names: core, gh, docker, nvidia, hooks, neovim, 8bitdo, dotfiles, desktop,
+Names: core, gh, docker, nvidia, hooks, neovim, 8bitdo, host-performance, dotfiles, desktop,
 mise, tools, alacritty, herdr, tailscale, easyllama, router, hindsight, backup,
 openspec.
 Install/update follow dependency order; uninstall verifies receipts first
@@ -77,6 +79,7 @@ parse_args() {
             --dry-run) DRY_RUN=true; shift ;;
             --no-gpu) WITH_GPU=false; shift ;;
             --no-git-hooks) WITH_GIT_HOOKS=false; shift ;;
+            --with-host-performance) WITH_HOST_PERFORMANCE=true; shift ;;
             --with-8bitdo) WITH_8BITDO=true; shift ;;
             --with-dotfiles) WITH_DOTFILES=true; shift ;;
             --with-hindsight) WITH_HINDSIGHT=true; shift ;;
@@ -107,6 +110,7 @@ select_components() {
         requested=(core gh neovim)
         [[ "${WITH_GIT_HOOKS}" != true ]] || requested+=(hooks)
         [[ "${WITH_GPU:-${defaults}}" != true ]] || requested+=(docker nvidia)
+        [[ "${WITH_HOST_PERFORMANCE}" != true ]] || requested+=(host-performance)
         [[ "${WITH_8BITDO}" != true ]] || requested+=(8bitdo)
         [[ "${WITH_DOTFILES}" != true ]] || requested+=(dotfiles)
         [[ "${WITH_USER_TOOLS}" != true ]] || requested+=(tools)
@@ -120,7 +124,7 @@ select_components() {
     fi
     for component in "${requested[@]}"; do
         case "${component}" in
-            core|gh|docker|nvidia|hooks|neovim|8bitdo|dotfiles|desktop|mise|tools|alacritty|herdr|tailscale|easyllama|router|hindsight|backup|openspec) selected["${component}"]=true ;;
+            core|gh|docker|nvidia|hooks|neovim|8bitdo|host-performance|dotfiles|desktop|mise|tools|alacritty|herdr|tailscale|easyllama|router|hindsight|backup|openspec) selected["${component}"]=true ;;
             *) err "Unknown component: ${component}"; return 2 ;;
         esac
     done
@@ -136,7 +140,7 @@ select_components() {
     if [[ "${ACTION}" == uninstall && -n "${selected[desktop]:-}" && -z "${DESKTOP_BACKUP}" ]]; then
         err 'Desktop removal requires --desktop-backup'; return 2
     fi
-    for component in core gh docker nvidia hooks neovim 8bitdo dotfiles desktop mise tools openspec alacritty herdr tailscale easyllama router hindsight backup; do
+    for component in core gh docker nvidia hooks neovim 8bitdo host-performance dotfiles desktop mise tools openspec alacritty herdr tailscale easyllama router hindsight backup; do
         [[ -z "${selected[${component}]:-}" ]] || COMPONENTS+=("${component}")
     done
 }

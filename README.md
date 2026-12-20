@@ -21,6 +21,7 @@ Profile flags:
 ```bash
 ./bootstrap.sh install --no-gpu
 ./bootstrap.sh install --with-8bitdo
+./bootstrap.sh install --with-host-performance
 ```
 
 Bootstrap runs execute no recurring host-to-repo sync; the allowlisted capture into `root/` was a one-time action. Intentional refreshes are manual, per the allowlist in `.github/context/PROJECT/system-context.md`.
@@ -171,6 +172,7 @@ Successful component installs record their declared payload files and packages i
 - `scripts/docker.sh` configures official Docker apt repo and installs Docker Engine packages.
 - `scripts/nvidia.sh` installs and configures NVIDIA Container Toolkit for Docker.
 - `scripts/8bitdo.sh` provides optional controller setup.
+- `scripts/host-performance.sh` selects the system performance profile and sets swappiness to 10. Run `./bootstrap.sh check --only host-performance` to inspect both. This opt-in component runs before EasyLlama. It leaves swap devices, fstab and zram alone. See [host performance](host-performance/README.md) for prerequisites and rollback.
 - `scripts/openspec.sh` installs the global OpenSpec agent integration for Pi and Codex (details below).
 
 ### Codex configuration
