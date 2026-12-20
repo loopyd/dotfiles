@@ -4559,7 +4559,7 @@
       "source": "root/home/user/.config/easyllama/deployment.json.tmpl",
       "target": ".config/easyllama/deployment.json",
       "mode": "0600",
-      "sha256": "9834375313db29ec48fef6e834eb0a0357d4c9bd0070712ae2754996da8a01d6"
+      "sha256": "333a6cee975f644290822a3d1fd06875ec6382438271967616fc302247778109"
     },
     {
       "source": "root/home/user/.config/easyllama/native/chat_template/qwen3.5.jinja.tmpl",
