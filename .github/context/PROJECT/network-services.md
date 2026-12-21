@@ -1356,6 +1356,36 @@ private recovery snapshots are at `~/.local/share/easyllama/backups/profile-2026
 Three configuration templates and manifest hashes changed. Checks: renderer **864 files/
 7 links/no missing values**, secrets guard **945 files/zero findings**.
 
+## Hindsight v1.3.3 Upgrade
+
+The app and CLI are pinned to [Hindsight v1.3.3](https://github.com/hindsightai/hindsight/releases/tag/v1.3.3).
+The app uses upstream commit `b4d4232574d8c9065118b011e4aab92bb3ea6131`
+(tree `5e3ed67e7eaf8926eed88f87a73f384f5158fafc`), built as unmodified
+`docker/standalone/Dockerfile` target `standalone`, and deployed locally as
+tag `dotfiles/hindsight:b4d4232574d8` with verified immutable image ID
+`sha256:dd3c9444f72bc44c9d8da7f26ce440e7565d5c55862f684264bcd9899b11b5aa`.
+The CLI checksums are amd64
+`d9e49ab41f7bdaa9e3bcd376061fb4ac84e68b20f4eec145617fd79c9d8cf1c5` and
+arm64 `fec7351d513b616d665bd0d91b7b700de8ec60e83ed977a6b2292b22b38e8e3a`.
+The coding-agent runtime remains on 0.9.1; the build recipe and local ML
+configuration are unchanged.
+
+Before the upgrade, a production `pg_dump --format=custom` was taken at
+`/home/koija/.local/share/hindsight/backups/v1.3.3-20261221/hindsight-pre-1.3.3.dump`
+(SHA-256 `65c56bea9f8ef4a1ccd5b8aa6c3ad73c6efacafc9ecaa1f03f625ce1cd2d9133`;
+`pg_restore --list` reports 219 TOC entries). The database was 20 GB with
+496,971 memories before cutover. The app container restarted on the new
+tag; PostgreSQL kept its image, container and start time.
+
+Startup applied five Alembic migrations from `d4f8b2e6a1c9` to
+`987888d4c7fa`: sessions tables, session turns/moments, resent-message
+lookup, verdict/thought model fields, and `view_of` knowledge-passage
+columns. The API reported healthy with database connected, `/version`
+returned 1.3.3, authenticated recall and pages search returned results, and
+`scripts/hindsight.sh check` passed with anonymous requests still rejected.
+The bank count advanced from 496,971 to 497,042 during the live check as
+background ingestion continued.
+
 ## Hindsight v1.3.1 Upgrade
 
 The app and CLI are pinned to [Hindsight v1.3.1](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1).

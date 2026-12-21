@@ -2855,7 +2855,7 @@
       "source": "root/home/user/.config/hindsight/README.md.tmpl",
       "target": ".config/hindsight/README.md",
       "mode": "0600",
-      "sha256": "e6736a97558734eea7784f2f6f51f521c3e881f8620bd1f06b0751dbdc5c730c"
+      "sha256": "d00f40831f5011dd745137ab7c06e54bc737e8bbdd880d05000519d125efffca"
     },
     {
       "source": "root/home/user/.config/hindsight/compose.yaml.tmpl",
@@ -3497,7 +3497,7 @@
       "source": "root/home/user/.config/hindsight/build.json",
       "target": ".config/hindsight/build.json",
       "mode": "0600",
-      "sha256": "d261861772c4a679a8df1d4a963a362ed3c4187d994d3b041c52ee820da99bf4"
+      "sha256": "333ef998c63f0b3f2a4e18cf96684939cb5909aedcdadb789bfe61d5ecb25158"
     },
     {
       "source": "root/home/user/.local/lib/dotfiles/hindsight-hook.mjs.tmpl",

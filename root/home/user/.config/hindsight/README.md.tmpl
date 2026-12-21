@@ -4,7 +4,7 @@ Dashboard: http://localhost:9999. API: http://localhost:8888.
 
 ## CLI client
 
-The official `hindsight` CLI 1.3.1 is installed at `~/.local/bin/hindsight`,
+The official `hindsight` CLI 1.3.3 is installed at `~/.local/bin/hindsight`,
 already on PATH. Its user configuration at `~/.hindsight/config` points to
 `http://127.0.0.1:8888` with its private API key configured. API and dashboard
 authentication are enabled as described below; 9router credentials remain separate.
@@ -175,7 +175,7 @@ Do not print, share or commit environment/initialization files. Upgrades are man
 - Embeddings: direct EasyLlama `qwen3-embeddings`, preserving 1024 dimensions.
 - Reranker: direct EasyLlama `qwen3-reranker` through its Cohere-compatible `/v1/rerank` API.
 - Database: VectorChord 1.1.1 / PostgreSQL 18, configured as `vchord`.
-- Hindsight: local build of upstream v1.3.1 from the commit in `build.json`.
+- Hindsight: local build of upstream v1.3.3 from the commit in `build.json`.
   Compose uses its verified local image ID and a separate PostgreSQL digest pin.
 
 The existing 9Router client key is reused for Hindsight's LLM client. Embeddings

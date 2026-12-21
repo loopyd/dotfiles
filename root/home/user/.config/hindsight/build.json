@@ -1,12 +1,12 @@
 {
   "format": 1,
   "source": "https://github.com/vectorize-io/hindsight",
-  "commit": "931ace5ed911be6e988ed388f115823eb25109f6",
+  "commit": "b4d4232574d8c9065118b011e4aab92bb3ea6131",
   "dockerfile": "docker/standalone/Dockerfile",
   "target": "standalone",
   "build_args": {
     "PRELOAD_ML_MODELS": "false",
     "INCLUDE_LOCAL_MODELS": "true"
   },
-  "tag": "dotfiles/hindsight:931ace5ed911"
+  "tag": "dotfiles/hindsight:b4d4232574d8"
 }

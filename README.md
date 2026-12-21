@@ -246,7 +246,7 @@ python3 scripts/dotfiles.py install --values ~/.config/dotfiles/values.json
 
 Alternatively, use `./bootstrap.sh install --with-dotfiles --with-hindsight` with your private `--dotfiles-values` path. Hindsight is opt-in; when requested, bootstrap installs Docker even with `--no-gpu` or the minimal profile. The local stack selects EasyLlama, 9router and their Docker/NVIDIA prerequisites in order. Add `--with-user-tools` to restore Node/npm and your other user tools before Hindsight. A newly granted Docker group membership requires a fresh login before the Hindsight installer can proceed.
 
-The installer verifies the official CLI 1.3.1 binary for Linux amd64 or arm64 against its SHA-256 pin. It installs the official coding-agent runtime 0.9.1 from npm if the runtime is missing or older. Newer compatible versions stay installed. The renderer restores the captured Codex hooks, MCP configuration, and skills. The runtime updater leaves that wiring alone and does not launch Codex.
+The installer verifies the official CLI 1.3.3 binary for Linux amd64 or arm64 against its SHA-256 pin. It installs the official coding-agent runtime 0.9.1 from npm if the runtime is missing or older. Newer compatible versions stay installed. The renderer restores the captured Codex hooks, MCP configuration, and skills. The runtime updater leaves that wiring alone and does not launch Codex.
 
 Pi loads the managed `~/.local/lib/dotfiles/hindsight-pi.mjs` adapter. It lets standalone Pi start custom-message runs without a `prompt` field while preserving Hindsight injection. The installer reapplies this wiring after upstream Pi registration. Restart Pi after installation to load the adapter.
 
@@ -262,7 +262,7 @@ With activation enabled, it enables/starts Docker, pulls only the missing digest
 
 Use separately named app and database containers for an upgrade rehearsal. When the rehearsal ends, even if a check fails, save any logs you need. Stop and remove both rehearsal containers by name before cleaning up their scratch files. Verify both containers are gone. Keep the verified database backup and leave the live containers running.
 
-The CLI checksums come from the official [Hindsight v1.3.1 release](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1). Review new checksums when changing the CLI version. The app recipe pins the upstream v1.3.1 source commit, and the database image is pinned separately.
+The CLI checksums come from the official [Hindsight v1.3.3 release](https://github.com/hindsightai/hindsight/releases/tag/v1.3.3). Review new checksums when changing the CLI version. The app recipe pins the upstream v1.3.3 source commit, and the database image is pinned separately.
 
 ### User toolchains and versionless packages
 

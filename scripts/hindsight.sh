@@ -8,7 +8,7 @@ source "${SCRIPT_DIR}/delib.sh"
 
 DRY_RUN=false
 START_SERVICES=true
-CLI_VERSION=1.3.1
+CLI_VERSION=1.3.3
 RUNTIME_VERSION=0.9.1
 TEMP_BINARY=""
 COMPOSE=(docker compose --project-name hindsight --file "${HOME}/.config/hindsight/compose.yaml")
@@ -38,11 +38,11 @@ install_clients() {
     case "$(uname -m)" in
         x86_64)
             platform=amd64
-            checksum=f235006980c46794a808afc9a1f11bfb9c12b2bb1915370068ebb2972524d217
+            checksum=d9e49ab41f7bdaa9e3bcd376061fb4ac84e68b20f4eec145617fd79c9d8cf1c5
             ;;
         aarch64|arm64)
             platform=arm64
-            checksum=c377681d84159e6ba415ef56016d5ce159c03ecdba8dd6ea8cd41cf8e342b394
+            checksum=fec7351d513b616d665bd0d91b7b700de8ec60e83ed977a6b2292b22b38e8e3a
             ;;
         *) err 'Only Linux amd64 and arm64 are supported'; return 1 ;;
     esac
