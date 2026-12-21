@@ -1373,7 +1373,8 @@ configuration are unchanged.
 Before the upgrade, a production `pg_dump --format=custom` was taken at
 `/home/koija/.local/share/hindsight/backups/v1.3.3-20261221/hindsight-pre-1.3.3.dump`
 (SHA-256 `65c56bea9f8ef4a1ccd5b8aa6c3ad73c6efacafc9ecaa1f03f625ce1cd2d9133`;
-`pg_restore --list` reports 219 TOC entries). The database was 20 GB with
+`pg_restore --list` reports 219 TOC entries) and removed after the upgraded
+stack passed its checks. The database was 20 GB with
 496,971 memories before cutover. The app container restarted on the new
 tag; PostgreSQL kept its image, container and start time.
 
