@@ -51,13 +51,16 @@ def findings(name, raw):
         issues.append('private key material')
     if URL_CREDENTIAL.search(scanned):
         issues.append('URL with embedded credentials')
+    documentation = path.suffix.lower() in {'.md', '.markdown', '.rst', '.txt'}
     for match in ASSIGNMENT.finditer(scanned):
         value = (match.group(2) or match.group(3)).strip()
         if value in {'TEMPLATE', 'true', 'false', 'none', 'null', '0', '1'} or value.startswith(('$', '<', 'os.', 'process.', 'env.', 'None', 'False', 'True')):
             continue
-        if path.suffix == '.md' and value.lower().startswith(('your-', 'your_', 'sk-your-')):
+        if documentation and value.lower().startswith(('your-', 'your_', 'sk-your-')):
             continue
-        configuration = str(path).startswith('root/home/user/')
+        # Documentation examples and prose identifiers need stronger evidence
+        # than live configuration values before treating them as credentials.
+        configuration = str(path).startswith('root/home/user/') and not documentation
         if len(value) >= 8 and re.fullmatch(r'[A-Za-z0-9_./+=:@-]+', value) and (configuration or re.search(r'[0-9/+=@]', value)):
             issues.append('literal credential assignment')
     if re.search(r'(?im)^\s*(?:email|user(?:name)?)\s*[=:]\s*["\']?[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}', scanned):
