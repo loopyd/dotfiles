@@ -15,7 +15,7 @@ Get up and running with Hindsight in 60 seconds.
 
 ```bash
 pip install hindsight-api
-export OPENAI_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_API_QUICKSTART_@@
+export OPENAI_API_KEY=sk-xxx
 export HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY
 
 hindsight-api
@@ -27,7 +27,7 @@ API available at [http://localhost:8888](http://localhost:8888/docs)
 
 ```bash
 
-export OPENAI_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_API_QUICKSTART_@@
+export OPENAI_API_KEY=sk-xxx
 
 docker run -it --pull always --name hindsight --restart unless-stopped --shm-size=1g -p 8888:8888 -p 9999:9999 \
   -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \

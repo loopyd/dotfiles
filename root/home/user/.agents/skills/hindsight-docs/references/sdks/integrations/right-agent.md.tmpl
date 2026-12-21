@@ -75,7 +75,7 @@ The bundled `rightmemory` skill tells the agent when to reach for each one and w
 ```yaml
 memory:
   provider: hindsight
-  api_key: @@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@   # or omit to use HINDSIGHT_API_KEY env var
+  api_key: your-api-key   # or omit to use HINDSIGHT_API_KEY env var
   bank_id: my-agent                    # defaults to the agent name
   recall_budget: 8000                  # optional, token budget for auto-recall
 ```
@@ -87,7 +87,7 @@ To change any of these later, edit the file and run `right restart <agent>`. To 
 If you'd rather keep the API key out of `agent.yaml`, leave `api_key` empty and set `HINDSIGHT_API_KEY` in the environment where `right up` runs:
 
 ```bash
-export HINDSIGHT_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_KEY=your-api-key
 right up
 ```
 

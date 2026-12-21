@@ -31,7 +31,7 @@ from hindsight_smolagents import create_hindsight_tools
 tools = create_hindsight_tools(
     bank_id="user-123",
     hindsight_api_url="https://api.hindsight.vectorize.io",
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_SMOLAGE@@",  # or set HINDSIGHT_API_KEY env var
+    api_key="hsk_...",  # or set HINDSIGHT_API_KEY env var
 )
 
 agent = CodeAgent(
@@ -131,7 +131,7 @@ from hindsight_smolagents import configure, create_hindsight_tools
 
 configure(
     hindsight_api_url="https://api.hindsight.vectorize.io",
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@",       # Or set HINDSIGHT_API_KEY env var
+    api_key="your-api-key",       # Or set HINDSIGHT_API_KEY env var
     budget="mid",                  # Recall budget: low/mid/high
     max_tokens=4096,               # Max tokens for recall results
     tags=["env:prod"],             # Tags for stored memories

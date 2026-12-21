@@ -21,7 +21,7 @@ from hindsight_pipecat import HindsightMemoryService
 memory = HindsightMemoryService(
     bank_id="user-123",
     hindsight_api_url="https://api.hindsight.vectorize.io",
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_PIPECAT@@",  # or set HINDSIGHT_API_KEY env var
+    api_key="hsk_...",  # or set HINDSIGHT_API_KEY env var
 )
 
 pipeline = Pipeline([
@@ -43,7 +43,7 @@ If you'd rather self-host:
 ```bash
 # 1. Start Hindsight
 pip install hindsight-all
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_ROO_COD@@
+export HINDSIGHT_API_LLM_API_KEY=your-openai-key
 hindsight-api
 ```
 
@@ -80,7 +80,7 @@ Memory accumulates across calls. By the third or fourth turn, recall starts surf
 HindsightMemoryService(
     bank_id="user-123",              # Required: memory bank to use
     hindsight_api_url="...",         # Hindsight API URL
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_PIPECAT@@",               # API key (Hindsight Cloud)
+    api_key="hsk_...",               # API key (Hindsight Cloud)
     recall_budget="mid",             # "low", "mid", or "high"
     recall_max_tokens=4096,          # Max tokens for recall results
     enable_recall=True,              # Inject memories before LLM
@@ -96,7 +96,7 @@ from hindsight_pipecat import configure
 
 configure(
     hindsight_api_url="https://api.hindsight.vectorize.io",  # Hindsight Cloud (default)
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_PIPECAT@@",
+    api_key="hsk_...",
     recall_budget="mid",
 )
 
@@ -125,7 +125,7 @@ A running Hindsight instance:
 **Self-hosted:**
 ```bash
 pip install hindsight-all
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_LLM_API_KEY=your-api-key
 hindsight-api  # starts on http://localhost:8888
 ```
 

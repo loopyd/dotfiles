@@ -16,7 +16,7 @@ A simple implementation that validates API keys against an environment variable 
 
 ```bash
 HINDSIGHT_API_TENANT_EXTENSION=hindsight_api.extensions.builtin.tenant:ApiKeyTenantExtension
-HINDSIGHT_API_TENANT_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MCP_SERVER_MD_H@@
+HINDSIGHT_API_TENANT_API_KEY=your-secret-key
 ```
 
 **No longer built in: SupabaseTenantExtension**
@@ -117,12 +117,12 @@ from hindsight_api.extensions import TenantExtension, TenantContext, Authenticat
 class JwtTenantExtension(TenantExtension):
     def __init__(self, config: dict[str, str]):
         super().__init__(config)
-        self.jwt_secret = @@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_EXTENSIONS_MD_S@@"jwt_secret")
+        self.jwt_secret = config.get("jwt_secret")
         if not self.jwt_secret:
             raise ValueError("HINDSIGHT_API_TENANT_JWT_SECRET is required")
 
     async def authenticate(self, context: RequestContext) -> TenantContext:
-        token = @@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_EXTENSIONS_MD_T@@
+        token = context.api_key
         if not token:
             # Optional headers dict is forwarded in HTTP/MCP error responses
             raise AuthenticationError("Bearer token required")
@@ -351,7 +351,7 @@ pip install my-extensions-package
 
 # Configure
 export HINDSIGHT_API_TENANT_EXTENSION=my_extensions.auth:JwtTenantExtension
-export HINDSIGHT_API_TENANT_JWT_SECRET=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_EXTENSIONS_MD_H_2@@
+export HINDSIGHT_API_TENANT_JWT_SECRET=your-secret
 
 # Run
 hindsight-api

@@ -33,7 +33,7 @@ To enable authentication, configure the API key tenant extension:
 
 ```bash
 export HINDSIGHT_API_TENANT_EXTENSION=hindsight_api.extensions.builtin.tenant:ApiKeyTenantExtension
-export HINDSIGHT_API_TENANT_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MCP_SERVER_MD_H@@
+export HINDSIGHT_API_TENANT_API_KEY=your-secret-key
 ```
 
 When authentication is enabled, include your API key in the `Authorization` header:
@@ -42,7 +42,7 @@ When authentication is enabled, include your API key in the `Authorization` head
 
 ```bash
 claude mcp add --transport http hindsight http://localhost:8888/mcp \
-  --header "Authorization: @@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MCP_SERVER_MD_A@@" \
+  --header "Authorization: Bearer your-secret-key" \
   --header "X-Bank-Id: my-bank"
 ```
 
@@ -56,7 +56,7 @@ Add to `~/.claude_desktop_config.json`:
     "hindsight": {
       "url": "http://localhost:8888/mcp",
       "headers": {
-        "Authorization": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MCP_SERVER_MD_A@@",
+        "Authorization": "Bearer your-secret-key",
         "X-Bank-Id": "my-bank"
       }
     }
@@ -68,7 +68,7 @@ Add to `~/.claude_desktop_config.json`:
 
 ```bash
 curl -X POST http://localhost:8888/mcp \
-  -H "Authorization: @@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MCP_SERVER_MD_A@@" \
+  -H "Authorization: Bearer your-secret-key" \
   -H "X-Bank-Id: my-bank" \
   -H "Content-Type: application/json" \
   -H "Accept: application/json, text/event-stream" \

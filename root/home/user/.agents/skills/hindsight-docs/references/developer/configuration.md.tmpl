@@ -40,7 +40,7 @@ The `DATABASE_SCHEMA` setting allows you to use a custom PostgreSQL schema inste
 
 ```bash
 # Example: Using a custom schema
-export HINDSIGHT_API_DATABASE_URL=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_39@@
+export HINDSIGHT_API_DATABASE_URL=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_9@@
 export HINDSIGHT_API_DATABASE_SCHEMA=hindsight
 ```
 
@@ -326,21 +326,21 @@ When `HINDSIGHT_API_LLM_PROVIDER=ollama`, Hindsight no longer sends the previous
 ```bash
 # Groq (recommended for fast inference)
 export HINDSIGHT_API_LLM_PROVIDER=groq
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A_2@@
+export HINDSIGHT_API_LLM_API_KEY=gsk_xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=openai/gpt-oss-20b
 # For free tier users: override to on_demand if you get service_tier errors
 # export HINDSIGHT_API_LLM_GROQ_SERVICE_TIER=on_demand
 
 # OpenAI
 export HINDSIGHT_API_LLM_PROVIDER=openai
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A@@
+export HINDSIGHT_API_LLM_API_KEY=sk-xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=gpt-4o
 # Optional: Use Flex Processing for 50% cost savings (with variable latency)
 # export HINDSIGHT_API_LLM_OPENAI_SERVICE_TIER=flex
 
 # OpenAI Responses API (/v1/responses)
 export HINDSIGHT_API_LLM_PROVIDER=openai-responses
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A@@
+export HINDSIGHT_API_LLM_API_KEY=sk-xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=gpt-5.6
 # Uses the OpenAI Responses API instead of chat/completions. Unlike
 # chat/completions, it supports reasoning together with function tools, so
@@ -351,14 +351,14 @@ export HINDSIGHT_API_LLM_MODEL=gpt-5.6
 
 # Gemini
 export HINDSIGHT_API_LLM_PROVIDER=gemini
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_3@@
+export HINDSIGHT_API_LLM_API_KEY=xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=gemini-2.0-flash
 # Optional: Use Gemini Flex for 50% cost savings (best-effort inference)
 # export HINDSIGHT_API_LLM_GEMINI_SERVICE_TIER=flex
 
 # Anthropic
 export HINDSIGHT_API_LLM_PROVIDER=anthropic
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A_3@@
+export HINDSIGHT_API_LLM_API_KEY=sk-ant-xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=claude-sonnet-4-20250514
 
 # Vertex AI (Google Cloud - uses native genai SDK)
@@ -376,7 +376,7 @@ export HINDSIGHT_API_LLM_MODEL=llama3
 
 # Ollama Cloud (hosted Ollama endpoint, requires API key)
 export HINDSIGHT_API_LLM_PROVIDER=ollama-cloud
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_5@@
+export HINDSIGHT_API_LLM_API_KEY=your-ollama-cloud-api-key
 export HINDSIGHT_API_LLM_MODEL=gemma3:12b
 
 # LM Studio (local, no API key)
@@ -393,14 +393,14 @@ export HINDSIGHT_API_LLM_PROVIDER=llamacpp
 # OpenAI-compatible endpoint (Chat Completions API, /v1/chat/completions)
 export HINDSIGHT_API_LLM_PROVIDER=openai
 export HINDSIGHT_API_LLM_BASE_URL=https://your-endpoint.com/v1
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_LLM_API_KEY=your-api-key
 export HINDSIGHT_API_LLM_MODEL=your-model-name
 
 # OpenAI-compatible endpoint (Responses API, /v1/responses)
 # Same as above but targets /v1/responses instead of /v1/chat/completions.
 export HINDSIGHT_API_LLM_PROVIDER=openai-responses
 export HINDSIGHT_API_LLM_BASE_URL=https://your-endpoint.com/v1
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_LLM_API_KEY=your-api-key
 export HINDSIGHT_API_LLM_MODEL=your-model-name
 
 # OpenAI Codex (ChatGPT Plus/Pro subscription - uses OAuth, no API key needed)
@@ -423,23 +423,23 @@ export HINDSIGHT_API_LLM_MODEL=claude-sonnet-4-5-20250929
 
 # Volcano Engine (ByteDance - OpenAI-compatible)
 export HINDSIGHT_API_LLM_PROVIDER=volcano
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_LLM_API_KEY=your-api-key
 export HINDSIGHT_API_LLM_BASE_URL=https://ark.cn-beijing.volces.com/api/v3
 export HINDSIGHT_API_LLM_MODEL=doubao-pro-32k
 
 # OpenRouter (OpenAI-compatible, access 100+ models)
 export HINDSIGHT_API_LLM_PROVIDER=openrouter
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_7@@
+export HINDSIGHT_API_LLM_API_KEY=your-openrouter-api-key
 export HINDSIGHT_API_LLM_MODEL=qwen/qwen3.5-9b
 
 # Requesty (OpenAI-compatible gateway)
 export HINDSIGHT_API_LLM_PROVIDER=requesty
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_8@@
+export HINDSIGHT_API_LLM_API_KEY=your-requesty-api-key
 export HINDSIGHT_API_LLM_MODEL=openai/gpt-4o-mini
 
 # DeepSeek (OpenAI-compatible, https://api.deepseek.com)
 export HINDSIGHT_API_LLM_PROVIDER=deepseek
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A@@
+export HINDSIGHT_API_LLM_API_KEY=sk-xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=deepseek-v4-flash
 # Notes:
 # - `deepseek-v4-flash` defaults to thinking mode at the API level (treated as
@@ -451,19 +451,19 @@ export HINDSIGHT_API_LLM_MODEL=deepseek-v4-flash
 
 # z.ai (Zhipu GLM series, OpenAI-compatible, https://z.ai)
 export HINDSIGHT_API_LLM_PROVIDER=zai
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_7@@
+export HINDSIGHT_API_LLM_API_KEY=your-zai-api-key
 export HINDSIGHT_API_LLM_MODEL=glm-4.5-flash  # or glm-4.5-air for the paid tier
 # Default base_url: https://api.z.ai/api/coding/paas/v4 (override with HINDSIGHT_API_LLM_BASE_URL if needed)
 
 # opencode-go (OpenAI-compatible)
 export HINDSIGHT_API_LLM_PROVIDER=opencode-go
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_8@@
+export HINDSIGHT_API_LLM_API_KEY=your-opencode-go-api-key
 export HINDSIGHT_API_LLM_MODEL=deepseek-v4-flash
 # Default base_url: https://opencode.ai/zen/go/v1 (override with HINDSIGHT_API_LLM_BASE_URL if needed)
 
 # Meta Model API (Muse Spark, OpenAI-compatible, https://ai.developer.meta.com)
 export HINDSIGHT_API_LLM_PROVIDER=meta
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_10@@
+export HINDSIGHT_API_LLM_API_KEY=your-meta-model-api-key
 export HINDSIGHT_API_LLM_MODEL=muse-spark-1.3
 # Default base_url: https://api.meta.ai/v1 (override with HINDSIGHT_API_LLM_BASE_URL if needed)
 # Muse Spark always reasons: leave HINDSIGHT_API_LLM_REASONING_EFFORT unset or set it to
@@ -496,7 +496,7 @@ export HINDSIGHT_API_LLM_MODEL=grok-4.5
 export HINDSIGHT_API_LLM_PROVIDER=bedrock
 export HINDSIGHT_API_LLM_MODEL=us.amazon.nova-2-lite-v1:0
 export AWS_ACCESS_KEY_ID=your-access-key
-export AWS_SECRET_ACCESS_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MCP_SERVER_MD_H@@
+export AWS_SECRET_ACCESS_KEY=your-secret-key
 export AWS_REGION_NAME=us-east-1
 # Optional: Use Flex tier for 50% cost savings (with variable latency)
 # export HINDSIGHT_API_LLM_BEDROCK_SERVICE_TIER=flex
@@ -504,12 +504,12 @@ export AWS_REGION_NAME=us-east-1
 # LiteLLM (100+ providers via LiteLLM SDK)
 # Azure OpenAI via LiteLLM
 export HINDSIGHT_API_LLM_PROVIDER=litellm
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_13@@
+export HINDSIGHT_API_LLM_API_KEY=your-azure-api-key
 export HINDSIGHT_API_LLM_MODEL=azure/gpt-4o
 
 # Together AI via LiteLLM
 export HINDSIGHT_API_LLM_PROVIDER=litellm
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_14@@
+export HINDSIGHT_API_LLM_API_KEY=your-together-api-key
 export HINDSIGHT_API_LLM_MODEL=together_ai/meta-llama/Llama-3-70b-chat-hf
 
 # No LLM (chunk storage + semantic search only, no API key needed)
@@ -559,7 +559,7 @@ export HINDSIGHT_API_LLM_PROVIDER=litellmrouter
 export HINDSIGHT_API_LLM_LITELLMROUTER_CONFIG='{
   "model_list": [
     {"model_name": "default",  "litellm_params": {"model": "openai/gpt-4o-mini", "api_key": "sk-..."}},
-    {"model_name": "fallback", "litellm_params": {"model": "anthropic/claude-sonnet-4-5", "api_key": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_17@@"}}
+    {"model_name": "fallback", "litellm_params": {"model": "anthropic/claude-sonnet-4-5", "api_key": "sk-ant-..."}}
   ],
   "fallbacks": [{"default": ["fallback"]}]
 }'
@@ -596,11 +596,11 @@ The strategy JSON supports three modes:
 ```bash
 # Primary OpenAI, failover to Groq then Anthropic
 export HINDSIGHT_API_LLM_PROVIDER=openai
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_15@@
+export HINDSIGHT_API_LLM_API_KEY=sk-...
 export HINDSIGHT_API_LLM_1_PROVIDER=groq
-export HINDSIGHT_API_LLM_1_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_16@@
+export HINDSIGHT_API_LLM_1_API_KEY=gsk-...
 export HINDSIGHT_API_LLM_2_PROVIDER=anthropic
-export HINDSIGHT_API_LLM_2_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_17@@
+export HINDSIGHT_API_LLM_2_API_KEY=sk-ant-...
 export HINDSIGHT_API_LLM_STRATEGY='{"mode": "failover"}'
 
 # Weighted round-robin: serve the primary 3x as often as member 1
@@ -613,7 +613,7 @@ export HINDSIGHT_API_LLM_STRATEGY='{"mode": "round-robin", "weights": [3, 1]}'
 
 ```bash
 export HINDSIGHT_API_LLM_PROVIDER=openai
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_15@@
+export HINDSIGHT_API_LLM_API_KEY=sk-...
 export HINDSIGHT_API_LLM_1_PROVIDER=ollama
 export HINDSIGHT_API_LLM_1_MODEL=qwen3:8b
 export HINDSIGHT_API_LLM_STRATEGY='{
@@ -733,7 +733,7 @@ Different memory operations have different requirements. **Retain** (fact extrac
 ```bash
 # Default LLM (used as fallback)
 export HINDSIGHT_API_LLM_PROVIDER=openai
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A@@
+export HINDSIGHT_API_LLM_API_KEY=sk-xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=gpt-4o
 
 # Use GPT-4o for retain (strong structured output)
@@ -741,7 +741,7 @@ export HINDSIGHT_API_RETAIN_LLM_MODEL=gpt-4o
 
 # Use faster/cheaper model for reflect
 export HINDSIGHT_API_REFLECT_LLM_PROVIDER=groq
-export HINDSIGHT_API_REFLECT_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A_2@@
+export HINDSIGHT_API_REFLECT_LLM_API_KEY=gsk_xxxxxxxxxxxx
 export HINDSIGHT_API_REFLECT_LLM_MODEL=llama-3.3-70b-versatile
 ```
 
@@ -750,7 +750,7 @@ export HINDSIGHT_API_REFLECT_LLM_MODEL=llama-3.3-70b-versatile
 ```bash
 # For Anthropic with tight rate limits (10k output tokens/minute)
 export HINDSIGHT_API_LLM_PROVIDER=anthropic
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A_3@@
+export HINDSIGHT_API_LLM_API_KEY=sk-ant-xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=claude-sonnet-4-20250514
 
 # Reduce concurrent requests for retain to avoid rate limits
@@ -1000,7 +1000,7 @@ export HINDSIGHT_API_EMBEDDINGS_LOCAL_MODEL=BAAI/bge-small-en-v1.5
 
 # OpenAI - cloud-based embeddings
 export HINDSIGHT_API_EMBEDDINGS_PROVIDER=openai
-export HINDSIGHT_API_EMBEDDINGS_OPENAI_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_18@@  # or reuses HINDSIGHT_API_LLM_API_KEY
+export HINDSIGHT_API_EMBEDDINGS_OPENAI_API_KEY=***  # or reuses HINDSIGHT_API_LLM_API_KEY
 export HINDSIGHT_API_EMBEDDINGS_OPENAI_MODEL=text-embedding-3-small  # 1536 dimensions by default
 # export HINDSIGHT_API_EMBEDDINGS_OPENAI_DIMENSIONS=384  # optional reduced output size
 
@@ -1011,7 +1011,7 @@ export HINDSIGHT_API_EMBEDDINGS_OPENAI_MODEL=text-embedding-3-small  # 1536 dime
 
 # Azure OpenAI - embeddings via Azure endpoint
 export HINDSIGHT_API_EMBEDDINGS_PROVIDER=openai
-export HINDSIGHT_API_EMBEDDINGS_OPENAI_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_13@@
+export HINDSIGHT_API_EMBEDDINGS_OPENAI_API_KEY=your-azure-api-key
 export HINDSIGHT_API_EMBEDDINGS_OPENAI_MODEL=text-embedding-3-small
 export HINDSIGHT_API_EMBEDDINGS_OPENAI_BASE_URL=https://your-resource.openai.azure.com/openai/deployments/your-deployment
 
@@ -1021,12 +1021,12 @@ export HINDSIGHT_API_EMBEDDINGS_TEI_URL=http://localhost:8080
 
 # OpenRouter - access 100+ embedding models
 export HINDSIGHT_API_EMBEDDINGS_PROVIDER=openrouter
-export HINDSIGHT_API_EMBEDDINGS_OPENROUTER_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_7@@  # or reuses HINDSIGHT_API_LLM_API_KEY
+export HINDSIGHT_API_EMBEDDINGS_OPENROUTER_API_KEY=your-openrouter-api-key  # or reuses HINDSIGHT_API_LLM_API_KEY
 export HINDSIGHT_API_EMBEDDINGS_OPENROUTER_MODEL=perplexity/pplx-embed-v1-0.6b
 
 # ZeroEntropy - zembed-1
 export HINDSIGHT_API_EMBEDDINGS_PROVIDER=zeroentropy
-export HINDSIGHT_API_EMBEDDINGS_ZEROENTROPY_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_EMBEDDINGS_ZEROENTROPY_API_KEY=your-api-key
 export HINDSIGHT_API_EMBEDDINGS_ZEROENTROPY_MODEL=zembed-1
 export HINDSIGHT_API_EMBEDDINGS_ZEROENTROPY_DIMENSIONS=1280
 # export HINDSIGHT_API_EMBEDDINGS_ZEROENTROPY_ENCODING_FORMAT=base64  # optional
@@ -1034,27 +1034,27 @@ export HINDSIGHT_API_EMBEDDINGS_ZEROENTROPY_DIMENSIONS=1280
 
 # Cohere - cloud-based embeddings
 export HINDSIGHT_API_EMBEDDINGS_PROVIDER=cohere
-export HINDSIGHT_API_EMBEDDINGS_COHERE_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_EMBEDDINGS_COHERE_API_KEY=your-api-key
 export HINDSIGHT_API_EMBEDDINGS_COHERE_MODEL=embed-english-v3.0  # 1024 dimensions
 # Optional: override output dimensions (for Matryoshka-capable models)
 # export HINDSIGHT_API_EMBEDDINGS_COHERE_OUTPUT_DIMENSIONS=512
 
 # Azure-hosted Cohere - embeddings via custom endpoint
 export HINDSIGHT_API_EMBEDDINGS_PROVIDER=cohere
-export HINDSIGHT_API_EMBEDDINGS_COHERE_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_13@@
+export HINDSIGHT_API_EMBEDDINGS_COHERE_API_KEY=your-azure-api-key
 export HINDSIGHT_API_EMBEDDINGS_COHERE_MODEL=embed-english-v3.0
 export HINDSIGHT_API_EMBEDDINGS_COHERE_BASE_URL=https://your-azure-cohere-endpoint.com
 
 # LiteLLM proxy - unified gateway for multiple providers
 export HINDSIGHT_API_EMBEDDINGS_PROVIDER=litellm
 export HINDSIGHT_API_EMBEDDINGS_LITELLM_API_BASE=http://localhost:4000
-export HINDSIGHT_API_EMBEDDINGS_LITELLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_19@@  # optional
+export HINDSIGHT_API_EMBEDDINGS_LITELLM_API_KEY=your-litellm-key  # optional
 export HINDSIGHT_API_EMBEDDINGS_LITELLM_MODEL=text-embedding-3-small  # or cohere/embed-english-v3.0
 # export HINDSIGHT_API_EMBEDDINGS_LITELLM_DIMENSIONS=1536  # optional: declare the width, skip the startup probe
 
 # Google - Gemini API (API key auth)
 export HINDSIGHT_API_EMBEDDINGS_PROVIDER=google
-export HINDSIGHT_API_EMBEDDINGS_GEMINI_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_3@@  # or reuses HINDSIGHT_API_LLM_API_KEY
+export HINDSIGHT_API_EMBEDDINGS_GEMINI_API_KEY=xxxxxxxxxxxx  # or reuses HINDSIGHT_API_LLM_API_KEY
 export HINDSIGHT_API_EMBEDDINGS_GEMINI_MODEL=gemini-embedding-001  # 768 dimensions (default)
 # export HINDSIGHT_API_EMBEDDINGS_GEMINI_OUTPUT_DIMENSIONALITY=768  # configurable: 256, 512, 768, 1024, etc.
 
@@ -1063,11 +1063,11 @@ export HINDSIGHT_API_EMBEDDINGS_PROVIDER=google
 export HINDSIGHT_API_EMBEDDINGS_GEMINI_MODEL=gemini-embedding-001
 export HINDSIGHT_API_EMBEDDINGS_VERTEXAI_PROJECT_ID=your-gcp-project-id  # falls back to HINDSIGHT_API_LLM_VERTEXAI_PROJECT_ID
 # export HINDSIGHT_API_EMBEDDINGS_VERTEXAI_REGION=us-central1  # falls back to HINDSIGHT_API_LLM_VERTEXAI_REGION
-# export HINDSIGHT_API_EMBEDDINGS_VERTEXAI_SERVICE_ACCOUNT_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_11@@  # falls back to LLM config, or uses ADC
+# export HINDSIGHT_API_EMBEDDINGS_VERTEXAI_SERVICE_ACCOUNT_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS@@  # falls back to LLM config, or uses ADC
 
 # LiteLLM SDK - direct API access without proxy server (recommended)
 export HINDSIGHT_API_EMBEDDINGS_PROVIDER=litellm-sdk
-export HINDSIGHT_API_EMBEDDINGS_LITELLM_SDK_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_20@@
+export HINDSIGHT_API_EMBEDDINGS_LITELLM_SDK_API_KEY=your-provider-api-key
 export HINDSIGHT_API_EMBEDDINGS_LITELLM_SDK_MODEL=cohere/embed-english-v3.0
 # Optional: request a specific output dimension when the provider supports it
 # export HINDSIGHT_API_EMBEDDINGS_LITELLM_SDK_OUTPUT_DIMENSIONS=768
@@ -1197,7 +1197,7 @@ export HINDSIGHT_API_RERANKER_TEI_URL=http://workstation:8081
 
 # Member 1: a hosted reranker to fall back on.
 export HINDSIGHT_API_RERANKER_1_PROVIDER=cohere
-export HINDSIGHT_API_RERANKER_1_COHERE_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_21@@
+export HINDSIGHT_API_RERANKER_1_COHERE_API_KEY=...
 
 # Member 2: last resort — no reranking, keep the fusion order rather than fail.
 export HINDSIGHT_API_RERANKER_2_PROVIDER=rrf
@@ -1256,12 +1256,12 @@ export HINDSIGHT_API_RERANKER_TEI_URL=http://localhost:8081
 
 # OpenRouter - access reranking models via OpenRouter
 export HINDSIGHT_API_RERANKER_PROVIDER=openrouter
-export HINDSIGHT_API_RERANKER_OPENROUTER_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_7@@  # or reuses HINDSIGHT_API_LLM_API_KEY
+export HINDSIGHT_API_RERANKER_OPENROUTER_API_KEY=your-openrouter-api-key  # or reuses HINDSIGHT_API_LLM_API_KEY
 export HINDSIGHT_API_RERANKER_OPENROUTER_MODEL=cohere/rerank-v3.5
 
 # Cohere - cloud-based reranking
 export HINDSIGHT_API_RERANKER_PROVIDER=cohere
-export HINDSIGHT_API_RERANKER_COHERE_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_RERANKER_COHERE_API_KEY=your-api-key
 export HINDSIGHT_API_RERANKER_COHERE_MODEL=rerank-english-v3.0
 
 # Any Cohere-compatible /rerank endpoint (Azure AI Foundry, Jina, Voyage, self-hosted BGE, etc.)
@@ -1278,42 +1278,42 @@ export HINDSIGHT_API_RERANKER_COHERE_MODEL=rerank-english-v3.0
 # base_url is the full invoke URL; for SiliconFlow you can also use the
 # dedicated `siliconflow` provider below.
 export HINDSIGHT_API_RERANKER_PROVIDER=cohere
-export HINDSIGHT_API_RERANKER_COHERE_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_RERANKER_COHERE_API_KEY=your-api-key
 export HINDSIGHT_API_RERANKER_COHERE_MODEL=rerank-english-v3.0  # whatever model the endpoint serves
 export HINDSIGHT_API_RERANKER_COHERE_BASE_URL=https://your-cohere-compatible-endpoint.com
 
 # ZeroEntropy - cloud-based reranking (state-of-the-art accuracy)
 export HINDSIGHT_API_RERANKER_PROVIDER=zeroentropy
-export HINDSIGHT_API_RERANKER_ZEROENTROPY_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_RERANKER_ZEROENTROPY_API_KEY=your-api-key
 export HINDSIGHT_API_RERANKER_ZEROENTROPY_MODEL=zerank-2  # or zerank-2-small
 # export HINDSIGHT_API_RERANKER_ZEROENTROPY_BASE_URL=https://your-custom-endpoint.com  # optional
 
 # SiliconFlow - cloud reranking via SiliconFlow's Cohere-compatible /rerank endpoint
 export HINDSIGHT_API_RERANKER_PROVIDER=siliconflow
-export HINDSIGHT_API_RERANKER_SILICONFLOW_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_RERANKER_SILICONFLOW_API_KEY=your-api-key
 export HINDSIGHT_API_RERANKER_SILICONFLOW_MODEL=BAAI/bge-reranker-v2-m3
 # export HINDSIGHT_API_RERANKER_SILICONFLOW_BASE_URL=https://api.siliconflow.cn/v1  # default
 
 # Alibaba Cloud DashScope - qwen3-rerank via Cohere-compatible /reranks endpoint
 export HINDSIGHT_API_RERANKER_PROVIDER=alibaba
-export HINDSIGHT_API_RERANKER_ALIBABA_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_13@@  # or set DASHSCOPE_API_KEY
+export HINDSIGHT_API_RERANKER_ALIBABA_API_KEY=your-dashscope-api-key  # or set DASHSCOPE_API_KEY
 export HINDSIGHT_API_RERANKER_ALIBABA_MODEL=qwen3-rerank  # default, can omit
 
 # LiteLLM proxy - unified gateway for multiple reranking providers (requires running LiteLLM proxy server)
 export HINDSIGHT_API_RERANKER_PROVIDER=litellm
 export HINDSIGHT_API_RERANKER_LITELLM_API_BASE=http://localhost:4000
-export HINDSIGHT_API_RERANKER_LITELLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_19@@  # optional
+export HINDSIGHT_API_RERANKER_LITELLM_API_KEY=your-litellm-key  # optional
 export HINDSIGHT_API_RERANKER_LITELLM_MODEL=cohere/rerank-english-v3.0  # or voyage/rerank-2, together_ai/...
 
 # LiteLLM SDK - direct API access without proxy (recommended for simplicity)
 export HINDSIGHT_API_RERANKER_PROVIDER=litellm-sdk
-export HINDSIGHT_API_RERANKER_LITELLM_SDK_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_23@@
+export HINDSIGHT_API_RERANKER_LITELLM_SDK_API_KEY=your-deepinfra-api-key
 export HINDSIGHT_API_RERANKER_LITELLM_SDK_MODEL=deepinfra/Qwen3-reranker-8B  # or cohere/rerank-english-v3.0, etc.
 
 # Google Discovery Engine - cloud-based semantic reranking
 export HINDSIGHT_API_RERANKER_PROVIDER=google
 export HINDSIGHT_API_RERANKER_GOOGLE_PROJECT_ID=your-gcp-project-id
-export HINDSIGHT_API_RERANKER_GOOGLE_SERVICE_ACCOUNT_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_24@@  # optional, uses ADC if unset
+export HINDSIGHT_API_RERANKER_GOOGLE_SERVICE_ACCOUNT_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M@@  # optional, uses ADC if unset
 export HINDSIGHT_API_RERANKER_GOOGLE_MODEL=semantic-ranker-default-004  # or semantic-ranker-fast-004
 
 # Jina MLX - Apple Silicon native reranking (no GPU/cloud required)
@@ -1350,13 +1350,13 @@ By default, Hindsight runs without authentication. For production deployments, e
 ```bash
 # Enable the built-in API key authentication
 export HINDSIGHT_API_TENANT_EXTENSION=hindsight_api.extensions.builtin.tenant:ApiKeyTenantExtension
-export HINDSIGHT_API_TENANT_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_25@@
+export HINDSIGHT_API_TENANT_API_KEY=your-secret-api-key
 ```
 
 When enabled, all requests must include the API key in the `Authorization` header:
 
 ```bash
-curl -H "Authorization: Bearer @@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_25@@" \
+curl -H "Authorization: Bearer your-secret-api-key" \
   http://localhost:8888/v1/default/banks
 ```
 
@@ -1670,7 +1670,7 @@ Fireworks AI's batch API is **not** OpenAI `/v1/batches`-compatible — it is a 
 ```bash
 # Fireworks batch retain (50% cost savings, async only)
 export HINDSIGHT_API_RETAIN_LLM_PROVIDER=fireworks
-export HINDSIGHT_API_RETAIN_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_26@@
+export HINDSIGHT_API_RETAIN_LLM_API_KEY=fw_xxxxxxxxxxxx
 export HINDSIGHT_API_RETAIN_LLM_MODEL=accounts/fireworks/models/llama-v3p1-8b-instruct
 export HINDSIGHT_API_FIREWORKS_ACCOUNT_ID=your-account-id
 export HINDSIGHT_API_RETAIN_BATCH_ENABLED=true
@@ -1934,7 +1934,7 @@ This OCR path uses MarkItDown's image converter hook. It applies to image inputs
 # Configure a dedicated OpenAI-compatible OCR/vision endpoint for MarkItDown OCR
 export HINDSIGHT_API_FILE_PARSER=markitdown
 export HINDSIGHT_API_FILE_PARSER_MARKITDOWN_OCR_ENABLED=true
-export HINDSIGHT_API_FILE_PARSER_MARKITDOWN_OCR_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_27@@
+export HINDSIGHT_API_FILE_PARSER_MARKITDOWN_OCR_API_KEY=your-vision-api-key
 export HINDSIGHT_API_FILE_PARSER_MARKITDOWN_OCR_BASE_URL=https://vision.example/v1
 export HINDSIGHT_API_FILE_PARSER_MARKITDOWN_OCR_MODEL=ocr-or-vision-model
 # Optional custom headers for proxies / request tracing
@@ -1955,7 +1955,7 @@ Cloud-based extraction via [Vectorize Iris](https://docs.vectorize.io/build-depl
 ```bash
 # Use iris as the only parser
 export HINDSIGHT_API_FILE_PARSER=iris
-export HINDSIGHT_API_FILE_PARSER_IRIS_TOKEN=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_28@@
+export HINDSIGHT_API_FILE_PARSER_IRIS_TOKEN=your-vectorize-token
 export HINDSIGHT_API_FILE_PARSER_IRIS_ORG_ID=your-org-id
 
 # Or: try iris first, fall back to markitdown if iris fails or rejects the file type
@@ -1975,7 +1975,7 @@ Cloud-based extraction via [LlamaParse](https://docs.cloud.llamaindex.ai/llamapa
 ```bash
 # Use llama_parse as the only parser
 export HINDSIGHT_API_FILE_PARSER=llama_parse
-export HINDSIGHT_API_FILE_PARSER_LLAMA_PARSE_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_29@@
+export HINDSIGHT_API_FILE_PARSER_LLAMA_PARSE_API_KEY=llx-your-api-key
 
 # Or: try llama_parse first, fall back to markitdown
 export HINDSIGHT_API_FILE_PARSER=llama_parse,markitdown
@@ -2025,8 +2025,8 @@ For S3-compatible providers that don't expose AWS-style regions (MinIO, Cloudfla
 export HINDSIGHT_API_FILE_STORAGE_TYPE=s3
 export HINDSIGHT_API_FILE_STORAGE_S3_BUCKET=my-hindsight-files
 export HINDSIGHT_API_FILE_STORAGE_S3_REGION=us-east-1
-export HINDSIGHT_API_FILE_STORAGE_S3_ACCESS_KEY_ID=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_38@@
-export HINDSIGHT_API_FILE_STORAGE_S3_SECRET_ACCESS_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_30@@
+export HINDSIGHT_API_FILE_STORAGE_S3_ACCESS_KEY_ID=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_6@@
+export HINDSIGHT_API_FILE_STORAGE_S3_SECRET_ACCESS_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_2@@
 
 # S3-compatible (MinIO, Cloudflare R2, etc.)
 export HINDSIGHT_API_FILE_STORAGE_TYPE=s3
@@ -2034,7 +2034,7 @@ export HINDSIGHT_API_FILE_STORAGE_S3_BUCKET=my-bucket
 export HINDSIGHT_API_FILE_STORAGE_S3_REGION=auto
 export HINDSIGHT_API_FILE_STORAGE_S3_ENDPOINT=https://your-minio.example.com
 export HINDSIGHT_API_FILE_STORAGE_S3_ACCESS_KEY_ID=minioadmin
-export HINDSIGHT_API_FILE_STORAGE_S3_SECRET_ACCESS_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_31@@
+export HINDSIGHT_API_FILE_STORAGE_S3_SECRET_ACCESS_KEY=minioadmin
 
 # Tigris (S3-compatible, single global endpoint)
 export HINDSIGHT_API_FILE_STORAGE_TYPE=s3
@@ -2042,7 +2042,7 @@ export HINDSIGHT_API_FILE_STORAGE_S3_BUCKET=my-hindsight-bucket
 export HINDSIGHT_API_FILE_STORAGE_S3_REGION=auto
 export HINDSIGHT_API_FILE_STORAGE_S3_ENDPOINT=https://t3.storage.dev
 export HINDSIGHT_API_FILE_STORAGE_S3_ACCESS_KEY_ID=tid_your_access_key
-export HINDSIGHT_API_FILE_STORAGE_S3_SECRET_ACCESS_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_32@@
+export HINDSIGHT_API_FILE_STORAGE_S3_SECRET_ACCESS_KEY=tsec_your_secret_key
 ```
 
 #### Google Cloud Storage
@@ -2056,7 +2056,7 @@ export HINDSIGHT_API_FILE_STORAGE_S3_SECRET_ACCESS_KEY=@@DOTFILES:SECRET_AGENTS_
 export HINDSIGHT_API_FILE_STORAGE_TYPE=gcs
 export HINDSIGHT_API_FILE_STORAGE_GCS_BUCKET=my-hindsight-files
 # Optional: use service account key file (otherwise falls back to ADC)
-export HINDSIGHT_API_FILE_STORAGE_GCS_SERVICE_ACCOUNT_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_11@@
+export HINDSIGHT_API_FILE_STORAGE_GCS_SERVICE_ACCOUNT_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS@@
 ```
 
 #### Azure Blob Storage
@@ -2071,7 +2071,7 @@ export HINDSIGHT_API_FILE_STORAGE_GCS_SERVICE_ACCOUNT_KEY=@@DOTFILES:SECRET_AGEN
 export HINDSIGHT_API_FILE_STORAGE_TYPE=azure
 export HINDSIGHT_API_FILE_STORAGE_AZURE_CONTAINER=hindsight-files
 export HINDSIGHT_API_FILE_STORAGE_AZURE_ACCOUNT_NAME=mystorageaccount
-export HINDSIGHT_API_FILE_STORAGE_AZURE_ACCOUNT_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_34@@
+export HINDSIGHT_API_FILE_STORAGE_AZURE_ACCOUNT_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_5@@
 ```
 
 #### Storage Backend Comparison
@@ -2259,7 +2259,7 @@ When a bank-level `mcp_enabled_tools` is set, tools not in the list return a cle
 By default, the MCP endpoint is open. For production deployments, set `HINDSIGHT_API_MCP_AUTH_TOKEN` to require Bearer token authentication:
 
 ```bash
-export HINDSIGHT_API_MCP_AUTH_TOKEN=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_35@@
+export HINDSIGHT_API_MCP_AUTH_TOKEN=your-secret-token
 ```
 
 Clients must then include the token in the `Authorization` header. See [MCP Server documentation](./mcp-server.md#authentication) for details.
@@ -2612,10 +2612,10 @@ The Control Plane is the web UI for managing memory banks.
 export HINDSIGHT_CP_DATAPLANE_API_URL=http://api.example.com:8888
 
 # Authenticate to an auth-protected API service
-export HINDSIGHT_CP_DATAPLANE_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_36@@
+export HINDSIGHT_CP_DATAPLANE_API_KEY=my-dataplane-bearer-token
 
 # Protect the Control Plane with an access key
-export HINDSIGHT_CP_ACCESS_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_37@@
+export HINDSIGHT_CP_ACCESS_KEY=my-secret-key
 ```
 
 ### Hierarchical Configuration
@@ -2848,21 +2848,21 @@ See `docker/compose-examples/` directory for:
 
 ```bash
 # API Service
-HINDSIGHT_API_DATABASE_URL=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_DEVELOPMENT_MD__2@@
+HINDSIGHT_API_DATABASE_URL=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_DEVELOPMENT_MD_@@
 # HINDSIGHT_API_DATABASE_SCHEMA=public  # optional, defaults to 'public'
 HINDSIGHT_API_LLM_PROVIDER=groq
-HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A_2@@
+HINDSIGHT_API_LLM_API_KEY=gsk_xxxxxxxxxxxx
 
 # Authentication (optional, recommended for production)
 # HINDSIGHT_API_TENANT_EXTENSION=hindsight_api.extensions.builtin.tenant:ApiKeyTenantExtension
-# HINDSIGHT_API_TENANT_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_25@@
+# HINDSIGHT_API_TENANT_API_KEY=your-secret-api-key
 
 # File storage (optional, defaults to PostgreSQL native storage)
 # HINDSIGHT_API_FILE_STORAGE_TYPE=s3
 # HINDSIGHT_API_FILE_STORAGE_S3_BUCKET=my-hindsight-files
 # HINDSIGHT_API_FILE_STORAGE_S3_REGION=us-east-1
-# HINDSIGHT_API_FILE_STORAGE_S3_ACCESS_KEY_ID=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_38@@
-# HINDSIGHT_API_FILE_STORAGE_S3_SECRET_ACCESS_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_30@@
+# HINDSIGHT_API_FILE_STORAGE_S3_ACCESS_KEY_ID=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_6@@
+# HINDSIGHT_API_FILE_STORAGE_S3_SECRET_ACCESS_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_CONFIGURATION_M_2@@
 
 # Control Plane
 HINDSIGHT_CP_DATAPLANE_API_URL=http://localhost:8888

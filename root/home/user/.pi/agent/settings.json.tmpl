@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.5.0",
+  "lastChangelogVersion": "1.10.0",
   "defaultProvider": "ninerouter",
   "defaultModel": "qwen-combo",
   "defaultThinkingLevel": "xhigh",
@@ -45,7 +45,7 @@
     "skipPrompt": false
   },
   "packages": [
-    "npm:context-mode",
+    "npm:context-mode@2.2.23",
     "npm:@plannotator/pi-extension",
     "npm:pi-mcp-adapter",
     "npm:pi-subagents",
@@ -67,11 +67,11 @@
         "thinking": "medium"
       },
       "reviewer": {
-        "thinking": "high"
+        "thinking": "medium"
       },
       "context-builder": {
         "model": "ninerouter/gpt-combo",
-        "thinking": "high"
+        "thinking": "medium"
       },
       "researcher": {
         "thinking": "xhigh"
@@ -96,9 +96,10 @@
   ],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.84.0",
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.46.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.91.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
     "{\"source\":\"npm:@nguyenquangthai/pi-ask@0.2.1\",\"scope\":\"user\"}": "0.2.1",
     "{\"source\":\"npm:@sting8k/pi-vcc@0.10.0\",\"scope\":\"user\"}": "0.10.0"
-  }
+  },
+  "cacheWarming": "streaming"
 }

@@ -150,7 +150,7 @@ from hindsight_langgraph import configure, create_hindsight_tools
 
 configure(
     hindsight_api_url="http://localhost:8888",
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@",       # Or set HINDSIGHT_API_KEY env var
+    api_key="your-api-key",       # Or set HINDSIGHT_API_KEY env var
     budget="mid",                  # Recall budget: low/mid/high
     max_tokens=4096,               # Max tokens for recall results
     tags=["env:prod"],             # Tags for stored memories
@@ -197,15 +197,15 @@ from typing import Optional
 from langgraph.graph import MessagesState
 
 class AgentState(MessagesState):
-    @@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_LANGGRA_2@@: Optional[str] = None
+    memory_context: Optional[str] = None
 
 recall = create_recall_node(
     client=client,
     bank_id="user-123",
-    output_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_LANGGRA_2@@",
+    output_key="memory_context",
 )
 
-# In your agent node, read state["@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_LANGGRA_2@@"] and prepend it
+# In your agent node, read state["memory_context"] and prepend it
 # to the system prompt before calling the model.
 ```
 
@@ -220,7 +220,7 @@ recall = create_recall_node(
 
 ### Memory Nodes
 
-- **SystemMessage ordering.** The recall node adds a `SystemMessage` with recalled memories. Because `MessagesState` uses `add_messages` (which appends), this message appears after existing messages rather than at position 0. The message has a stable ID (`hindsight_@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_LANGGRA_2@@`) so it is updated rather than duplicated across invocations. If your LLM provider requires system messages first, sort or filter messages in your agent node before passing them to the model.
+- **SystemMessage ordering.** The recall node adds a `SystemMessage` with recalled memories. Because `MessagesState` uses `add_messages` (which appends), this message appears after existing messages rather than at position 0. The message has a stable ID (`hindsight_memory_context`) so it is updated rather than duplicated across invocations. If your LLM provider requires system messages first, sort or filter messages in your agent node before passing them to the model.
 
 ### Error Handling
 

@@ -75,7 +75,7 @@ CPU vs GPU: 2 vCPUs on CPU-only is fine for development and basic workloads. For
 Run everything in one container with embedded PostgreSQL:
 
 ```bash
-export OPENAI_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_INSTALLATION_MD@@
+export OPENAI_API_KEY=sk-xxx
 
 docker run -it --pull always --name hindsight --restart unless-stopped --shm-size=1g -p 8888:8888 -p 9999:9999 \
   -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \
@@ -180,15 +180,15 @@ cosign verify ghcr.io/vectorize-io/hindsight:<tag> \
 # Install with built-in PostgreSQL
 helm install hindsight oci://ghcr.io/vectorize-io/charts/hindsight \
   --set api.llm.provider=groq \
-  --set api.llm.apiKey=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A_2@@ \
+  --set api.llm.apiKey=gsk_xxxxxxxxxxxx \
   --set postgresql.enabled=true
 
 # Or use external PostgreSQL
 helm install hindsight oci://ghcr.io/vectorize-io/charts/hindsight \
   --set api.llm.provider=groq \
-  --set api.llm.apiKey=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A_2@@ \
+  --set api.llm.apiKey=gsk_xxxxxxxxxxxx \
   --set postgresql.enabled=false \
-  --set api.database.url=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_INSTALLATION_MD_3@@
+  --set api.database.url=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_INSTALLATION_MD_2@@
 
 # Install a specific version
 helm install hindsight oci://ghcr.io/vectorize-io/charts/hindsight --version 0.1.3
@@ -238,7 +238,7 @@ For development and testing, Hindsight can run with an embedded PostgreSQL (pg0)
 
 ```bash
 export HINDSIGHT_API_LLM_PROVIDER=groq
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A_2@@
+export HINDSIGHT_API_LLM_API_KEY=gsk_xxxxxxxxxxxx
 
 hindsight-api
 ```
@@ -252,7 +252,7 @@ For production, connect to your own PostgreSQL instance:
 ```bash
 export HINDSIGHT_API_DATABASE_URL=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_INSTALLATION_MD_4@@
 export HINDSIGHT_API_LLM_PROVIDER=groq
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A_2@@
+export HINDSIGHT_API_LLM_API_KEY=gsk_xxxxxxxxxxxx
 
 hindsight-api
 ```

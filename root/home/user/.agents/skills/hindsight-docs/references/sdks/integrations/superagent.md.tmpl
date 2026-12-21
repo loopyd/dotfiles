@@ -25,9 +25,9 @@ Guard and Redact run on every `retain` by default, so the example below calls Su
 | `OPENAI_API_KEY`     | Backs the `guard_model` / `redact_model` (e.g. `openai/gpt-4.1-nano`). Any [supported LLM provider](https://docs.superagent.sh/sdk) works. |
 
 ```bash
-export HINDSIGHT_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_SUPERAG@@
-export SUPERAGENT_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_SUPERAG_2@@
-export OPENAI_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_SUPERAG_3@@
+export HINDSIGHT_API_KEY=hs-...
+export SUPERAGENT_API_KEY=sa-...
+export OPENAI_API_KEY=sk-...
 ```
 
 `SafeHindsight` connects to [Hindsight Cloud](https://ui.hindsight.vectorize.io/signup) (`https://api.hindsight.vectorize.io`) by default, using `HINDSIGHT_API_KEY`. To target a [self-hosted server](https://hindsight.vectorize.io/developer/installation) instead, pass `hindsight_api_url="http://localhost:8888"`.

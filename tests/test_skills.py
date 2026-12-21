@@ -128,6 +128,14 @@ class SkillsSyncTests(unittest.TestCase):
         self.assertIn('@@DOTFILES:', captured)
         self.assertNotIn('synthetic-credential-12345', captured)
 
+    def test_skill_documentation_code_identifiers_are_not_scrubbed(self):
+        (self.skill.parent / 'rules.md').write_text('auth_token: self.auth_token\ncancel_token: CancellationToken\n')
+        self.run_sync('sync')
+        captured = (self.repo / 'root/home/user/.agents/skills/example/rules.md.tmpl').read_text()
+        self.assertIn('auth_token: self.auth_token', captured)
+        self.assertIn('cancel_token: CancellationToken', captured)
+        self.assertNotIn('@@DOTFILES:', captured)
+
     def test_source_symlinks_and_escape_fail_before_writes(self):
         link = self.skill.parent / 'outside.md'
         link.symlink_to(self.skill)

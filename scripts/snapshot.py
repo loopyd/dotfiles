@@ -107,8 +107,12 @@ class Scrubber:
                 break
             except (ValueError, TypeError):
                 pass
+        skill_document = label.startswith(('.agents/skills/', '.pi/agent/agents/'))
         for match in ASSIGNMENT.finditer(text):
-            self.remember(match.group(2).strip().rstrip(','), label + '_' + match.group(1), match.group(1))
+            value = match.group(2).strip().rstrip(',')
+            if skill_document and not re.search(r'[0-9/+=@]', value):
+                continue
+            self.remember(value, label + '_' + match.group(1), match.group(1))
         for match in TOKEN.finditer(text):
             self.remember(match.group(), label + '_credential')
         for match in URL_CREDENTIAL.finditer(text):

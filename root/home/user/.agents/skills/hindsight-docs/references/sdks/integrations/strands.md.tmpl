@@ -30,7 +30,7 @@ from hindsight_strands import create_hindsight_tools
 tools = create_hindsight_tools(
     bank_id="user-123",
     hindsight_api_url="https://api.hindsight.vectorize.io",
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_STRANDS@@",  # or set HINDSIGHT_API_KEY env var
+    api_key="hsk_...",  # or set HINDSIGHT_API_KEY env var
 )
 
 agent = Agent(tools=tools)
@@ -67,13 +67,13 @@ from hindsight_strands import create_hindsight_tools, memory_instructions
 tools = create_hindsight_tools(
     bank_id="user-123",
     hindsight_api_url="https://api.hindsight.vectorize.io",
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_STRANDS@@",
+    api_key="hsk_...",
 )
 
 memories = memory_instructions(
     bank_id="user-123",
     hindsight_api_url="https://api.hindsight.vectorize.io",
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_STRANDS@@",
+    api_key="hsk_...",
 )
 
 agent = Agent(
@@ -96,7 +96,7 @@ from hindsight_strands import create_hindsight_tools, memory_instructions
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    client = Hindsight(base_url="https://api.hindsight.vectorize.io", api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_STRANDS@@")
+    client = Hindsight(base_url="https://api.hindsight.vectorize.io", api_key="hsk_...")
     app.state.hindsight_client = client
     try:
         yield
@@ -125,7 +125,7 @@ Include only the tools you need:
 tools = create_hindsight_tools(
     bank_id="user-123",
     hindsight_api_url="https://api.hindsight.vectorize.io",
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_STRANDS@@",
+    api_key="hsk_...",
     enable_retain=True,
     enable_recall=True,
     enable_reflect=False,  # Omit reflect
@@ -141,7 +141,7 @@ from hindsight_strands import configure, create_hindsight_tools
 
 configure(
     hindsight_api_url="http://localhost:8888",
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@",       # Or set HINDSIGHT_API_KEY env var
+    api_key="your-api-key",       # Or set HINDSIGHT_API_KEY env var
     budget="mid",                  # Recall budget: low/mid/high
     max_tokens=4096,               # Max tokens for recall results
     tags=["env:prod"],             # Tags for stored memories

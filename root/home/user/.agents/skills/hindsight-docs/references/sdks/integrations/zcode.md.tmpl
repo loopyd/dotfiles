@@ -15,7 +15,7 @@ Persistent memory for [ZCode](https://zcode.z.ai) — Z.ai's GLM desktop coding 
 pip install hindsight-zcode
 
 # Install the hooks (defaults to Hindsight Cloud)
-hindsight-zcode install --api-url https://api.hindsight.vectorize.io --api-token @@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+hindsight-zcode install --api-url https://api.hindsight.vectorize.io --api-token your-api-key
 
 # Restart ZCode — memory is live
 ```
@@ -49,7 +49,7 @@ When installed this way, ZCode registers the hooks automatically (no config-file
 ```json
 {
   "hindsightApiUrl": "https://api.hindsight.vectorize.io",
-  "hindsightApiToken": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_ZCODE_M@@"
+  "hindsightApiToken": "hsk_your_token"
 }
 ```
 
@@ -95,7 +95,7 @@ Connect to a running Hindsight server (cloud or self-hosted) via `~/.hindsight/z
 ```json
 {
   "hindsightApiUrl": "https://api.hindsight.vectorize.io",
-  "hindsightApiToken": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_ZCODE_M@@"
+  "hindsightApiToken": "hsk_your_token"
 }
 ```
 

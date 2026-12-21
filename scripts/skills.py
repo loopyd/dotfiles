@@ -23,6 +23,7 @@ def unreadable(error):
 
 def plan(home, repo, values):
     scrubber = Scrubber(home)
+    scrubber.values.update({key: value for key, value in values.items() if isinstance(value, str)})
     collected = {}
     excluded = []
     for prefix in ROOTS:

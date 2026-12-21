@@ -11,7 +11,7 @@
       "source": "root/home/user/.agents/skills/9router/SKILL.md.tmpl",
       "target": ".agents/skills/9router/SKILL.md",
       "mode": "0600",
-      "sha256": "78921d7feb6ea4ec3bd3b93e36330e6379f2d7f1aadacc0cfba2ec21f4c0e2d5"
+      "sha256": "a40c2a7ed888fdaf9225287582b80e385250bb8f8f2740ce8788c103bc19ff88"
     },
     {
       "source": "root/home/user/.agents/skills/9router/agents/openai.yaml.tmpl",
@@ -23,7 +23,7 @@
       "source": "root/home/user/.agents/skills/hindsight-coding-agent/SKILL.md.tmpl",
       "target": ".agents/skills/hindsight-coding-agent/SKILL.md",
       "mode": "0600",
-      "sha256": "3ac84e6a51f71fc602be1d16c4c9c852c042324de90f5f74632f4faa47149db8"
+      "sha256": "cb248720378d08908e8e2dd7b8e7701b8aef2ce59baa1c5c5ddc2aa76ade2b6e"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-coding-agent/agents/openai.yaml.tmpl",
@@ -47,7 +47,7 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/best-practices.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/best-practices.md",
       "mode": "0600",
-      "sha256": "0640f08d248e8a32b8598dbcef79e82eda2d0fae3db513f624150513f79f9c42"
+      "sha256": "02b662e11174fc8b7a1709b4ebac9e8c4a81a50667dded2e2d27840b0f3d7d1b"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/changelog/index.md.tmpl",
@@ -383,7 +383,7 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/api/memory-banks.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/developer/api/memory-banks.md",
       "mode": "0600",
-      "sha256": "92bc3f1a70b7c67158acb3a2eaec0ac10029814fce53634377f2dfda639974d2"
+      "sha256": "68baffb20e888a7f15c34012d45ac078fbf7cabf9b26511aa5fb00b6ce8691b0"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/api/mental-models.md.tmpl",
@@ -401,7 +401,7 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/api/quickstart.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/developer/api/quickstart.md",
       "mode": "0600",
-      "sha256": "9a5af95b667a71f87235b180a1c7cc95562f48cd0eedc3cc243df0fdb06a5572"
+      "sha256": "6fb3021a15bd7ad7a202766105718f8b4192d398908216cc930dcf15f000dbae"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/api/recall.md.tmpl",
@@ -431,19 +431,19 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/configuration.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/developer/configuration.md",
       "mode": "0600",
-      "sha256": "ed5205af8a9c14409e96404c1af347a010252ff41c1e877d2e3940bd626ab518"
+      "sha256": "f9ae5dbc2509eb5e071a682b9c537a1aa5535f6641f7df922feea47091a8e3e0"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/development.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/developer/development.md",
       "mode": "0600",
-      "sha256": "6d811209eb198be26f4557ac7ce67329a493d20f44b91781c65cd5cf87c33c50"
+      "sha256": "b0ff6fd54c971c8befcd7d017a2abcc7cb79aa7b1b76d36e3cb1836309fd971f"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/extensions.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/developer/extensions.md",
       "mode": "0600",
-      "sha256": "a81b7ae2578c3e259435e28dc3795cfde2cc6843761c850e0789cbc676e49cd5"
+      "sha256": "226d28c9b62f8d6f9f671db1d5b26ab92be45c52828f98b2f38f28caa36b3dda"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/index.md.tmpl",
@@ -455,7 +455,7 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/installation.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/developer/installation.md",
       "mode": "0600",
-      "sha256": "4bc2cfe2c44af921f64b442f3fe10186bf81af10d259966d6048f7a755e45db9"
+      "sha256": "643f197ce3fe251d6f4165babb601ed570fda8272a67bea6b4d76493fcf15128"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/knowledge-pages.md.tmpl",
@@ -467,13 +467,13 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/mcp-server.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/developer/mcp-server.md",
       "mode": "0600",
-      "sha256": "ccfc3f970a343d2e0d3fa8d3309f17a3e71bc1f6195827debb26a6658b4ccb0d"
+      "sha256": "1a7b4e3916728d10c4d043857193691a49e4988052e2a462a94096fb9e8616a0"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/memory-defense/index.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/developer/memory-defense/index.md",
       "mode": "0600",
-      "sha256": "428a3ec5396503790aefd6eec826068accc3962838e2c992a51eaebb8951dc90"
+      "sha256": "31be1ae87c0d7a701d72f3367e6cc70f0e888c2ff452cc121e16af18e3577bb6"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/mental-models.md.tmpl",
@@ -485,7 +485,7 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/models.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/developer/models.md",
       "mode": "0600",
-      "sha256": "2209155d1a44f339df6e51b13882410955f25825a64e1a1cd38701e1fc2bca7f"
+      "sha256": "bb92731a14091d0b12e9145cea3dc40ca61aaa99f0a416adf8d5c6b2c98e9f54"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/developer/monitoring.md.tmpl",
@@ -557,25 +557,25 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/faq.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/faq.md",
       "mode": "0600",
-      "sha256": "f0a362c38e845ce1065a805c47f537b62b13448db7717a9aa43acfd756088780"
+      "sha256": "9769216ed8bd104b796a4ab6ff5317fa02632a8da596875d92fd547211dd5cd1"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/openapi.json.tmpl",
       "target": ".agents/skills/hindsight-docs/references/openapi.json",
       "mode": "0600",
-      "sha256": "1d83d10ed3957ff657d79dcb24415517ba899b9585fb727d15dedab6bdb859cd"
+      "sha256": "50fc69e6cfe420fdd782fc40d6aa2485eadfdbadeb56d809900faf8e45567988"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/cli.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/cli.md",
       "mode": "0600",
-      "sha256": "00ce446b9c777ac90c28a0d73a85273a227cc2c8db97e9af66602713c0ca31ae"
+      "sha256": "30981387c6b0d36ec7116b6611f5de532773fec1f0371f476369372b95628fe0"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/embed.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/embed.md",
       "mode": "0600",
-      "sha256": "bb242e1ff809b84e453104ca6fe76a3a3a8edcf9502e12e4f35288128684fc40"
+      "sha256": "a0da499e93e2baab4722ea12d0337f2fd42eca5586dfaeefaa7b8f575e035ad0"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/go.md.tmpl",
@@ -599,31 +599,31 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/ag2.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/ag2.md",
       "mode": "0600",
-      "sha256": "6eea4c466357f45327cc0c6f229f2d41069075072cb5e151fca1ea3eab344f25"
+      "sha256": "fd47a75d7792f598228e982255151a0d19f2dee5e9b9cc1b5d3061123dbee423"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/agent-framework.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/agent-framework.md",
       "mode": "0600",
-      "sha256": "87b823e0987878a20b4db83568c8185df475e7b801c3da7acd3f3bc270be107f"
+      "sha256": "379b198e1f4ad33b02f15c4e0147fdfa7b70e30e6cc74eb324c3f556561f3c72"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/agent-plugin.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/agent-plugin.md",
       "mode": "0600",
-      "sha256": "3182f3360a9df3a3d8164c26f9132718fa838e1607fd924f7f0e9211042d5ead"
+      "sha256": "8577a2048140d73a6000ffd796732d93091eb4ab6d195abe0b3bf983368f06f3"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/agentcore.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/agentcore.md",
       "mode": "0600",
-      "sha256": "b2172609228d36e8c2b4a61ff042e193b17d30997e79783ddb3f7ff0e0e742e9"
+      "sha256": "9d28ef2cf3194e89c3500e291960aaf290feda68a7c588ba6469baf13c65a011"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/agno.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/agno.md",
       "mode": "0600",
-      "sha256": "7db6dd0426654b9dc22a56a57effa9fe903aa05be3e58184c491047dd49ae9aa"
+      "sha256": "bf2f10fa77d321741f0d17bfecc98a9728f59eb2871450b6ce7c7ee0ae195710"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/ai-sdk.md.tmpl",
@@ -635,13 +635,13 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/aider.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/aider.md",
       "mode": "0600",
-      "sha256": "cef3e33998c9bfad124624dd5539bba127dcf80b4e110d164fc3f855aceb2910"
+      "sha256": "4d82748278808e7de49ca5ca66727e6e8a9d679b9f9ac1e66e11aa71695ad4e6"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/autogen.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/autogen.md",
       "mode": "0600",
-      "sha256": "182fee7f54227d2232149cef02830fd4a903eb906be0a81dfaa4049913e1eecf"
+      "sha256": "70ab63c4c2f4a19ad4b72c36f998e9d9e0549a57efe24809f9f893a72e5df59d"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/chat.md.tmpl",
@@ -665,19 +665,19 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/claude-code.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/claude-code.md",
       "mode": "0600",
-      "sha256": "cfe15e776873a53993faf1ecd66a1aa504dab9137e5f885c5f6f2b24d9255d49"
+      "sha256": "9a0477fc7dccce9ac05fd78910ecc55dcce8534d197cbdfbe86dd701fe7b1916"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/cline.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/cline.md",
       "mode": "0600",
-      "sha256": "fac48778fbd663c4ba822fe2866a61639850ee31ac26078397b6b78131483059"
+      "sha256": "96fc9e44197916e5f39cc61087c34765fc82981afe2433db3daddb883b30b71c"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/codex.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/codex.md",
       "mode": "0600",
-      "sha256": "eae5a7aeab7b6426c22be968bbdc186ccd3aff1df04edb7fb39269a7f28e5f44"
+      "sha256": "e1bac0e8f9f5eaa6ad8b30f6f1b846e633ac75d3772f11709cd283e78226a90e"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/coding-agents.md.tmpl",
@@ -689,43 +689,43 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/composio.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/composio.md",
       "mode": "0600",
-      "sha256": "1b6fcf8420ea452cfe05976f73d8a20fe62622760cd09712eb170a6160bea8c7"
+      "sha256": "6ae842cf9e0874f62433f524001d65dde1b3b5389a4ee2625e0f0b9b7cc904fd"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/context-forge.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/context-forge.md",
       "mode": "0600",
-      "sha256": "9b365c1e6d66836363983e6ab7b96e0a2af40208b634232b5e06492cd89c3ebb"
+      "sha256": "e1de20e76b6727d267df5f2be976680a3ceac8716190de3e9160b59dac0bf9f8"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/continue.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/continue.md",
       "mode": "0600",
-      "sha256": "c53c0f9df2dcfd9c1f9ebbf6a7cae2f60444d5450fe2e00ca99984291ce539a6"
+      "sha256": "2ad717350cf83e8ce95aa5c4fed640a06d67d5f43fe4a839b19086b106dd7adc"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/copilot-cli.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/copilot-cli.md",
       "mode": "0600",
-      "sha256": "c7e5589672a130f52d96571d0fd6901d29c5b9cda68ea94ffb0b72386f4b2607"
+      "sha256": "09515b189ac71e907633dbe0088a91cfc24eb3a41184a439301d3835bd86a682"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/crewai.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/crewai.md",
       "mode": "0600",
-      "sha256": "48206fee0a182b47c1b5bd3bf27af655a202e5651a94e88e3e3bbf606461c646"
+      "sha256": "5f0fcb45481dba2d81ad75363a55bd55ecfcf1d62497512ff19db0c9e589fdd1"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/cursor-cli.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/cursor-cli.md",
       "mode": "0600",
-      "sha256": "dc7ec95aedfd281df67c452fa736a87ed937526ca19815266872911451b909cc"
+      "sha256": "cbf1dc91b37e1ad582a177cff174ffd652451f9b0214b36d3e198bd208858c69"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/cursor.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/cursor.md",
       "mode": "0600",
-      "sha256": "b8c8c0df03058911b2c554e648c5725aa09c0201ff4a3e380627853fa98b24d2"
+      "sha256": "1ebb8099f7ba4199d860971b65505235d1bb6a86f3ce10869d0772b4a2077a2b"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/devin-desktop.md.tmpl",
@@ -773,19 +773,19 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/google-adk.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/google-adk.md",
       "mode": "0600",
-      "sha256": "1391af16400aa838b2936b00542fffd70b4ac677b4e6047aa990c386b574fe08"
+      "sha256": "178fea68f5875289076039aae5ddfc46b323e3d26456c37912e1c95d49f0d727"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/grok-build.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/grok-build.md",
       "mode": "0600",
-      "sha256": "05011fa03878c6bb4acf3993c7e06f5b0830aba7a9463c0d2308c58b6a40c70f"
+      "sha256": "96a9c7af46c80c625f6d36dcab0ad54b058235fa85081621aec69716ecbf81e2"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/haystack.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/haystack.md",
       "mode": "0600",
-      "sha256": "ceb1687bd1df0dae146e56ab44918f30cb07f326a6341f19c54068a0709b62e6"
+      "sha256": "6ebe61fdb75fc63ca92995f0ac7ac7f2e6ce9a816a5621a88b6aaae59f1b485d"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/hermes-desktop.md.tmpl",
@@ -797,31 +797,31 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/hermes.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/hermes.md",
       "mode": "0600",
-      "sha256": "8d99434f70fbbdc406b56ab605cf678838fc83ee028e456b56f97c771635b7fd"
+      "sha256": "0c49c0d76210c9f0ce0c5657a3e3f1b4bab1e81ed67c1c49f06abd7bd64d3007"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/langgraph.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/langgraph.md",
       "mode": "0600",
-      "sha256": "1ccfbb7fc533df89af89e696b87f547cb0a1be349f69f1d066deaed99559503c"
+      "sha256": "5457ffc0d4e14f3a491db1db064ef8ae38ed7ef9a26e9bd59478b078f9784c34"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/litellm.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/litellm.md",
       "mode": "0600",
-      "sha256": "f9c2df5d41b4f040d32022b5681c8ebaa31c5c94aa5111f772ddb2c17f620148"
+      "sha256": "da0c95649f1b96210cc0f166b84b6e97f1af5d89a288f9794c6c31a43967e683"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/llamaindex.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/llamaindex.md",
       "mode": "0600",
-      "sha256": "e2e7af5fab30d3dc93bf3681ab5ac7ad7974472ab51098bd64b7c98955caf518"
+      "sha256": "efe4f48c6174b46cb6c9377d823b53ffb878d71f31f3d2a286b9002afcb9e291"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/local-mcp.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/local-mcp.md",
       "mode": "0600",
-      "sha256": "3bf5051316c5c57117204e1e4a8f6ff897bd254cef7097b9520b538a7576e9b3"
+      "sha256": "0372c288e988b11f2d309cd04fb371d9f11969eb79fad8c41f67597d26844ca2"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/n8n.md.tmpl",
@@ -833,43 +833,43 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/nemoclaw.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/nemoclaw.md",
       "mode": "0600",
-      "sha256": "26e1629767625fa825218a01bf1fd7ab8b72096325de4401718d4a73587591af"
+      "sha256": "60da6d4fd1cceb3af9a90747a59ea1ad97c840d92d347139aa465d58a9cf19cb"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/obsidian.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/obsidian.md",
       "mode": "0600",
-      "sha256": "e547657424bd1fdec3621d21b4bbff6b87f9bfa9ab070f5463726b8dbcba5d61"
+      "sha256": "6107af6d34d809593a5abdf63e4e553099d8323428dce99908e58799328a845c"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/omnigent.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/omnigent.md",
       "mode": "0600",
-      "sha256": "198002d19d605550749f0ffe21a3f61677506c8dcfece8c65a76b0ba2872bc46"
+      "sha256": "e44fd6abad890df808b96c55d2c5ae4aa3275dd544c7480e9a1a7d0c8ef1513b"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/omo.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/omo.md",
       "mode": "0600",
-      "sha256": "4ed0637b17ca841d06f0cd9c54a09b1b93d1aaed30a716fde1bf313e036b7ca2"
+      "sha256": "c63f3bd67dc23a5b7e5c818882c5ac0d9f2492efa899ec4e6638420ed8932bb4"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/openai-agents.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/openai-agents.md",
       "mode": "0600",
-      "sha256": "a11e81c3b0dde758d081a4c8b104170f18f040f22e30dd6b3d1b92695216610b"
+      "sha256": "d3099cfd85b26f38d2463cd7d0094d4eeeaa2e0051be8a99f1f6f55a18d04ecd"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/openclaw.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/openclaw.md",
       "mode": "0600",
-      "sha256": "0ef75ad05d112d5ab915a9287ed264b6aaf56c251edf06d0e41b0d474eadd698"
+      "sha256": "a8513960ef6409be235edbe324a902808bc07d2cd21610b482bb754f5ab47994"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/opencode.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/opencode.md",
       "mode": "0600",
-      "sha256": "85bf8b7048288508d4fcb4dccf77d48617595e776eedaf63636f21d92da74385"
+      "sha256": "be81a7129a62c1e125979ecf6dfdc9b4e88c699f65b8e26ef2eb51330f6e8f68"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/openhands.md.tmpl",
@@ -881,7 +881,7 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/paperclip.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/paperclip.md",
       "mode": "0600",
-      "sha256": "78513554a96116be8777dfc02900479b160b56960717a2c9bfccfab26e8408b4"
+      "sha256": "c27b52303f87b40a86fb15f9dd3da876263b28cb3997dc3315da47bae5c93172"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/perplexity.md.tmpl",
@@ -893,55 +893,55 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/pipecat.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/pipecat.md",
       "mode": "0600",
-      "sha256": "8ece19b8b6c1befe239e227eb08448701668438e8fa89621631853112f116f8c"
+      "sha256": "ea085d13fff5a166565ea1c268b48b61495ce3161cfb408b17de4333db598a9e"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/pydantic-ai.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/pydantic-ai.md",
       "mode": "0600",
-      "sha256": "efc0abf8835c6248fdf377317fd2c79469f2c111a5b22872ff5db17af3fdc5e5"
+      "sha256": "65927d805253bdf5fac3da97c55125b0f227f2e36357c167135ee2da0f2e6122"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/right-agent.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/right-agent.md",
       "mode": "0600",
-      "sha256": "c0906b0815f35a789266f925b673b1c899f072222a45228042e4dd2c08788e0d"
+      "sha256": "3d47f87568dea24d1597d1cf4b58cef6f8034f7547d2fc8e6d3ae78e12fa6b36"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/roo-code.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/roo-code.md",
       "mode": "0600",
-      "sha256": "c5e1103cb647aa3375e7ee968fd2f160deb448bc3790d2fecb75090f25e984ee"
+      "sha256": "b8a7087fb61bfc7384bf3c25d0a64a2d089e3ce34aef4d355774360439af67b1"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/skills.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/skills.md",
       "mode": "0600",
-      "sha256": "4561233008a69574072b5ec8b1180972c36c66765d3814b437804161770c731c"
+      "sha256": "9e1551d8770111c350c5c117d19eb175b43881ff4820759023ab94badeedf1b3"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/smolagents.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/smolagents.md",
       "mode": "0600",
-      "sha256": "7b766a4be45dc7ff845753bebe83906dbe24da67487925b78291e594a5039477"
+      "sha256": "d16b770f51ee26a359cc10f461db5ea3a2f0e67f72f2fe0e3f0c87378ebeefd0"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/strands.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/strands.md",
       "mode": "0600",
-      "sha256": "7bc5c517813c3d23d1c832ea44c9072b497d8b66c40d260cf780bc4b2d394ecd"
+      "sha256": "ca97ee5465c0f1284afeb924b693e86b6d7e6aca74348258244840a1477de5cc"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/superagent.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/superagent.md",
       "mode": "0600",
-      "sha256": "7865d49a19da1c48f2d6c236a268a2d1e805d30fada20ae7ae871921dd4f21a5"
+      "sha256": "2fec1cf037cc321fff5075da4f3a0f5bc8ee4491cac378b7e6918511e49cfddd"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/vapi.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/vapi.md",
       "mode": "0600",
-      "sha256": "dee248c5f8f81c1fefaeead23efcb5a3307a721d31349979a1a0f6bbd21fe9e0"
+      "sha256": "7b595e8e0064c2eae47371acbf4aaad2d2de0bf734a7ab9b8f6588ea3c397d12"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/zapier.md.tmpl",
@@ -953,7 +953,7 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/zcode.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/integrations/zcode.md",
       "mode": "0600",
-      "sha256": "e1aebe035268c65c75f1b9fdae7ceb8c8a0cfa0164e59ef7fd363afb0d5a6f60"
+      "sha256": "e8e096a834f10c11c87c6a34aa731d5b9aff204109f85e63c779ded6f114ed10"
     },
     {
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/integrations/zed.md.tmpl",
@@ -971,7 +971,7 @@
       "source": "root/home/user/.agents/skills/hindsight-docs/references/sdks/python.md.tmpl",
       "target": ".agents/skills/hindsight-docs/references/sdks/python.md",
       "mode": "0600",
-      "sha256": "4753d84d92a27e670464e62ecf570040ef3cfe415840d20e659eb296e3d72d1d"
+      "sha256": "cc821534787c60390e64c7e153718ce01382a9cabf56b38357492451f61d7f01"
     },
     {
       "source": "root/home/user/.asoundrc.tmpl",
@@ -3407,7 +3407,7 @@
       "source": "root/home/user/.agents/skills/tailscale/references/aperture.md.tmpl",
       "target": ".agents/skills/tailscale/references/aperture.md",
       "mode": "0600",
-      "sha256": "3589b9cd924b180894ad7de1c39069b3cdd142229dd13040a833e50903baa323"
+      "sha256": "67d70a8a366749cb2c24f01e0bfe5263f9d8d76330711e6f239fab7bd66c51a6"
     },
     {
       "source": "root/home/user/.agents/skills/tailscale/references/api.md.tmpl",
@@ -3455,7 +3455,7 @@
       "source": "root/home/user/.agents/skills/tailscale/references/enterprise.md.tmpl",
       "target": ".agents/skills/tailscale/references/enterprise.md",
       "mode": "0600",
-      "sha256": "eef36452bf05cccf37157985644c276f3bea7e7b75066c69c92d4d934634281b"
+      "sha256": "0176ea82caa2a4322271050e9d1fd9dcee2ee148a5da55ac60419d211faba91e"
     },
     {
       "source": "root/home/user/.agents/skills/tailscale/references/error-messages.md.tmpl",
@@ -3557,7 +3557,7 @@
       "source": "root/home/user/.pi/agent/settings.json.tmpl",
       "target": ".pi/agent/settings.json",
       "mode": "0600",
-      "sha256": "91b4fa6c3fbf1e4ad420e311153f0c7e9f0c71860f788efe9a8ad6e01be1c707"
+      "sha256": "761cd8c165b57a6137763bda6e79fdeffa000e6f738bb578ac6cd12d570a05fd"
     },
     {
       "source": "root/home/user/.config/openspec/config.json.tmpl",
@@ -4031,7 +4031,7 @@
       "source": "root/home/user/.pi/agent/agents/oracle.md.tmpl",
       "target": ".pi/agent/agents/oracle.md",
       "mode": "0600",
-      "sha256": "8946b25c17bf76fa074de9a595a76461026e1c822ef530b1c930908188f48c5a"
+      "sha256": "dd9ead19e94b6a291c2c6d55d01894c142e4fd7b7099e35c57ab593a55e920b0"
     },
     {
       "source": "root/home/user/.pi/agent/agents/researcher.md.tmpl",
@@ -4043,7 +4043,7 @@
       "source": "root/home/user/.pi/agent/agents/reviewer.md.tmpl",
       "target": ".pi/agent/agents/reviewer.md",
       "mode": "0600",
-      "sha256": "a707d085779e0d0c1ad304ccecb041a7410c488431c0101fe5d7c43bba5782bb"
+      "sha256": "bd15ae9936b0c026d61b84a20e0f9ec1c4878246ea2be35531a2351758ff6b52"
     },
     {
       "source": "root/home/user/.pi/agent/agents/scout.md.tmpl",
@@ -4541,7 +4541,7 @@
       "source": "root/home/user/.agents/skills/gateway/scripts/gateway_pipeline.js.tmpl",
       "target": ".agents/skills/gateway/scripts/gateway_pipeline.js",
       "mode": "0700",
-      "sha256": "ca2a2a91d0a58ebab128428b683e154b1519dc868f2bc0684defe553a6e165eb"
+      "sha256": "d10b0e7cf4f51b28ff77f9fe7fe9a3bcc5ccfd9ce828e83a7338b2883641225e"
     },
     {
       "source": "root/home/user/.agents/skills/herdr/SKILL.md.tmpl",
@@ -4770,6 +4770,1650 @@
       "target": ".pi/agent/pi-vcc-config.json",
       "mode": "0600",
       "sha256": "eb461641088aae3f1d71ce424fa7306f07f7e643cf09def938b1cdfb11368657"
+    },
+    {
+      "source": "root/home/user/.agents/skills/hindsight-coding-agent-setup/SKILL.md.tmpl",
+      "target": ".agents/skills/hindsight-coding-agent-setup/SKILL.md",
+      "mode": "0600",
+      "sha256": "955a87095859297fafac4d5f86b39648b3d62c12f248982b764188b0999aeb6d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/SKILL.md.tmpl",
+      "target": ".agents/skills/rust-master/SKILL.md",
+      "mode": "0600",
+      "sha256": "7e1fd1f5ae8aa4ac5d0f08978f00f1b6126a246bf5c80c3102cf0b3714cb815f"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/agents/openai.yaml.tmpl",
+      "target": ".agents/skills/rust-master/agents/openai.yaml",
+      "mode": "0600",
+      "sha256": "5e0b4e9d0df31f67796d95bffb6ffc42c56c2d54ab95a08c3c2d263b7e14b1d7"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/references/patterns.md.tmpl",
+      "target": ".agents/skills/rust-master/references/patterns.md",
+      "mode": "0600",
+      "sha256": "ad6e560b90a84f829315791699c06fab80759f16ce3ca7519d374670e321daa0"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/references/pragmatic-rust-guidelines.md.tmpl",
+      "target": ".agents/skills/rust-master/references/pragmatic-rust-guidelines.md",
+      "mode": "0600",
+      "sha256": "4fa92cf2d971b4ba89748955cf7696a7b12badfb89b4d7de15b6a9adde03f381"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/references/rule-index.md.tmpl",
+      "target": ".agents/skills/rust-master/references/rule-index.md",
+      "mode": "0600",
+      "sha256": "50ed84b0f1eb6b3c3d673a65377f1b6a985aff1e3249bccc8a6b9466ce5d425a"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/anti-empty-catch.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/anti-empty-catch.md",
+      "mode": "0600",
+      "sha256": "9dfb033feb2aa1a8ce6392eda98944cd670647bc8f6ab138fe618ca66193f98d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/anti-over-abstraction.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/anti-over-abstraction.md",
+      "mode": "0600",
+      "sha256": "e6256050cd81acfcb8e09e904f73c072b03ea86a855a4f20032f0defc385f4e6"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-avoid-statics.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-avoid-statics.md",
+      "mode": "0600",
+      "sha256": "245a535f5c0758e7fcb15c42cb0457f8ca160f107fdab9fdd9c28e89be601750"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-builder-must-use.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-builder-must-use.md",
+      "mode": "0600",
+      "sha256": "e75e37f5a46ae7502e1eedf73d293d5a6bb89913570f98a5279d1b600a03de48"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-builder-pattern.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-builder-pattern.md",
+      "mode": "0600",
+      "sha256": "2d112180c466288a1ed6efc1911aea907494c51c0d52e996e8e4c1c088ca9ef3"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-common-traits.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-common-traits.md",
+      "mode": "0600",
+      "sha256": "94a006d41066115beaf9a0bfeffd1cc5e1e074a969888902d5e478c1aef103fa"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-default-impl.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-default-impl.md",
+      "mode": "0600",
+      "sha256": "66f0491bda1bd98f6db6456e1dce8e9445c713d445b712a001fc24356e9eff0f"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-dont-leak-types.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-dont-leak-types.md",
+      "mode": "0600",
+      "sha256": "edf6b6b884cc4d9ab42349f8b33097ff25520dea30e45b5b37db9cf419a14b0d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-extension-trait.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-extension-trait.md",
+      "mode": "0600",
+      "sha256": "59ccffb120af7ce2657747449f37f166e434b15054d16dcf9afd085aaabd0644"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-from-not-into.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-from-not-into.md",
+      "mode": "0600",
+      "sha256": "d15a471e19ea346ffa91690bd3d1f9482d1d420cd642a5c507a137d4de0ea7b9"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-impl-asref.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-impl-asref.md",
+      "mode": "0600",
+      "sha256": "6aeb4651a7a5f81695955be21d52361d4135453d5df1f99cae7149d3d38a6fad"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-impl-fromiterator.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-impl-fromiterator.md",
+      "mode": "0600",
+      "sha256": "c5e3fecd9fa1b3ebc87848c02e6a34084c3bcc8014e01e0470e0702d35cb337b"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-impl-into.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-impl-into.md",
+      "mode": "0600",
+      "sha256": "335f4c1ee583e2115f3386818cc5972d1b2985944e05ca1d1edd258885d56c03"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-impl-rangebounds.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-impl-rangebounds.md",
+      "mode": "0600",
+      "sha256": "839527a3d5071cfc9791f2d5b7094d9a9ee56565248c56fc0529b08e1f03a077"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-must-use.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-must-use.md",
+      "mode": "0600",
+      "sha256": "df6034617254966bb384658e708cf2488c7aba7030baa2533084c868a978e3e4"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-newtype-safety.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-newtype-safety.md",
+      "mode": "0600",
+      "sha256": "993abbf041414c68d5ad2d743697cabefa09ece7014f57d2f0b09bd84a5059f3"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-no-glob-reexports.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-no-glob-reexports.md",
+      "mode": "0600",
+      "sha256": "16e66338b5a730e63e06930f43ce74e3f709f90bbd21760f5b622b8809acc135"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-non-exhaustive.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-non-exhaustive.md",
+      "mode": "0600",
+      "sha256": "d8d168df3a1bd779bd693e2f5c7a4c277a5885e42da9c5e8cdcb69dc94ee38f3"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-operator-overload.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-operator-overload.md",
+      "mode": "0600",
+      "sha256": "0413c8eb0b3db94c4b710bed9e7c18e53d0fbdf6e8f987245bb7e36d95389bec"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-parse-dont-validate.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-parse-dont-validate.md",
+      "mode": "0600",
+      "sha256": "d701e99ea070aff336113afd443a6f812e5e15319b8481754fe6137876515d8a"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-sans-io.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-sans-io.md",
+      "mode": "0600",
+      "sha256": "52c47e9fd2301b837f987eb24b904fb24751464738ff7b582b769121961cd7fa"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-sealed-trait.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-sealed-trait.md",
+      "mode": "0600",
+      "sha256": "ffd6d5c14674a0d774ce3bccef0f540341967eb504c5d887ff6dfb911c514b8b"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-serde-optional.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-serde-optional.md",
+      "mode": "0600",
+      "sha256": "be7ab081d4d40d98e603018986ee0432917be5751fa61459b328f8b08b04d2ba"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-types-send.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-types-send.md",
+      "mode": "0600",
+      "sha256": "7d4037cd31dac038cbaa47a3e9e1097edb2b687731c3f5a19a0fd9afb2cd97ba"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/api-typestate.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/api-typestate.md",
+      "mode": "0600",
+      "sha256": "dee93d664540a752d9af0239afa92b417698547945f5d0075ac4f02b82a86a3c"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-async-fn-bounds.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-async-fn-bounds.md",
+      "mode": "0600",
+      "sha256": "376fcab276d65b81aa8a9300b1149b03947153377227e85c6c1f21de9a1421b9"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-bounded-channel.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-bounded-channel.md",
+      "mode": "0600",
+      "sha256": "c558810d374a9c45ec5bb0c65d7fd22c23e08285f655454ac3cd991ee9731d6f"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-broadcast-pubsub.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-broadcast-pubsub.md",
+      "mode": "0600",
+      "sha256": "60ec09e2fbcc1aa3a3a09337147e813ac2d1743a5cc768c16848efa90fe77786"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-cancel-safety.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-cancel-safety.md",
+      "mode": "0600",
+      "sha256": "bc86cde4fa4c70562cdf3c456331ce76d07f785286896f219074e2feba4689e4"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-cancellation-token.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-cancellation-token.md",
+      "mode": "0600",
+      "sha256": "10473cfc467f66e03fdffbada78230e73015480319cc0297f2281532663fd62c"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-clone-before-await.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-clone-before-await.md",
+      "mode": "0600",
+      "sha256": "aaf619198f576794f667b4ad9398f96cf8d6623d32c41628da0690cfd6cc7526"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-fn-in-trait.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-fn-in-trait.md",
+      "mode": "0600",
+      "sha256": "32196b3d04818325d3b04c62e850502685f5d3c004401b53fde62e8ea7b2134e"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-future-size.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-future-size.md",
+      "mode": "0600",
+      "sha256": "85784a852ad94973507ad8019832555d58ff6d06192d7586f64571a876ed5251"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-join-parallel.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-join-parallel.md",
+      "mode": "0600",
+      "sha256": "4a2bc4d94f30bdc892431c2b1280c01ce8a8d2cba54f454580dcfd76361bd903"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-joinset-structured.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-joinset-structured.md",
+      "mode": "0600",
+      "sha256": "5c5438f762418fd75999c6858a0e99266101c4fc1b05b8e88715eaaf6451231d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-mpsc-queue.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-mpsc-queue.md",
+      "mode": "0600",
+      "sha256": "827c58b4e9fccffe14b1fec82895e5a97384b0452b43bad2599864f840155d33"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-no-lock-await.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-no-lock-await.md",
+      "mode": "0600",
+      "sha256": "49534e8740214c772acb2b70b2c118fa1198e9369057c411839f35c91ebf7fd2"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-oneshot-response.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-oneshot-response.md",
+      "mode": "0600",
+      "sha256": "7ea9db323cf845435797ed4ed07da7033916e5579ae74e3343ec267ea9e2eff7"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-select-racing.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-select-racing.md",
+      "mode": "0600",
+      "sha256": "3f5302aec64dfa42c0acd62e527970a3c9de743b043327143dd3a3d424d57d0d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-spawn-blocking.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-spawn-blocking.md",
+      "mode": "0600",
+      "sha256": "d7664974ef655f421c358395735d3f33e8f7f5bb181c4717fb4738baade97c65"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-tokio-fs.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-tokio-fs.md",
+      "mode": "0600",
+      "sha256": "c265e9ddc0c9372bf56e25363ea768393c103c79108e56eb25c29ec8ec2d8df4"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-tokio-runtime.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-tokio-runtime.md",
+      "mode": "0600",
+      "sha256": "9e153526c5ced5a8c57e974c05cbeeb30080e62d5bbf3c889ac7a538bb565b72"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-try-join.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-try-join.md",
+      "mode": "0600",
+      "sha256": "c855ccf1996991005bfbb63c09236db1afdadeaac1e319c83eca06a6e2d85368"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-watch-latest.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-watch-latest.md",
+      "mode": "0600",
+      "sha256": "380e1ce9c7dd5f375dae4211538ff3213ee5cf48e4df25d14537eaed9336bfa9"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/async-yield-points.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/async-yield-points.md",
+      "mode": "0600",
+      "sha256": "fcf6f80831181c74df997963990656264fb1302680f2db8059a2896c7efe94ed"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/closure-disjoint-capture.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/closure-disjoint-capture.md",
+      "mode": "0600",
+      "sha256": "95e0eee12a10e647464f41d0d3e40fce2f5f824df8fc5657803161521c71430b"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/closure-fn-trait-bounds.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/closure-fn-trait-bounds.md",
+      "mode": "0600",
+      "sha256": "c1bb7e3d3d7fada483c54c38a8be05da2577ea0e0d2eb371d2e020bf9b32fc11"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/closure-impl-fn-return.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/closure-impl-fn-return.md",
+      "mode": "0600",
+      "sha256": "4a35739222a993084dae4ccdc62899c70420e6d45015ddfc777b0700692324b3"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/closure-move-capture.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/closure-move-capture.md",
+      "mode": "0600",
+      "sha256": "e6edf52ec7955b4719cd9bd19ca55593b185bafdeb82390196202b9df71f5902"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/closure-static-vs-dyn.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/closure-static-vs-dyn.md",
+      "mode": "0600",
+      "sha256": "6e8267f8f5e1c679e9b59b6b22d7505426f1da0f1cc4c557fca4efb1c0347b82"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/coll-binaryheap.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/coll-binaryheap.md",
+      "mode": "0600",
+      "sha256": "df21d1bce588f0615b469968fe4e5dc778132fcac936938e571bd4f3d3c247f6"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/coll-map-choice.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/coll-map-choice.md",
+      "mode": "0600",
+      "sha256": "7854a0470c0dc09e48a15eaba629144e3605cc00341e70821415c101c0b72cf8"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/coll-seq-choice.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/coll-seq-choice.md",
+      "mode": "0600",
+      "sha256": "8ed03c3f481148712dd3268ff79c612221efa5bf1a0f30f85c383bef4fdd9eca"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/coll-set-membership.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/coll-set-membership.md",
+      "mode": "0600",
+      "sha256": "b645928c78212e1dec8b0b15a0be0559fbdf923eb3b6e270343450cc2c8631d6"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/conc-atomic-ordering.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/conc-atomic-ordering.md",
+      "mode": "0600",
+      "sha256": "6b1acb23bf094a699bcbb98f5a16b30db214eb14d5bd9f1c6d808482b2120cb2"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/conc-rayon-par-iter.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/conc-rayon-par-iter.md",
+      "mode": "0600",
+      "sha256": "2574e75a8531a693ecbd2a104fe7919096b63e9a5396bccfbc24832114e19a87"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/conc-scoped-threads.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/conc-scoped-threads.md",
+      "mode": "0600",
+      "sha256": "4b19dcecc0d54989c9892b1d9cf5df66518aa6cb7eebea62ff69e75db313205a"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/conc-thread-local.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/conc-thread-local.md",
+      "mode": "0600",
+      "sha256": "e0f2f98e5bf78473f162b657148bdf4c8ecc2a312a57c1d1bf2b91dace84f232"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/const-block.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/const-block.md",
+      "mode": "0600",
+      "sha256": "f25bf21b9eff37d9a21916b8305963b7b8a7bee5f73c8fe19ca0c178de7e92bf"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/const-fn.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/const-fn.md",
+      "mode": "0600",
+      "sha256": "eab5b82ee3c486a9b26cd5a377dda6f93cb867226f8448e48e80b3441584774c"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/const-generics.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/const-generics.md",
+      "mode": "0600",
+      "sha256": "d999587775d4f7b73de55e834eb6c96fff8e6dc714173fab520a275369b0a291"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/const-vs-static.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/const-vs-static.md",
+      "mode": "0600",
+      "sha256": "502f078ff0afe0eb832bcbb375b4ea7f1e596917d8c78760b918707bc832b1c5"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/conv-asmut-mutable.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/conv-asmut-mutable.md",
+      "mode": "0600",
+      "sha256": "5da738305828c80e6ea3e37ab1977a15f4ce16b72b9742353ffe2654a130c75b"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/conv-fromstr-parsing.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/conv-fromstr-parsing.md",
+      "mode": "0600",
+      "sha256": "3760a9495cb1d5ca3c1c68ec005ac335a29bf00ea6e9785cd02008c445f8aa24"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/conv-tryfrom-fallible.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/conv-tryfrom-fallible.md",
+      "mode": "0600",
+      "sha256": "6a05bcbc1e5618753c3a956c51a884c14175cfd44b958cf9fe962b416711dae3"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/doc-alias-suggestions.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/doc-alias-suggestions.md",
+      "mode": "0600",
+      "sha256": "dd550597cca27ad7e24f81f96c0f7f9af425523717571795683eabecdfec6e86"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/doc-all-public.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/doc-all-public.md",
+      "mode": "0600",
+      "sha256": "eee99aabe3c957a96e89a147f1d9ba2a94928bdc25c6a8b5ac4e89f6feb89080"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/doc-cargo-metadata.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/doc-cargo-metadata.md",
+      "mode": "0600",
+      "sha256": "62d0946aa9085af41b4054176b9815ad39eec2126cab8d71dd7ece6e3c3cc948"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/doc-crate-readme.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/doc-crate-readme.md",
+      "mode": "0600",
+      "sha256": "959b42ee2632de15edfab908a466965979d0b037f0c13ecb776cf280bd5a972c"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/doc-errors-section.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/doc-errors-section.md",
+      "mode": "0600",
+      "sha256": "bd4d72016cc6b80cd88ed279fe7a45833555cea256c4f33d7392e4a4e29ab385"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/doc-examples-section.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/doc-examples-section.md",
+      "mode": "0600",
+      "sha256": "8dc98d41d82f88712d4b363ad32cb8655e436cfe97f0018cc152acdbd94fef18"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/doc-first-sentence.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/doc-first-sentence.md",
+      "mode": "0600",
+      "sha256": "01de77ede125958d2f0292de7eb505a310da8c816ac1e39636f85b0ad97a1e57"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/doc-hidden-setup.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/doc-hidden-setup.md",
+      "mode": "0600",
+      "sha256": "1d7897120ffe955c968ce2dda629fa9be932fd7c7a610f100bf790d7989f4b63"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/doc-intra-links.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/doc-intra-links.md",
+      "mode": "0600",
+      "sha256": "5102f5cfe5b8d486a2e282b9fff451bcc5adaa973c73cb92758fcf6a8bf90ff2"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/doc-module-inner.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/doc-module-inner.md",
+      "mode": "0600",
+      "sha256": "11433f02cd21b843742fdd55871060d989aec210ba8f685e42a02cd78ae65d1c"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/doc-panics-section.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/doc-panics-section.md",
+      "mode": "0600",
+      "sha256": "e59101cdcfb1b2bb7f03bff86d40a18b4fdbd4d8ff86ec6149ce018f6d93908f"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/doc-question-mark.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/doc-question-mark.md",
+      "mode": "0600",
+      "sha256": "f78b43cc3a6f1232c22e7e29e895976888b11a7c64b2cb3e7693d0891bc34f96"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/doc-safety-section.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/doc-safety-section.md",
+      "mode": "0600",
+      "sha256": "c6638a94ec5df12567383d235d765899c1d16ec55050ce7a5d1bd53eab621b8f"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/err-anyhow-app.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/err-anyhow-app.md",
+      "mode": "0600",
+      "sha256": "963fe7255a22a258b322a94164ac49f24e7645037392266e9282a94d1a9a1aac"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/err-context-chain.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/err-context-chain.md",
+      "mode": "0600",
+      "sha256": "afa31232b6b63cf8f83f4922f545d14e78e14843a6fb41013ce5f6487d0259d7"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/err-custom-type.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/err-custom-type.md",
+      "mode": "0600",
+      "sha256": "20fdae092f4b86a10b8c140801950f1ee39ffc76340a860697a98fa979c2aa25"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/err-expect-bugs-only.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/err-expect-bugs-only.md",
+      "mode": "0600",
+      "sha256": "84f86dbee2dc47007fd17fdc3b00c99e5a8b21fbcc336ede7b01c75fe54216e2"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/err-from-impl.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/err-from-impl.md",
+      "mode": "0600",
+      "sha256": "360dc6dd44f076b044db2957481ed4102adc9a859948438406c82dabe61b90b5"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/err-lowercase-msg.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/err-lowercase-msg.md",
+      "mode": "0600",
+      "sha256": "3b5cd113b214233010d09e528e98a3cee8d6406c46fb052d281ab0e2bfd2cbcb"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/err-no-unwrap-prod.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/err-no-unwrap-prod.md",
+      "mode": "0600",
+      "sha256": "07dffbf191578d8bd06daa29109094f96c5de41550543f1b7373ed624b1555a6"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/err-question-mark.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/err-question-mark.md",
+      "mode": "0600",
+      "sha256": "b4c81bc37ac44544700e09d69e11ab104b4003388f3d69d300e1d6c2515c3a11"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/err-result-over-panic.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/err-result-over-panic.md",
+      "mode": "0600",
+      "sha256": "d3471764755f4d5c8ba141bf04f0b4ebcaec123e831780e89110a54565a4da5a"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/err-source-chain.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/err-source-chain.md",
+      "mode": "0600",
+      "sha256": "179567a3cda3bad588edbb82e729c4f48bba3d1a74cf871893513a87674e7ef0"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/err-thiserror-lib.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/err-thiserror-lib.md",
+      "mode": "0600",
+      "sha256": "fd6c025b335b3a8cbef8390d9d606eaeab584c8f81e4f088f24b33f0e266e866"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/lint-build-warnings.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/lint-build-warnings.md",
+      "mode": "0600",
+      "sha256": "be6fa8f12ba6eae13259ae9c058f308ebd1bb7e6d2646ad85ebd50a986bd3ead"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/lint-cargo-lints.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/lint-cargo-lints.md",
+      "mode": "0600",
+      "sha256": "db68660489c8a68fc23349bd2b8dd7cfdf5135305594e7f6af35745b92c4607f"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/lint-cargo-metadata.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/lint-cargo-metadata.md",
+      "mode": "0600",
+      "sha256": "b9c89d007b42434e6d4d0d87aa9fab7f05155457f41b544ac5226b83bdba77fd"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/lint-cfg-check.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/lint-cfg-check.md",
+      "mode": "0600",
+      "sha256": "b900451b1bee9e6159230aca358535240cf54e1968897659cf2c619b33038f12"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/lint-clippy-groups.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/lint-clippy-groups.md",
+      "mode": "0600",
+      "sha256": "ce8a741cc9afa657a7d68447ebe7a9f3529f7a6e7293a3a08ec0f2dd0c409c64"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/lint-clippy-nursery-selected.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/lint-clippy-nursery-selected.md",
+      "mode": "0600",
+      "sha256": "0a1c1d025c054d784c6ee3f6f49ca9048f60129f2ef148ebaad9bb6203b27914"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/lint-expect-over-allow.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/lint-expect-over-allow.md",
+      "mode": "0600",
+      "sha256": "d1deed5fff7fca21d87bdc9f80a36f62351f68c4b6aa13b6cc3dcb8dc014297d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/lint-missing-docs.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/lint-missing-docs.md",
+      "mode": "0600",
+      "sha256": "ab1cd1aee1a3af6537ca081f1cd3e5ab25871808ee2762a9b5bd8fd154451dfd"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/lint-pedantic-selective.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/lint-pedantic-selective.md",
+      "mode": "0600",
+      "sha256": "8f493bc0004a00415096fe53d33259ce99e8b44d209a2d3e779f7907b97b5cbd"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/lint-rustfmt-check.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/lint-rustfmt-check.md",
+      "mode": "0600",
+      "sha256": "d278fae44a27b3eb3a3f273a9162c34c32336c16aae58c6e90b56d7e948e610b"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/lint-unsafe-doc.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/lint-unsafe-doc.md",
+      "mode": "0600",
+      "sha256": "7222ea1b401a037530a62978f06c934208abc82ce98057af4fa7af47e129ec21"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/lint-workspace-lints.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/lint-workspace-lints.md",
+      "mode": "0600",
+      "sha256": "c36dca0c0484737ea2b99107d2ee9235556008d81a3812a200c6b8407caa2b7b"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/macro-cfg-select.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/macro-cfg-select.md",
+      "mode": "0600",
+      "sha256": "4cdee7ef70bcc83532b9f6a7f48de5268208609836446485638e02a385b607f7"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/macro-export-crate-path.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/macro-export-crate-path.md",
+      "mode": "0600",
+      "sha256": "3b2dca92fea8f649502af859a44ddc9a91070142b1d459b32b1c9a780158f3e8"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/macro-fragment-specifiers.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/macro-fragment-specifiers.md",
+      "mode": "0600",
+      "sha256": "63afad3467f9ff163ee1ec1cf75802f492a1292ee8159b4b2f3a347fb4cca2ab"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/macro-pin-impl-crate.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/macro-pin-impl-crate.md",
+      "mode": "0600",
+      "sha256": "50792bb5057b9a6f2076d01805367cf456ff6d786fdd6fda71e982b2d05ce084"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/macro-prefer-functions.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/macro-prefer-functions.md",
+      "mode": "0600",
+      "sha256": "9c50b777adbf09290d0fdccc44ec3462a4c235f4e7e770809b337b9cee9cddb1"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/macro-private-helpers.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/macro-private-helpers.md",
+      "mode": "0600",
+      "sha256": "155b46b24dec6a2a74e5b57f1402b07a7322317dc5be28925229d2efc58841b8"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/macro-proc-error-spans.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/macro-proc-error-spans.md",
+      "mode": "0600",
+      "sha256": "d07a2852d5c53c44b95132202c45cb429a1ab507bed6d5d218a7627c39f934e9"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/macro-proc-syn-quote.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/macro-proc-syn-quote.md",
+      "mode": "0600",
+      "sha256": "a27443a5bed4be09aa2ae9af5873a465b00f2d5e576305ad06dfb96fff7a9dc3"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/macro-proc-two-crate.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/macro-proc-two-crate.md",
+      "mode": "0600",
+      "sha256": "d93b23dc5d5aa9f39100c752ce16ef405fd28b80da903f0c934fd3b632d2a3dd"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/macro-rules-hygiene.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/macro-rules-hygiene.md",
+      "mode": "0600",
+      "sha256": "acf4977b06bea149a042e11f4a8263f1b8a3c81d4e9e3206a5a6a4e571b691c4"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-allocator-api.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-allocator-api.md",
+      "mode": "0600",
+      "sha256": "f49a5b8550cff866f2ccf916f4f4bb63a4d9dfaf995cffc03d1ae22d7c244abf"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-arena-allocator.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-arena-allocator.md",
+      "mode": "0600",
+      "sha256": "bd29f1d5fe51ab324018c6d7cb7cd873e96e2340b1bf76b6cdb39bd3a2aff36d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-arrayvec.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-arrayvec.md",
+      "mode": "0600",
+      "sha256": "b01c5db0a450f71a62a93997e1074d1fc880a419ee1238d98e2038bb5a39d6bd"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-assert-type-size.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-assert-type-size.md",
+      "mode": "0600",
+      "sha256": "2e790d4a4f30890a852031e26cc1867fc6c4b732ea897d57cebe926553f16817"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-avoid-format.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-avoid-format.md",
+      "mode": "0600",
+      "sha256": "b063aa546fcd38a34980ed3336f38a6a798432a785be1f7ac8a46cd34e88241f"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-box-large-variant.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-box-large-variant.md",
+      "mode": "0600",
+      "sha256": "c8fe301da36c06d6b7e5218ae67ef86307da8f7ff62c254fcc9bed7a14b52de7"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-boxed-slice.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-boxed-slice.md",
+      "mode": "0600",
+      "sha256": "5144ae35e078e0c219bd04e6a2030af5f35f403fb0038c12e1371bedeb751e25"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-clone-from.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-clone-from.md",
+      "mode": "0600",
+      "sha256": "a2147297be7d50a496f873951df3e28a34b221afafcb89fcac65c2750904ad18"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-compact-string.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-compact-string.md",
+      "mode": "0600",
+      "sha256": "d03ed8ec0fd38f679e63e8189146276615b03f8d8ed9a443ee53a60b43a68380"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-drop-order.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-drop-order.md",
+      "mode": "0600",
+      "sha256": "14ba960f7043425e60492180871cff3431ae4c618413fc3743e52bcd85af2b24"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-global-allocator.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-global-allocator.md",
+      "mode": "0600",
+      "sha256": "c4e6c6eca74304d1bdbe1ee6a22d4ffcbcf3f60e338a8b5433f3fd85ae39c55b"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-reuse-collections.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-reuse-collections.md",
+      "mode": "0600",
+      "sha256": "e4f6af8d3a44e04db6e21aa54abbf6ae068666c34e3ca1805f7c77a6fad5f77b"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-shrink-to-fit.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-shrink-to-fit.md",
+      "mode": "0600",
+      "sha256": "fd74a64bec52a30df1c538d00bbe5ea3f300e4ed8e136b51526964944eaae9fd"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-smaller-integers.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-smaller-integers.md",
+      "mode": "0600",
+      "sha256": "23723a89cbde43591708293f2459094069ca7751410ce42f7cc4102a721ab68c"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-smallvec.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-smallvec.md",
+      "mode": "0600",
+      "sha256": "a0556de953d23a2f0670098c013550fb3290c2af9a7c807c1d5923a4ef310571"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-take-replace.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-take-replace.md",
+      "mode": "0600",
+      "sha256": "d8c396f4acff5cf1e01d103404d2d5a5d2925373af5e1aba50b20e9ea38baa9b"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-thinvec.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-thinvec.md",
+      "mode": "0600",
+      "sha256": "50cf1f0cc9b78d2eb8bb48739cc05026176722e5f62b8b5aeb4fdb1de5f8a462"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-with-capacity.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-with-capacity.md",
+      "mode": "0600",
+      "sha256": "9e9d5faebbed6ba3af80d00c92ba788bb910088995a1aab4e9fd73f6dea828f8"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-write-over-format.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-write-over-format.md",
+      "mode": "0600",
+      "sha256": "6a7b5b1dbf3334b8167f9e10949a54c3ffe08e2cf047e30038b9956608c79900"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/mem-zero-copy.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/mem-zero-copy.md",
+      "mode": "0600",
+      "sha256": "0128bf291e401d615032c1c1c5543a3791dc63c249e800e71c2e2012a2681a13"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-acronym-word.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-acronym-word.md",
+      "mode": "0600",
+      "sha256": "0ed349bc4ef366d54d86b50c0f2f428051d04ab42243342721d899fca36bf72d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-as-free.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-as-free.md",
+      "mode": "0600",
+      "sha256": "cc0d49f30178b356941371328b3cd58092ec97d8ca51352a03aff6507060ca2d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-consts-screaming.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-consts-screaming.md",
+      "mode": "0600",
+      "sha256": "b3a94463e11d6bf4694848370bf019727120df003ef808ef79491e44e93ea844"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-crate-no-rs.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-crate-no-rs.md",
+      "mode": "0600",
+      "sha256": "d663a1b5492df27e0978dfe9075dc610abaac2a72dec08e896dc0ba5d5b0c19c"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-funcs-snake.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-funcs-snake.md",
+      "mode": "0600",
+      "sha256": "54ea29c57ed349fe45c45212b3b9d10685c3a327f70922895992bc2d23366c8d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-into-ownership.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-into-ownership.md",
+      "mode": "0600",
+      "sha256": "28ef314792092b9a9649870395d2dd6d3fc20c627b77f4fa355baffe4880f752"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-is-has-bool.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-is-has-bool.md",
+      "mode": "0600",
+      "sha256": "e1c27b7e15173f25017e2d5dbd7bd81f8cd1c6091fb1206f4cfdfc31dc77093a"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-iter-method.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-iter-method.md",
+      "mode": "0600",
+      "sha256": "5a3b47485270a8e49a83f7cad2ffb12258aebdecc912c9a720c7cb0a5615c6f2"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-iter-type-match.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-iter-type-match.md",
+      "mode": "0600",
+      "sha256": "8f4034af9e473172bdda64aabc3c92f9e7241d152df3c0143fd0470bda090d35"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-lifetime-short.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-lifetime-short.md",
+      "mode": "0600",
+      "sha256": "279f95547fe473d69bc4bddd046bf89f3686903168441e3e12694c93dba3c70b"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-no-get-prefix.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-no-get-prefix.md",
+      "mode": "0600",
+      "sha256": "71f3f76dca8462608275ff71c27822cb6f8b6c99c91d75f06673ca3609557a85"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-to-expensive.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-to-expensive.md",
+      "mode": "0600",
+      "sha256": "10108b97579ef5410fbd8747694cefc9d0876dc3e90e8ab3aa9a4a03e0f0dcac"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-type-param-single.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-type-param-single.md",
+      "mode": "0600",
+      "sha256": "19a9245f13d941cfa04f570b4333678a2eea5b97d0e4520612d25d1ca811bb81"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-types-camel.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-types-camel.md",
+      "mode": "0600",
+      "sha256": "ab949bfd7d23672b142c0a74c2bf4b90382fbb1e0fb172c599b4bcb8c164d515"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-variants-camel.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-variants-camel.md",
+      "mode": "0600",
+      "sha256": "a113c2363310dafe26a45db0f0f4a3ff41cfb85ede8a99a19c8f51c6781778e8"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/name-weasel-words.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/name-weasel-words.md",
+      "mode": "0600",
+      "sha256": "f4773aff3753f66c78d0f3916e43bcf589a8425f8b40853ece717d48daa06ff7"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/num-cast-try-from.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/num-cast-try-from.md",
+      "mode": "0600",
+      "sha256": "82fd1b04d5681258a81f638b25d1cc6f885fcbf0ae4a8d9a76a0b5206c85ffd5"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/num-float-compare.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/num-float-compare.md",
+      "mode": "0600",
+      "sha256": "ff36f6de9bfab6727bb30ee5a9aaa2a3ae18b19632cc8baa0d67eb00b4b30b33"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/num-nonzero.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/num-nonzero.md",
+      "mode": "0600",
+      "sha256": "8d1e4b553e416689404d64f8da620daa5eb352f1940b65a0bdecd82d298d13c7"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/num-overflow-explicit.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/num-overflow-explicit.md",
+      "mode": "0600",
+      "sha256": "e472eefad4531bbacd02622af4904f3f903ed9f21761563b218cb6d41ba00cde"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/num-saturating-clamp.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/num-saturating-clamp.md",
+      "mode": "0600",
+      "sha256": "2c843318ff3f696a41f06ce99a782217495b0816a1ba15248b9b9983858c8e5d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/obs-error-chain.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/obs-error-chain.md",
+      "mode": "0600",
+      "sha256": "74405e77576067e316e29c700cd0d54782908d2cfa56ba875662eaed17f8faa5"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/obs-instrument-spans.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/obs-instrument-spans.md",
+      "mode": "0600",
+      "sha256": "26192ab33b9afa7f62ba3ffb0b4c247e8b13749c94ef9746e61ca8b3409bfa12"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/obs-levels-filter.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/obs-levels-filter.md",
+      "mode": "0600",
+      "sha256": "91d1fe1ca9c1c3be0a0fbe9ac00dbf9a969d5625ac7557562ec9de6692e1ec28"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/obs-library-facade.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/obs-library-facade.md",
+      "mode": "0600",
+      "sha256": "e19123adc6b31ef2d332df48f2c61a91d72a0d60ae4de2a10928b5680ae53dcb"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/obs-log-overhead.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/obs-log-overhead.md",
+      "mode": "0600",
+      "sha256": "96a4784b6592e31c94c3fe60281eeb809293bace110ecc86781a94c857280768"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/obs-no-sensitive-data.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/obs-no-sensitive-data.md",
+      "mode": "0600",
+      "sha256": "0f270e61ba952b81fe85ced253042c7cc3e806ce18e1ae20e6803d9c2185b421"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/obs-structured-fields.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/obs-structured-fields.md",
+      "mode": "0600",
+      "sha256": "50c66db85f3c01aa3fd03ae4ee361374e8df50b5666f61ebf70b5dae7d6d6bb1"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/obs-tracing-over-log.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/obs-tracing-over-log.md",
+      "mode": "0600",
+      "sha256": "dbfe76e0271425340319cabd8dbe373176556bfa82f9a9b073ca5af9bd602aeb"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/opt-bounds-check.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/opt-bounds-check.md",
+      "mode": "0600",
+      "sha256": "1d104897ea1fc911c14828ef72547350610144c9fbf047715a80f9e285e72bd7"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/opt-cache-friendly.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/opt-cache-friendly.md",
+      "mode": "0600",
+      "sha256": "72e737deb99cfbc36f8178013bd75ad6a6e4ebd8edc67d83ced5fc5c6bca132b"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/opt-codegen-units.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/opt-codegen-units.md",
+      "mode": "0600",
+      "sha256": "6978c8c3d757efce2e2b7201fbc990dbcc51504f037b3093cbeb524aa45250e7"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/opt-inline-always-rare.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/opt-inline-always-rare.md",
+      "mode": "0600",
+      "sha256": "c803bdf268d59bfc55dca1877c2a84913c752649b0e15ce139c6ce8a59c23d81"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/opt-inline-never-cold.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/opt-inline-never-cold.md",
+      "mode": "0600",
+      "sha256": "66e69abb579af3f0788ef7dfab2ec70291559816eb757b60e4fd9e443b874327"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/opt-inline-small.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/opt-inline-small.md",
+      "mode": "0600",
+      "sha256": "ebceae81e7b69e5ab4ddcc942befbda5b04126eaade7951fb6b94700d7ee76b2"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/opt-likely-hint.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/opt-likely-hint.md",
+      "mode": "0600",
+      "sha256": "fe7b4f5baa3977302a5cbad7e81d3b3f7b57fe86067ca62f8e14751f906f4ce2"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/opt-lto-release.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/opt-lto-release.md",
+      "mode": "0600",
+      "sha256": "3f8b28fd8e752f9dee874a5c6cc28b17a5a3fe1feba7f291f8606d43ec46c9b9"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/opt-pgo-profile.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/opt-pgo-profile.md",
+      "mode": "0600",
+      "sha256": "c143492615a0e6625e39ab223358440f256b36cf3fe368856004566d3a1cdbcd"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/opt-simd-portable.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/opt-simd-portable.md",
+      "mode": "0600",
+      "sha256": "3015165c43988a2edcab5daaf5cb3297e08b2d486faf972ad03302156b18fe9c"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/opt-target-cpu.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/opt-target-cpu.md",
+      "mode": "0600",
+      "sha256": "437e6cc771ec258de5560c755f4cb4e567e145a8257fac40fbe1fc0c4c817cf2"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/own-arc-shared.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/own-arc-shared.md",
+      "mode": "0600",
+      "sha256": "16c8c893e7383fc05cc23c59a04b1eb33411a1d3225c5acb80cad7ea012a2a5f"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/own-borrow-over-clone.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/own-borrow-over-clone.md",
+      "mode": "0600",
+      "sha256": "dffcef8e85cf03fb9984c40441cf736c8fa00eb3143fe4b56821e3b0341f9e1f"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/own-clone-explicit.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/own-clone-explicit.md",
+      "mode": "0600",
+      "sha256": "e750946c30265f150851b3649aefeec3b1cfda6749a87eb44b52d29086a1205d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/own-copy-small.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/own-copy-small.md",
+      "mode": "0600",
+      "sha256": "5dbaba4c90c86a5e0a04f850502adbf46e097d2813d47da354482b6c57390431"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/own-cow-conditional.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/own-cow-conditional.md",
+      "mode": "0600",
+      "sha256": "11c77f99516444a5b25c542974bd0ae57b2f8b2353464115d3c11723e2b948e4"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/own-lifetime-elision.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/own-lifetime-elision.md",
+      "mode": "0600",
+      "sha256": "6513a4bd814ea60ce3519ae27f95c7a680c77db319e5e93e47e0b137e88481a6"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/own-move-large.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/own-move-large.md",
+      "mode": "0600",
+      "sha256": "92c7372b578e2130eb897e0fef66509bea8be13cabc4bf265a9a24a6548fc8c8"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/own-mutex-interior.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/own-mutex-interior.md",
+      "mode": "0600",
+      "sha256": "ba9d7770d030f8e217c1667bbd2e0f5d59e77a74511336e59faccff38d7cdd47"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/own-rc-single-thread.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/own-rc-single-thread.md",
+      "mode": "0600",
+      "sha256": "54781e2a83c1c085f25ee7b5a7584b905597befd0ae9a5c44bb43bcb4abd430d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/own-refcell-interior.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/own-refcell-interior.md",
+      "mode": "0600",
+      "sha256": "9b79d6dde93c3c78692f2f5ce452c3d239848824500b57497010c0791a4f7a61"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/own-rwlock-readers.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/own-rwlock-readers.md",
+      "mode": "0600",
+      "sha256": "00469de50b5baa7976585040924e9af7aa6e01d0f0b784668c6fcf69e5981689"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/own-slice-over-vec.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/own-slice-over-vec.md",
+      "mode": "0600",
+      "sha256": "fe60adfb4905c0dc50aa5f8732083f129259f5269e4e0a1a8dd0cee3c8b09912"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/pat-at-bindings.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/pat-at-bindings.md",
+      "mode": "0600",
+      "sha256": "562ec8fa2c151524cf53a21aed57f400506a888a37d4da7aae595c39d5ba3ecf"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/pat-exhaustive-enum.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/pat-exhaustive-enum.md",
+      "mode": "0600",
+      "sha256": "42184c0f7140afdaf9d5377d0f64d027cb1fa5fa2ec30c9f320114168013e34d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/pat-if-let-chains.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/pat-if-let-chains.md",
+      "mode": "0600",
+      "sha256": "4f4559101b4af1c04309a491b99eb0b4bf8e1672b6d8629ec2291039bbabcba9"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/pat-let-else.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/pat-let-else.md",
+      "mode": "0600",
+      "sha256": "5918fc83710ba983d0007a97b5e4f34a27f7dea009f29f8f6bae94458053588a"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/pat-matches-macro.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/pat-matches-macro.md",
+      "mode": "0600",
+      "sha256": "95eeaa663406f92e10fad226d5912ee347c35d34ed495396c22317c1082f83f0"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/perf-ahash.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/perf-ahash.md",
+      "mode": "0600",
+      "sha256": "62c03be18979a894006baa4d8f5705a411c5e53abda2f78fff0455fc2a8e665e"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/perf-black-box-bench.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/perf-black-box-bench.md",
+      "mode": "0600",
+      "sha256": "967a8ba2a190c4bd5b0c853103a4f66f6b5acd0093c4301597485e52fdca2563"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/perf-chain-avoid.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/perf-chain-avoid.md",
+      "mode": "0600",
+      "sha256": "ad6c04228d01318b1b48d2c31a52d0a83ac12fa9c9360cc0745220e0915df54a"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/perf-collect-into.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/perf-collect-into.md",
+      "mode": "0600",
+      "sha256": "3fe3419b1cdb577125f0605917a0bf6b67471dcc68a694c258e70b2587a91def"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/perf-collect-once.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/perf-collect-once.md",
+      "mode": "0600",
+      "sha256": "83651808e529760778f4870a4877f206c527b8ab08d464724d7634190257d1f6"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/perf-drain-reuse.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/perf-drain-reuse.md",
+      "mode": "0600",
+      "sha256": "9eafa0e5a8f39c0150bc8c063f8a600aa6f7fee55e6f8601cfc4d7702690216e"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/perf-entry-api.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/perf-entry-api.md",
+      "mode": "0600",
+      "sha256": "327790871f3a46571549e9967aeaeb51525fb8632f258a5f80dbbd9d910d324c"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/perf-extend-batch.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/perf-extend-batch.md",
+      "mode": "0600",
+      "sha256": "ba803792682697653ec474fb232be4725ac8b008c0f28af0e479a3488d1d4337"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/perf-io-buffering.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/perf-io-buffering.md",
+      "mode": "0600",
+      "sha256": "375256a4b8dbdef83b4c1041b60780fae46d6392bb1e34566d9d64e2db4b666a"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/perf-iter-lazy.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/perf-iter-lazy.md",
+      "mode": "0600",
+      "sha256": "c8aaf7dcd4a69a0840f4ceb5f111eeb621c4a9ad4133aa7dbaecc615551a6f24"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/perf-iter-over-index.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/perf-iter-over-index.md",
+      "mode": "0600",
+      "sha256": "cac242374784283587c0fbd82be483f3201e1cf164cc3160a10a218bd78181f9"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/perf-profile-first.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/perf-profile-first.md",
+      "mode": "0600",
+      "sha256": "7461219e07019e98373bf7b0d132dd1add3ba96e8ddd075fb765189ae15fb78e"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/perf-release-profile.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/perf-release-profile.md",
+      "mode": "0600",
+      "sha256": "296c1ab12d604567d64de779c229d2ceb896c043e62c4a0b9e6472eaa870bce2"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-bin-dir.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-bin-dir.md",
+      "mode": "0600",
+      "sha256": "d3ec76960da1ee68963b49fecbeb81dac0d0d904fa3d688474b0e35950eb493d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-build-rs-minimal.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-build-rs-minimal.md",
+      "mode": "0600",
+      "sha256": "0cd0a49c2cb2e4e1589978219d70b1a1a7b4bc4feb1f8903eb5282df90bae384"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-dependency-cooldown.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-dependency-cooldown.md",
+      "mode": "0600",
+      "sha256": "219e71c90fd0ba76eaf8196a352c3baf31880531708cca56b813277021e2d92f"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-feature-additive.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-feature-additive.md",
+      "mode": "0600",
+      "sha256": "5944cb7135baf25137917754bf8904e5aa37029616ae6742ad2319d87795d9da"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-flat-small.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-flat-small.md",
+      "mode": "0600",
+      "sha256": "4a0335ef126fa30d6ad96f5e3c591a6130fbdbb6300e5914a6bc85c1d43229ee"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-lib-main-split.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-lib-main-split.md",
+      "mode": "0600",
+      "sha256": "a0abfa0c9a79e8d73a71fa33ecde0c547cf5d8ca875beb53adbcb092a58d47bd"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-mod-by-feature.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-mod-by-feature.md",
+      "mode": "0600",
+      "sha256": "fc8180f6fa7867c15a41137d5e36d0c48d9dfdc3b403e17a2d58ded814db63f3"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-mod-rs-dir.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-mod-rs-dir.md",
+      "mode": "0600",
+      "sha256": "dc59a034d724f09ebb1a223e882af7f9f5945ab842498bad913d6826548037b5"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-msrv-declare.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-msrv-declare.md",
+      "mode": "0600",
+      "sha256": "c382de8b8ab9082c1b93c08f8617ba7117f0fe7e0710bb8dc46e4bd65ff2838d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-prelude-module.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-prelude-module.md",
+      "mode": "0600",
+      "sha256": "33f82f80234eec337be0f126da6433177bd7392009e908c06a7d5c84259f0654"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-pub-crate-internal.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-pub-crate-internal.md",
+      "mode": "0600",
+      "sha256": "62ae86e61fcd7fc540c9d7bddb6a1fffe567a04a5454ef5f2d5ec16c58ee9938"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-pub-super-parent.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-pub-super-parent.md",
+      "mode": "0600",
+      "sha256": "099cdb9fa3fcc92815f6a4e1679996b0d1bc1cdaace7aa362915b21dc85b0041"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-pub-use-reexport.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-pub-use-reexport.md",
+      "mode": "0600",
+      "sha256": "2d92d1692b681e5adb64f6eb5ca386b5b9c058fe18ac09d2da96dce488dfba5d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-workspace-deps.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-workspace-deps.md",
+      "mode": "0600",
+      "sha256": "2392fd81a9e00ee6368089c23a56dadee7301b799d58eda43b1299d8dad326cc"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/proj-workspace-large.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/proj-workspace-large.md",
+      "mode": "0600",
+      "sha256": "eba7f6546fea1ae4d617cf331775e54b21529360377367a225d12e25a4214716"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/serde-custom-with.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/serde-custom-with.md",
+      "mode": "0600",
+      "sha256": "332c49af356fb5c0d4a50c00658c66ae6218dd3a710a7eef975a20e7f84b5c33"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/serde-default-compat.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/serde-default-compat.md",
+      "mode": "0600",
+      "sha256": "463a0533f6afbefc8b0ce78ad19986c7f4071b9262094e675ce7576f5d705b8b"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/serde-deny-unknown-fields.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/serde-deny-unknown-fields.md",
+      "mode": "0600",
+      "sha256": "b127f0548708d21e1f4eceaf4bc33410b169167e1ceadcc85dadb3c276bc7fc3"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/serde-enum-representation.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/serde-enum-representation.md",
+      "mode": "0600",
+      "sha256": "d5cd9860b8da7ba5653e231fd356a3e149a872b80839ea183a2d28f5a9359d7e"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/serde-flatten.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/serde-flatten.md",
+      "mode": "0600",
+      "sha256": "0d8a09e5afad99e18487f7ea4254c3293618f2b1ab2e21114fdc0b9906b2aa11"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/serde-rename-all.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/serde-rename-all.md",
+      "mode": "0600",
+      "sha256": "d01831a463257716360783347589f6d8e9ca03e37d65b476e35cc9a00af80017"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/serde-skip-empty.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/serde-skip-empty.md",
+      "mode": "0600",
+      "sha256": "d02963950e9293dc038ea7a69a9074d0f1b10376ee814e395bd9c174c5f960f7"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/serde-try-from-validate.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/serde-try-from-validate.md",
+      "mode": "0600",
+      "sha256": "148c1ae58b75e955dc7d3d49160d8367299d3831622fe34d0f7438c94cb09a61"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-arrange-act-assert.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-arrange-act-assert.md",
+      "mode": "0600",
+      "sha256": "bf2b705d96c0aff3fb2ea5a7fd32ed9c3fe463a7148da32afe4c483493a4d58c"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-cfg-test-module.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-cfg-test-module.md",
+      "mode": "0600",
+      "sha256": "2084ab59f12fb797cbede297ad09e953585d7abd7500d2ce420520da78be8cf3"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-criterion-bench.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-criterion-bench.md",
+      "mode": "0600",
+      "sha256": "239ec6f9e207230f67c122171994b6b9b07995c029fc0374026b2d3e5ea89e72"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-descriptive-names.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-descriptive-names.md",
+      "mode": "0600",
+      "sha256": "fc1582fc321910e3a18b86f384dc10e6b77e7df6686e69d97fcd338f36372d93"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-doctest-examples.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-doctest-examples.md",
+      "mode": "0600",
+      "sha256": "da10cb635ca404442050a05a52b66d253ba74e122308691209793ec0fc0c3fe0"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-fixture-raii.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-fixture-raii.md",
+      "mode": "0600",
+      "sha256": "e1d2c841c7a41a015388a01f0e533f8df1832b5744f4f7911291818f942f3021"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-integration-dir.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-integration-dir.md",
+      "mode": "0600",
+      "sha256": "44f48507a56f7e217283f968da324cbc2cac095c497774297fdaf347586e21be"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-loom-concurrency.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-loom-concurrency.md",
+      "mode": "0600",
+      "sha256": "3b0c6184d623b767c152728170f07742999dac5cae8b1030a64bdafb2df9d842"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-mock-traits.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-mock-traits.md",
+      "mode": "0600",
+      "sha256": "17fb354c81b6b99bacabfca983b696015a6956f16e8c4da0f7dcf7814afca7b9"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-mockall-mocking.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-mockall-mocking.md",
+      "mode": "0600",
+      "sha256": "5d6dbaf672d674d8c60d92d7475d9254f975f73c27d084c548c827263f09d830"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-no-tautological.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-no-tautological.md",
+      "mode": "0600",
+      "sha256": "0f1b6e91c3ea66d9c3fa8049b350d97b283762da8c7788d76377d542c26a68fa"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-proptest-properties.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-proptest-properties.md",
+      "mode": "0600",
+      "sha256": "be29540e5f3bcf52aacfe7ddfaac8399a41764d4c3d621ba7d3b0b7a879ca62f"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-should-panic.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-should-panic.md",
+      "mode": "0600",
+      "sha256": "e8fe40303c56fa7bada350c562a3a7b34a5e30d2ee03ac84b1d3bdfb9bd4b6ed"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-snapshot-testing.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-snapshot-testing.md",
+      "mode": "0600",
+      "sha256": "f63a289fbadc531754620571e4a8aa31aef6d514d5dfe4764fd0a9e0704b86cb"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-tokio-async.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-tokio-async.md",
+      "mode": "0600",
+      "sha256": "52914b903244be5ab36dd019555154cdcf97598f6de2d1726c0f480efd893838"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-use-super.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-use-super.md",
+      "mode": "0600",
+      "sha256": "f4b898b762887c3d7682f5bc9b11b898c9de38d6a50fdc97ccc9559c8e9643c9"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/test-utils-feature-gated.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/test-utils-feature-gated.md",
+      "mode": "0600",
+      "sha256": "a9a4582e89ebb5002e38438a0999ce24fa73b61e0deaa0a896f564ba8d5b8c09"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/trait-associated-type-vs-generic.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/trait-associated-type-vs-generic.md",
+      "mode": "0600",
+      "sha256": "d7b6f4d8374908db94e5293f7782aee279c85b507f6d50061ed2b1e15a0de082"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/trait-blanket-impl.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/trait-blanket-impl.md",
+      "mode": "0600",
+      "sha256": "dfabfadd0629f2f7172b661ef60bf5ebdaf97140bfee803285a91a123faf8ed7"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/trait-coherence-newtype.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/trait-coherence-newtype.md",
+      "mode": "0600",
+      "sha256": "2b83200c3bf2ffee547ac8633322096eef159e9046f70459055b6284e6339cac"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/trait-default-methods.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/trait-default-methods.md",
+      "mode": "0600",
+      "sha256": "49b37f36353fde6fe1ed07f203cce0ea7398bef9cf9b575951b9b2ca38deb578"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/trait-dyn-vs-generic.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/trait-dyn-vs-generic.md",
+      "mode": "0600",
+      "sha256": "d45cb4c464d8923081930a69ec80201a63c7cc5543d4fd8dbcd34608441d34a6"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/trait-object-safety.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/trait-object-safety.md",
+      "mode": "0600",
+      "sha256": "6402fb6153d560091c85d4469b4ef4d70e53c1902167646fdff7ca62327fa5bb"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/type-deref-coercion.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/type-deref-coercion.md",
+      "mode": "0600",
+      "sha256": "deff96ce81f5db9e39e9f05975902af2ff801797766aac04d55f667beb8107d9"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/type-display-vs-debug.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/type-display-vs-debug.md",
+      "mode": "0600",
+      "sha256": "09a1ae18299dae852b5218181b2e722e63bcfa2c2ac9a1386ee3064097a39781"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/type-enum-states.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/type-enum-states.md",
+      "mode": "0600",
+      "sha256": "1e02f778145635a0a9b12de4571718d9c3cd8166dcaef12212c98e2dceaceaac"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/type-generic-bounds.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/type-generic-bounds.md",
+      "mode": "0600",
+      "sha256": "2885c1a82133763ca4adf47ee2ceb9a2309d6cabe0bf28dc9f8411a7b1cf2d1f"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/type-never-diverge.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/type-never-diverge.md",
+      "mode": "0600",
+      "sha256": "83cacc38dd472e8cfe06033234d2d1004c16b9de71db4e17f9f2e2b2c651a3b8"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/type-newtype-ids.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/type-newtype-ids.md",
+      "mode": "0600",
+      "sha256": "d3b64fa3536caaf7d77dc22a88b40bbe6ddae1c296c6d3abfe0b370cb26e9f82"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/type-newtype-validated.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/type-newtype-validated.md",
+      "mode": "0600",
+      "sha256": "810678b10f37ce75699e90903f3616eaf2f6aa202b58aba7636e92dcd8275955"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/type-no-stringly.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/type-no-stringly.md",
+      "mode": "0600",
+      "sha256": "be39008808d49ed37a8e6a1165026b6ff12b812dcd5ff40bd3c3c42171a1deb4"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/type-numeric-fmt.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/type-numeric-fmt.md",
+      "mode": "0600",
+      "sha256": "f4ba074a4904f14ca434aa297eb82a0ae6b4409418d5afb6134e80d852b4a32e"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/type-option-nullable.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/type-option-nullable.md",
+      "mode": "0600",
+      "sha256": "fef313793530de5b3bd2539f5e42bdca997f8c0784dfc275944e09f99b68e3b0"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/type-phantom-marker.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/type-phantom-marker.md",
+      "mode": "0600",
+      "sha256": "eba435b42d70a6637a1ec9b633ad5d9938fbd1212cb6778dbe1ff48578b6ff1c"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/type-repr-transparent.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/type-repr-transparent.md",
+      "mode": "0600",
+      "sha256": "82bea32026e877785a7d50c48a35be65208bb48646d20028d75e5deb059a5c3e"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/type-result-fallible.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/type-result-fallible.md",
+      "mode": "0600",
+      "sha256": "a191063046ca0557f329b678e1fb9d1743474876ab2b46c9750d4e60fb753dde"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/unsafe-extern-block.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/unsafe-extern-block.md",
+      "mode": "0600",
+      "sha256": "ea2b4d7bbad326ba8bde02b1b4d6edf1f5a0f49370af5e945759e6416c1231d1"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/unsafe-maybeuninit.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/unsafe-maybeuninit.md",
+      "mode": "0600",
+      "sha256": "d5fbbb609229c22546e4795fe663b94aeb11b95d696362e98b005858966ff03a"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/unsafe-minimize-scope.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/unsafe-minimize-scope.md",
+      "mode": "0600",
+      "sha256": "7b5da48f74911b4c1c44180d0ab79a91a67a300c8f919972242eb2c7ea05de8d"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/unsafe-miri-ci.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/unsafe-miri-ci.md",
+      "mode": "0600",
+      "sha256": "b365803bbbf90995f116b999f9494ac9d1d8bbb6c51fa0dde38078ea82ff27d1"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/unsafe-no-mangle-unsafe.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/unsafe-no-mangle-unsafe.md",
+      "mode": "0600",
+      "sha256": "b739e4f17582c22ef8a11c3dc4502c934b02d206586d06810e9715c9e6a2c532"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/unsafe-safety-comment.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/unsafe-safety-comment.md",
+      "mode": "0600",
+      "sha256": "9d0067815e7c8c7c81f5d31d6dacb7ca086a19b24f05960237879db2706aa82e"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/unsafe-send-sync-manual.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/unsafe-send-sync-manual.md",
+      "mode": "0600",
+      "sha256": "512c463db18cc115f3f793248876df69df6538091aa246af731e8f78f53f382a"
+    },
+    {
+      "source": "root/home/user/.agents/skills/rust-master/rules/unsafe-sound-abstractions.md.tmpl",
+      "target": ".agents/skills/rust-master/rules/unsafe-sound-abstractions.md",
+      "mode": "0600",
+      "sha256": "c5e748566667cfe8d53f4787376a5fd9732746c85e877083aa7936267d91ba15"
     }
   ],
   "symlinks": [

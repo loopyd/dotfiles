@@ -109,7 +109,7 @@ Each entry in `entity_labels` is a **label group** — one classification dimens
 {
   "entity_labels": [
     {
-      "key": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_API_MEMORY_BANK@@",
+      "key": "engagement",
       "description": "Student engagement level during the session",
       "type": "value",
       "optional": true,
@@ -119,7 +119,7 @@ Each entry in `entity_labels` is a **label group** — one classification dimens
       ]
     },
     {
-      "key": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_API_MEMORY_BANK_2@@",
+      "key": "pedagogy",
       "description": "Teaching strategies used",
       "type": "multi-values",
       "values": [
@@ -148,7 +148,7 @@ Each entry in `entity_labels` is a **label group** — one classification dimens
 
 ```json
 {
-  "key": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_API_MEMORY_BANK_3@@",
+  "key": "topic",
   "description": "Specific subject being discussed. Examples: algebra, quadratic equations, geometry.",
   "type": "text",
   "optional": true,
@@ -160,7 +160,7 @@ Each entry in `entity_labels` is a **label group** — one classification dimens
 
 ```json
 {
-  "key": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_API_MEMORY_BANK_4@@",
+  "key": "name",
   "description": "Every name the subject of this fact is known by — canonical name plus abbreviations, acronyms, short forms and alternative spellings.",
   "type": "multi-text",
   "tag": true
@@ -173,7 +173,7 @@ Retaining *"We deploy services to a Kubernetes cluster on EKS — the team usual
 
 ```json
 {
-  "key": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_API_MEMORY_BANK_5@@",
+  "key": "person",
   "description": "A person mentioned in the text",
   "type": "map",
   "fields": {

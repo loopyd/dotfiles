@@ -46,7 +46,7 @@ Get an API key at [ui.hindsight.vectorize.io/connect](https://ui.hindsight.vecto
 
 ```bash
 export HINDSIGHT_API_URL="https://api.hindsight.vectorize.io"
-export HINDSIGHT_API_TOKEN="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@"
+export HINDSIGHT_API_TOKEN="your-api-key"
 opencode
 ```
 
@@ -58,7 +58,7 @@ Or configure inline via plugin options in `opencode.json`:
   "plugin": [
     ["@vectorize-io/opencode-hindsight", {
       "hindsightApiUrl": "https://api.hindsight.vectorize.io",
-      "hindsightApiToken": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@"
+      "hindsightApiToken": "your-api-key"
     }]
   ]
 }
@@ -101,7 +101,7 @@ This ensures memories survive context window trimming.
   "plugin": [
     ["@vectorize-io/opencode-hindsight", {
       "hindsightApiUrl": "http://localhost:8888",
-      "hindsightApiToken": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@",
+      "hindsightApiToken": "your-api-key",
       "bankId": "my-project",
       "autoRecall": true,
       "autoRetain": true,
@@ -123,7 +123,7 @@ Create `~/.hindsight/opencode.json` for persistent configuration that applies ac
 ```json
 {
   "hindsightApiUrl": "http://localhost:8888",
-  "hindsightApiToken": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@",
+  "hindsightApiToken": "your-api-key",
   "recallBudget": "mid"
 }
 ```

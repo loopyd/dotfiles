@@ -155,7 +155,7 @@ try {
       const initial = state.hash_job_id || request.resume_hash_job_id ? data(await tools.mcp__codex_apps__gateway_get_job({ job_id: state.hash_job_id || request.resume_hash_job_id, max_bytes: 4096 })).job :
         data(await tools.mcp__codex_apps__gateway_hash_file({ server: request.server_id,
           input: { path: request.remote_path, algorithm: 'sha256', followSymlinks: false, maxBytes: request.max_file_bytes, privilege: 'none' },
-          idempotency_key: request.run_id + '-hash', timeout_seconds: 30, wait_seconds: 30 })).job;
+          idempotency_key: @@DOTFILES:SECRET_AGENTS_SKILLS_GATEWAY_SCRIPTS_GATEWAY_PIPELINE_JS_IDEMPOTENCY_KEY@@ '-hash', timeout_seconds: 30, wait_seconds: 30 })).job;
       const job = await terminal(initial, 'hash');
       const current = job.operationResult?.data?.currentState;
       if (!/^sha256:[0-9a-f]{64}$/.test(current?.digest) || current.algorithm !== 'sha256' || !Number.isInteger(current.bytes)) fail('invalid_hash_result');

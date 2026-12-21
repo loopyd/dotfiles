@@ -24,7 +24,7 @@ app = FastAPI()
 memory = HindsightVapiWebhook(
     bank_id="user-123",
     hindsight_api_url="https://api.hindsight.vectorize.io",
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD@@",
+    api_key="hsk_your_token_here",
 )
 
 @app.post("/webhook")
@@ -85,7 +85,7 @@ vapi.calls.create(
 HindsightVapiWebhook(
     bank_id="user-123",              # Required: memory bank to use
     hindsight_api_url="...",         # Hindsight API URL
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_2@@",               # API key (Hindsight Cloud)
+    api_key="hsk_...",               # API key (Hindsight Cloud)
     recall_budget="mid",             # "low", "mid", or "high"
     recall_max_tokens=4096,          # Max tokens for recall results
     enable_recall=True,              # Inject memories at call start
@@ -101,7 +101,7 @@ from hindsight_vapi import configure
 
 configure(
     hindsight_api_url="http://localhost:8888",
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_2@@",
+    api_key="hsk_...",
     recall_budget="mid",
 )
 
@@ -124,7 +124,7 @@ A running Hindsight instance:
 **Self-hosted:**
 ```bash
 pip install hindsight-all
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_LLM_API_KEY=your-api-key
 hindsight-api  # starts on http://localhost:8888
 ```
 

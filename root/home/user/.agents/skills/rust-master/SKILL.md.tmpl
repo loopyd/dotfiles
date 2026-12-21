@@ -1,0 +1,129 @@
+---
+name: rust-master
+description: >
+  Write, review, refactor, and design Rust code. Use when editing .rs files or
+  Cargo.toml, fixing borrow-checker, lifetime, ownership, or Send errors, or
+  improving Rust clarity and maintainability. Covers ownership and borrowing,
+  clone decisions, error handling and Result/Option flow, naming and API shape,
+  newtypes and enum states, async, concurrency, unsafe and FFI soundness,
+  macros, serde, numeric safety, closures, collections, const generics,
+  testing, documentation, observability, project layout, Cargo and lint setup,
+  and memory or performance tuning. Also use for clean-code refactors of Rust:
+  needless clones, weak ownership boundaries, confusing branching, overgrown
+  functions, panic-based handling, or stringly typed domain values.
+license: MIT
+metadata:
+  author: loopyd
+  version: "1.0.0"
+  sources:
+    - Rust API Guidelines
+    - Rust Performance Book
+    - Rust 2024 Edition Guide
+    - The Rustonomicon
+    - Microsoft Pragmatic Rust Guidelines (selected)
+    - ripgrep, tokio, serde, polars, axum, cargo codebases
+---
+
+# Rust Master
+
+Rule-based checks for idiomatic, safe Rust plus clean-code refactor heuristics. Targets Rust 1.100 and 2024 edition.
+
+## Sources
+
+| Source | Author | License | Contents |
+| --- | --- | --- | --- |
+| rust-skills 1.7.0, commit `0e94a9e` | leonardomso | MIT | 268 rules in `rules/`, Microsoft guideline crosswalk |
+| clean-code-rust | user-supplied | - | Refactor workflow, heuristics, pattern catalogue |
+
+## Guardrails
+
+- Read local crate conventions first: `Cargo.toml`, formatting, lint settings, error libraries, nearby modules.
+- Prefer explicit correctness over abstract neatness. Keep ownership and error behavior visible when it protects invariants.
+- Borrow by default, take ownership when the API needs it. Use `Arc` or `Rc` for genuinely shared ownership.
+- Let types prevent mistakes when the domain boundary justifies it.
+- Keep refactors local. Redesign the crate only when asked.
+- Skip a cleanup rewrite when the task mainly fixes behavior and the rewrite expands scope, when the crate already has coherent style, when cleanup hides ownership or error behavior, or when the abstraction grows larger than the problem.
+
+## Procedure
+
+1. Inspect local conventions. Check `Cargo.toml`, formatting, lint config, error strategy (`thiserror`, `anyhow`, custom enums), public API, module style, and existing builders, newtypes, enums, and shared ownership. Decide whether the crate is app or library code. Done when local style and error choices are clear.
+2. Name the concrete problem. Use the smell table below. Pick one real issue instead of general cleanup.
+3. Map the task to rule categories. Use the task table below, read category summaries in `references/rule-index.md`, and open `rules/<id>.md` for every rule bearing on the code. Apply each opened rule or skip it with a stated reason. When rules conflict, the higher category wins: CRITICAL > HIGH > MEDIUM > LOW.
+4. Pick the smallest meaningful refactor. Use the refactor table and `references/patterns.md`.
+5. Verify the boundary. Ownership matches caller use, error types fit the crate boundary, public behavior and visibility stay unchanged unless intended, and `cargo fmt`, `cargo clippy`, and relevant tests pass.
+6. Report findings. In reviews, cite each finding by rule id and state the fix. Done when every opened rule is applied or skipped with reason and verification passes.
+
+## Task -> rule category
+
+| Task | Categories |
+| --- | --- |
+| New function | `own-`, `err-`, `name-`, `pat-` |
+| New struct or public API | `api-`, `type-`, `trait-`, `conv-`, `doc-` |
+| Clean-code refactor or readability review | `own-`, `name-`, `type-`, `pat-`, `api-`, `anti-` |
+| Error handling | `err-`, `api-`, `pat-` |
+| Borrow-checker or lifetime errors | `own-`, `closure-` |
+| Async code | `async-`, `own-` |
+| Threads, locks, atomics | `conc-`, `own-`, `async-` |
+| Unsafe code or FFI | `unsafe-`, `type-`, `test-` |
+| Conversions and parsing | `conv-`, `api-` |
+| Serialization (serde) | `serde-`, `type-`, `api-` |
+| Numeric or arithmetic code | `num-`, `type-` |
+| Macros or code generation | `macro-` |
+| Closures and callbacks | `closure-`, `type-` |
+| Collections | `coll-`, `mem-`, `perf-` |
+| Logging and observability | `obs-`, `err-` |
+| Tests and benchmarks | `test-`, `perf-` |
+| Memory use | `mem-`, `own-`, `perf-` |
+| Performance tuning | `perf-`, `opt-`, `mem-` |
+| Cargo.toml, workspace, CI setup | `proj-`, `lint-`, `opt-`, `perf-release-profile` |
+| Code review | every category the code touches, then `anti-` |
+
+## Code smell -> checks
+
+| Smell | First checks |
+| --- | --- |
+| Needless clones | `own-borrow-over-clone`, `own-cow-conditional`, `own-arc-shared`, `mem-take-replace`, `mem-clone-from` |
+| Weak ownership boundary | `own-slice-over-vec`, `own-borrow-over-clone`, `api-impl-asref`, `api-impl-into`, `own-` |
+| Confusing `Result` or `Option` flow | `err-question-mark`, `err-context-chain`, `type-option-nullable`, `type-result-fallible`, `err-` |
+| Stringly typed domain concept | `type-no-stringly`, `type-newtype-ids`, `type-newtype-validated`, `api-parse-dont-validate` |
+| Overgrown function mixing validation, transformation, and I/O | Split parsing, validation, and side effects. Check `api-parse-dont-validate`, `api-sans-io`, `anti-over-abstraction` |
+| Panic-based handling on a fallible path | `err-result-over-panic`, `err-no-unwrap-prod`, `err-expect-bugs-only`, `err-custom-type` |
+| Branching hides the state machine | `type-enum-states`, `api-typestate`, `pat-let-else`, `pat-exhaustive-enum`, `pat-matches-macro` |
+
+## Clean-code heuristics
+
+| Area | Default |
+| --- | --- |
+| Naming and API shape | Use domain names, not implementation placeholders. Avoid stutter when the module gives context. Prefer `name()` over `get_name()` unless local convention or API semantics justify it. |
+| Ownership | Prefer `&str` over `String`, `&[T]` over `Vec<T>`, and `&Path` or `impl AsRef<Path>` over `PathBuf` when ownership is unnecessary. Before `.clone()`, check whether the API boundary is wrong or shared ownership should be explicit. |
+| Types | Use enums for mutually exclusive states. Use newtypes when raw primitives are easy to mix. Add wrappers only when they protect the domain or clarify the API. |
+| Error handling | At library-like boundaries, return `Result` instead of `panic!` or `unwrap()` for expected failures. In app code, follow the crate error surface; `anyhow`-style context may fit. Keep `Option` for absence and `Result` for failure when callers need the distinction. Do not stringify errors early if callers need structure. |
+| Control flow | Pick the clearest form, not the shortest. Use `let-else`, helpers, or focused functions to flatten noise. Use iterators when they read better and loops when they read better. Prefer exhaustive `match` on known enums when future variants matter. |
+| Documentation and comments | Document public APIs when the crate expects it or behavior is non-obvious. Every `unsafe` block states its safety invariant. Comments explain why, invariants, or tricky tradeoffs, not obvious code. |
+
+## Refactor choices
+
+| Prefer | Avoid |
+| --- | --- |
+| Replace an owned parameter with a borrow | Forcing iterator chains when a loop is clearer |
+| Remove a clone by restructuring lifetimes or data flow | Hiding branching behind traits before a second use case exists |
+| Split parsing, validation, and side effects | Builders or wrapper types for one local call |
+| Add an enum or newtype where raw primitives are too weak | Replacing explicit correct Rust with clever but less obvious control flow |
+| Replace `unwrap` with structured propagation at a boundary | Stringifying errors before callers can inspect them |
+| Flatten nested `if let` or `match` with `let-else` or helpers | Flattening so far that state transitions become hard to see |
+
+## Review checklist
+
+- Is ownership obvious at the API boundary?
+- Do any clones exist only to satisfy the current structure?
+- Does the error surface fit app code or library code?
+- Did the refactor improve readability without hiding state transitions?
+- Did each new type earn its weight?
+- Is every opened rule applied or skipped with a stated reason?
+
+## References
+
+- `references/rule-index.md`: category summaries and links for all 268 rules. Read during task mapping.
+- `rules/<id>.md`: one rule per file with rationale, bad and good examples, and related rules. Open every rule that bears on the code.
+- `references/patterns.md`: clean-code refactor patterns with examples. Read during the smallest-refactor step.
+- `references/pragmatic-rust-guidelines.md`: optional crosswalk from Microsoft's Pragmatic Rust Guidelines to these rules. Read when a project follows Microsoft style.

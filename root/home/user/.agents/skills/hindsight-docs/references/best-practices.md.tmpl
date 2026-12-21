@@ -137,7 +137,7 @@ Define a controlled vocabulary for classification. The LLM will extract and norm
 {
   "entity_labels": [
     {
-      "key": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_BEST_PRACTICES_MD_KEY@@",
+      "key": "tech_stack",
       "type": "multi-values",
       "values": [
         {"value": "python", "description": "Python programming language"},
@@ -146,7 +146,7 @@ Define a controlled vocabulary for classification. The LLM will extract and norm
       ]
     },
     {
-      "key": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_BEST_PRACTICES_MD_KEY_2@@",
+      "key": "priority",
       "type": "value",
       "tag": true,
       "values": [
@@ -410,7 +410,7 @@ Use [entity labels](developer/api/memory-banks.md#entity-labels) with `tag: true
 {
   "entity_labels": [
     {
-      "key": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_BEST_PRACTICES_MD_KEY_3@@",
+      "key": "memory_type",
       "description": "The type of knowledge: 'rule' for concise operating rules and canonical guidance, 'procedure' for step-by-step technical instructions and troubleshooting notes",
       "type": "value",
       "optional": false,
@@ -424,7 +424,7 @@ Use [entity labels](developer/api/memory-banks.md#entity-labels) with `tag: true
 }
 ```
 
-**2. Retain normally** — the LLM classifies each fact automatically and writes `@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_BEST_PRACTICES_MD_KEY_3@@:rule` or `@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_BEST_PRACTICES_MD_KEY_3@@:procedure` as a tag.
+**2. Retain normally** — the LLM classifies each fact automatically and writes `memory_type:rule` or `memory_type:procedure` as a tag.
 
 **3. Filter at recall time:**
 
@@ -433,7 +433,7 @@ Use [entity labels](developer/api/memory-banks.md#entity-labels) with `tag: true
 result = client.recall(
     bank_id="my-bank",
     query="which entrypoint should I use?",
-    tags=["@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_BEST_PRACTICES_MD_KEY_3@@:rule"],
+    tags=["memory_type:rule"],
     tags_match="any_strict"
 )
 ```

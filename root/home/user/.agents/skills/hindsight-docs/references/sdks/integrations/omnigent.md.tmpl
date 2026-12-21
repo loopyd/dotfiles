@@ -9,7 +9,7 @@ Omnigent ships three built-in memory tools — `hindsight_recall`, `hindsight_re
 
 ```bash
 pip install "omnigent[memory]"
-export HINDSIGHT_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_OMNIGEN@@
+export HINDSIGHT_API_KEY=hsk_...
 ```
 
 Get an API key from [Hindsight Cloud](https://ui.hindsight.vectorize.io/signup), or point at a self-hosted server with `HINDSIGHT_API_URL`.
@@ -96,7 +96,7 @@ Point at your own server with `api_url`; no token needed for an open server:
 Omnigent ships a complete example at [`examples/remy/config.yaml`](https://github.com/omnigent-ai/omnigent/blob/main/examples/remy/config.yaml) — a conversational assistant with all three tools wired up and instructions on when to call each one:
 
 ```bash
-HINDSIGHT_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_OMNIGEN@@ omnigent run examples/remy
+HINDSIGHT_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_OMNIGEN_2@@
 ```
 
 After a few conversations, ask it something it learned in a previous session.

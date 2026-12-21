@@ -38,7 +38,7 @@ hindsight-cursor init --api-url http://localhost:8888
 Sign up at [Hindsight Cloud](https://ui.hindsight.vectorize.io/signup) to get a token, or start Hindsight locally with Docker:
 
 ```bash
-export OPENAI_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_GROK_BU_2@@
+export OPENAI_API_KEY=your-key
 docker run --rm -it --pull always -p 8888:8888 \
   -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \
   -e HINDSIGHT_API_LLM_MODEL=gpt-4o-mini \
@@ -99,7 +99,7 @@ Connect to a running Hindsight server (cloud or self-hosted). No local LLM neede
 ```json
 {
   "hindsightApiUrl": "https://your-hindsight-server.com",
-  "hindsightApiToken": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_CURSOR__3@@"
+  "hindsightApiToken": "your-token"
 }
 ```
 
@@ -109,9 +109,9 @@ The plugin automatically starts and stops `hindsight-embed` via `uvx`. Requires 
 
 Set an LLM provider:
 ```bash
-export OPENAI_API_KEY="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_GROK_BU@@"
+export OPENAI_API_KEY="sk-your-key"
 # or
-export ANTHROPIC_API_KEY="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_GROK_BU_2@@"
+export ANTHROPIC_API_KEY="your-key"
 ```
 
 The model is selected automatically by the Hindsight API. To override, set `HINDSIGHT_LLM_MODEL`.

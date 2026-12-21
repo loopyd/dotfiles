@@ -68,10 +68,10 @@ async def handler(event: dict) -> dict:
     )
     return result
 
-async def run_my_agent(payload: dict, @@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_LANGGRA_2@@: str) -> dict:
+async def run_my_agent(payload: dict, memory_context: str) -> dict:
     prompt = payload["prompt"]
-    if @@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_LANGGRA_2@@:
-        prompt = f"Past context:\n{@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_LANGGRA_2@@}\n\nCurrent request: {prompt}"
+    if memory_context:
+        prompt = f"Past context:\n{memory_context}\n\nCurrent request: {prompt}"
 
     output = await call_bedrock(prompt)
     return {"output": output}
@@ -82,9 +82,9 @@ async def run_my_agent(payload: dict, @@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_
 For direct control over the recall → execute → retain cycle:
 
 ```python
-@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_LANGGRA_2@@ = await adapter.before_turn(context, query=user_message)
+memory_context = await adapter.before_turn(context, query=user_message)
 
-result = await run_my_agent(payload, @@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_LANGGRA_2@@=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_LANGGRA_2@@)
+result = await run_my_agent(payload, memory_context=memory_context)
 
 await adapter.after_turn(context, result=result["output"], query=user_message)
 ```

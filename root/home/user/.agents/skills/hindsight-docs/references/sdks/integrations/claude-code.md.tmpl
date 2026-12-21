@@ -45,10 +45,10 @@ claude plugin install hindsight-memory
 
 # 2. Configure your LLM provider for memory extraction
 # Option A: OpenAI (auto-detected)
-export OPENAI_API_KEY="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_GROK_BU@@"
+export OPENAI_API_KEY="sk-your-key"
 
 # Option B: Anthropic (auto-detected)
-export ANTHROPIC_API_KEY="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_GROK_BU_2@@"
+export ANTHROPIC_API_KEY="your-key"
 
 # Option C: No API key needed (uses Claude Code's own model — personal/local use only)
 export HINDSIGHT_LLM_PROVIDER=claude-code
@@ -97,7 +97,7 @@ Connect to a running Hindsight server (cloud or self-hosted). No local LLM neede
 ```json
 {
   "hindsightApiUrl": "https://your-hindsight-server.com",
-  "hindsightApiToken": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_CURSOR__3@@"
+  "hindsightApiToken": "your-token"
 }
 ```
 
@@ -107,9 +107,9 @@ The plugin automatically starts and stops `hindsight-embed` via `uvx`. Requires 
 
 Set an LLM provider:
 ```bash
-export OPENAI_API_KEY="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_GROK_BU@@"
+export OPENAI_API_KEY="sk-your-key"
 # or
-export ANTHROPIC_API_KEY="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_GROK_BU_2@@"
+export ANTHROPIC_API_KEY="your-key"
 # or
 export HINDSIGHT_LLM_PROVIDER=claude-code # No API key needed
 ```

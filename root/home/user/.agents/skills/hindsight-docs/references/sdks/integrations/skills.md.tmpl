@@ -179,7 +179,7 @@ You'll be prompted for:
 | Setting | Description | Example |
 |---------|-------------|---------|
 | **Cloud API URL** | Hindsight Cloud endpoint | `https://api.hindsight.vectorize.io` |
-| **API Key** | Your authentication key | `@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_SKILLS_@@` |
+| **API Key** | Your authentication key | `hs_xxx...` |
 | **Bank ID** | Shared memory bank for your team | `team-acme-frontend` |
 
 ### Configuration Files
@@ -189,7 +189,7 @@ Cloud mode creates two files:
 **`~/.hindsight/config`** — API connection settings (TOML format):
 ```toml
 api_url = "https://api.hindsight.vectorize.io"
-api_key = "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_SKILLS_@@"
+api_key = "hs_xxx..."
 ```
 
 **`~/.claude/skills/hindsight/SKILL.md`** — Skill definition with your bank ID baked in.
@@ -252,7 +252,7 @@ If you work on multiple projects, you can have different skills installed for ea
 ```bash
 # Environment variable override (temporary)
 HINDSIGHT_API_URL=https://api.hindsight.vectorize.io \
-HINDSIGHT_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_SKILLS__2@@
+HINDSIGHT_API_KEY=hs_xxx \
 hindsight memory recall different-bank "query"
 ```
 

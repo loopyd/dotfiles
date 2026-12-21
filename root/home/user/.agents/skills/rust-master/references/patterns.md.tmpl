@@ -1,0 +1,118 @@
+# Rust cleanup patterns
+
+Use after the skill procedure identifies a real design or readability problem. Rule ids link to `../rules/<id>.md`.
+
+## Contents
+
+- [1. Borrow vs own](#1-borrow-vs-own)
+- [2. Clone check](#2-clone-check)
+- [3. Newtype or raw primitive](#3-newtype-or-raw-primitive)
+- [4. Error boundary choice](#4-error-boundary-choice)
+- [5. Option vs Result](#5-option-vs-result)
+- [6. Flatten branching carefully](#6-flatten-branching-carefully)
+- [7. Iterator vs loop](#7-iterator-vs-loop)
+
+## 1. Borrow vs own
+
+Prefer borrowing when the callee only reads the data.
+
+```rust
+fn greet(name: &str) {
+    println!("Hello, {name}");
+}
+```
+
+Take ownership when the function stores the value, transforms it into a new owned value, or must outlive the caller's borrow.
+
+See [own-borrow-over-clone](../rules/own-borrow-over-clone.md), [own-slice-over-vec](../rules/own-slice-over-vec.md), [api-impl-asref](../rules/api-impl-asref.md).
+
+## 2. Clone check
+
+Before `.clone()`, ask:
+
+1. Does the callee need ownership?
+2. Can I restructure the order of operations?
+3. Should shared ownership be explicit through `Arc` or `Rc`?
+
+If all three answers are no, the clone may still be fine. The goal is intentional clones, not zero clones.
+
+See [own-borrow-over-clone](../rules/own-borrow-over-clone.md), [own-cow-conditional](../rules/own-cow-conditional.md), [own-arc-shared](../rules/own-arc-shared.md), [mem-clone-from](../rules/mem-clone-from.md), [mem-take-replace](../rules/mem-take-replace.md).
+
+## 3. Newtype or raw primitive
+
+Introduce a newtype when the same primitive serves multiple domain values that are easy to swap.
+
+```rust
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
+pub struct UserId(u64);
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct Cents(u64);
+```
+
+Keep raw primitives when the extra type adds ceremony without protecting anything meaningful.
+
+See [type-newtype-ids](../rules/type-newtype-ids.md), [type-newtype-validated](../rules/type-newtype-validated.md), [api-newtype-safety](../rules/api-newtype-safety.md), [type-no-stringly](../rules/type-no-stringly.md).
+
+## 4. Error boundary choice
+
+Let the crate boundary guide the choice:
+
+- Library-facing boundary: typed `Result` with actionable variants.
+- App-facing orchestration: contextual errors may be enough.
+- Impossible state or invariant: `expect` may be acceptable when documented.
+
+Do not use `unwrap()` as a substitute for choosing an error policy.
+
+See [err-thiserror-lib](../rules/err-thiserror-lib.md), [err-anyhow-app](../rules/err-anyhow-app.md), [err-result-over-panic](../rules/err-result-over-panic.md), [err-expect-bugs-only](../rules/err-expect-bugs-only.md), [err-no-unwrap-prod](../rules/err-no-unwrap-prod.md).
+
+## 5. Option vs Result
+
+Use:
+
+- `Option<T>` when absence is normal and not diagnostic.
+- `Result<T, E>` when the caller needs to know why it failed.
+
+Keep the distinction when it matters to callers.
+
+See [type-option-nullable](../rules/type-option-nullable.md), [type-result-fallible](../rules/type-result-fallible.md), [err-custom-type](../rules/err-custom-type.md).
+
+## 6. Flatten branching carefully
+
+Use `let-else` or focused helpers when they make the happy path clearer.
+
+```rust
+fn require_admin_email(request: &Request) -> Result<String, AuthError> {
+    let Some(user_id) = request.user_id() else {
+        return Err(AuthError::Unauthenticated);
+    };
+
+    let Some(user) = db::find_user(user_id) else {
+        return Err(AuthError::UserGone);
+    };
+
+    if !user.is_admin {
+        return Err(AuthError::Forbidden);
+    }
+
+    user.email.ok_or(AuthError::MissingEmail)
+}
+```
+
+Do not flatten so aggressively that the state transitions become harder to see.
+
+See [pat-let-else](../rules/pat-let-else.md), [pat-exhaustive-enum](../rules/pat-exhaustive-enum.md).
+
+## 7. Iterator vs loop
+
+Prefer iterators when they make intent obvious.
+
+Prefer a loop when:
+
+- branching or mutation is clearer step by step
+- the iterator chain becomes hard to scan
+- error handling or short-circuiting is easier to express imperatively
+
+Readability decides this, not ideology.
+
+See [perf-iter-over-index](../rules/perf-iter-over-index.md), [perf-collect-once](../rules/perf-collect-once.md), [perf-chain-avoid](../rules/perf-chain-avoid.md).

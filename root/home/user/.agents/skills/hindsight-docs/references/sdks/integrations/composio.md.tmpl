@@ -37,7 +37,7 @@ composio = Composio()  # uses COMPOSIO_API_KEY
 tools = register_hindsight_tools(
     composio,
     hindsight_api_url="https://api.hindsight.vectorize.io",
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_COMPOSI@@",  # or set HINDSIGHT_API_KEY env var
+    api_key="hsk_...",  # or set HINDSIGHT_API_KEY env var
 )
 
 session = composio.create(
@@ -107,7 +107,7 @@ from hindsight_composio import configure, register_hindsight_tools
 
 configure(
     hindsight_api_url="https://api.hindsight.vectorize.io",
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@",       # or set HINDSIGHT_API_KEY env var
+    api_key="your-api-key",       # or set HINDSIGHT_API_KEY env var
     default_bank="shared",         # fallback bank when no user_id
     budget="mid",                  # recall/reflect budget: low/mid/high
     max_tokens=4096,               # max tokens for recall results

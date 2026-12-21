@@ -186,12 +186,12 @@ spec:
               valueFrom:
                 secretKeyRef:
                   name: context-forge-credentials
-                  key: @@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_CONTEXT_3@@
+                  key: ADMIN_USERNAME
             - name: ADMIN_PASS
               valueFrom:
                 secretKeyRef:
                   name: context-forge-credentials
-                  key: @@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_CONTEXT_4@@
+                  key: ADMIN_PASSWORD
 ```
 
 ## Connecting AI Tools via ContextForge
@@ -215,7 +215,7 @@ Add to your MCP config:
     "context-forge": {
       "url": "https://your-contextforge.com/mcp",
       "headers": {
-        "Authorization": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_CONTEXT_5@@"
+        "Authorization": "Bearer <your-contextforge-token>"
       }
     }
   }

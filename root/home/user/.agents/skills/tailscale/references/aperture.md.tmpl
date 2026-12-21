@@ -62,9 +62,9 @@ Inside the capability array, `role` and `models` are **separate objects**, and `
   "providers": {
     "anthropic": {
       "baseurl": "https://api.anthropic.com",
-      "apikey": "@@DOTFILES:SECRET_AGENTS_SKILLS_TAILSCALE_REFERENCES_APERTURE_MD_APIKEY@@",
+      "apikey": "YOUR_ANTHROPIC_API_KEY",
       "models": ["claude-sonnet-4-6", "claude-opus-4-7", "claude-haiku-4-5"],
-      "authorization": "@@DOTFILES:SECRET_AGENTS_SKILLS_TAILSCALE_REFERENCES_APERTURE_MD_AUTHORIZATION@@",
+      "authorization": "x-api-key",
       "compatibility": {"anthropic_messages": true}
     }
   }

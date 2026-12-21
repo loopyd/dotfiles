@@ -203,14 +203,14 @@ Each provider has a recommended default model that's used when `HINDSIGHT_API_LL
 ```bash
 # Uses claude-haiku-4-5 automatically
 export HINDSIGHT_API_LLM_PROVIDER=anthropic
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A_3@@
+export HINDSIGHT_API_LLM_API_KEY=sk-ant-xxxxxxxxxxxx
 ```
 
 You can override the default by explicitly setting `HINDSIGHT_API_LLM_MODEL`:
 ```bash
 # Override to use Sonnet instead
 export HINDSIGHT_API_LLM_PROVIDER=anthropic
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A_3@@
+export HINDSIGHT_API_LLM_API_KEY=sk-ant-xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=claude-sonnet-4-5-20250929
 ```
 
@@ -248,17 +248,17 @@ Groq's free tier only allows 8,000 tokens per minute — far below what Hindsigh
 ```bash
 # Groq (recommended)
 export HINDSIGHT_API_LLM_PROVIDER=groq
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A_2@@
+export HINDSIGHT_API_LLM_API_KEY=gsk_xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=openai/gpt-oss-20b
 
 # OpenAI (Chat Completions API, /v1/chat/completions)
 export HINDSIGHT_API_LLM_PROVIDER=openai
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A@@
+export HINDSIGHT_API_LLM_API_KEY=sk-xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=gpt-4o
 
 # OpenAI Responses API (/v1/responses) — reasoning + tools together
 export HINDSIGHT_API_LLM_PROVIDER=openai-responses
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A@@
+export HINDSIGHT_API_LLM_API_KEY=sk-xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=gpt-5.6           # reasoning model; e.g. gpt-5.6-terra
 export HINDSIGHT_API_LLM_REASONING_EFFORT=high   # sent alongside tools, unlike Completions
 # Optional: point at any OpenAI-compatible endpoint exposing /v1/responses
@@ -266,12 +266,12 @@ export HINDSIGHT_API_LLM_REASONING_EFFORT=high   # sent alongside tools, unlike 
 
 # Gemini
 export HINDSIGHT_API_LLM_PROVIDER=gemini
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_4@@
+export HINDSIGHT_API_LLM_API_KEY=xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=gemini-3.5-flash
 
 # Anthropic
 export HINDSIGHT_API_LLM_PROVIDER=anthropic
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A_3@@
+export HINDSIGHT_API_LLM_API_KEY=sk-ant-xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=claude-sonnet-4-20250514
 
 # Ollama (local)
@@ -281,7 +281,7 @@ export HINDSIGHT_API_LLM_MODEL=llama3
 
 # Ollama Cloud (hosted Ollama endpoint, requires API key)
 export HINDSIGHT_API_LLM_PROVIDER=ollama-cloud
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_5@@
+export HINDSIGHT_API_LLM_API_KEY=your-ollama-cloud-api-key
 export HINDSIGHT_API_LLM_MODEL=gemma3:12b
 
 # LM Studio (local)
@@ -291,32 +291,32 @@ export HINDSIGHT_API_LLM_MODEL=your-local-model
 
 # MiniMax (1M context window)
 export HINDSIGHT_API_LLM_PROVIDER=minimax
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_6@@
+export HINDSIGHT_API_LLM_API_KEY=your-minimax-api-key
 export HINDSIGHT_API_LLM_MODEL=MiniMax-M3  # or MiniMax-M2.7 for the previous generation
 
 # DeepSeek (https://api.deepseek.com)
 export HINDSIGHT_API_LLM_PROVIDER=deepseek
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A@@
+export HINDSIGHT_API_LLM_API_KEY=sk-xxxxxxxxxxxx
 export HINDSIGHT_API_LLM_MODEL=deepseek-v4-flash  # or deepseek-v4-pro / deepseek-chat / deepseek-reasoner
 
 # z.ai (Zhipu GLM series, OpenAI-compatible, https://z.ai)
 export HINDSIGHT_API_LLM_PROVIDER=zai
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_7@@
+export HINDSIGHT_API_LLM_API_KEY=your-zai-api-key
 export HINDSIGHT_API_LLM_MODEL=glm-4.5-flash  # or glm-4.5-air for the paid tier
 
 # opencode-go (OpenAI-compatible)
 export HINDSIGHT_API_LLM_PROVIDER=opencode-go
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_8@@
+export HINDSIGHT_API_LLM_API_KEY=your-opencode-go-api-key
 export HINDSIGHT_API_LLM_MODEL=deepseek-v4-flash
 
 # Atlas Cloud (OpenAI-compatible, https://www.atlascloud.ai)
 export HINDSIGHT_API_LLM_PROVIDER=atlas
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_9@@  # base_url defaults to https://api.atlascloud.ai/v1
+export HINDSIGHT_API_LLM_API_KEY=your-atlascloud-api-key  # base_url defaults to https://api.atlascloud.ai/v1
 export HINDSIGHT_API_LLM_MODEL=deepseek-ai/deepseek-v4-pro  # reasoning model; also Qwen / GLM / Kimi / MiniMax, etc.
 
 # Meta Model API (OpenAI-compatible, https://ai.developer.meta.com)
 export HINDSIGHT_API_LLM_PROVIDER=meta
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_10@@  # base_url defaults to https://api.meta.ai/v1
+export HINDSIGHT_API_LLM_API_KEY=your-meta-model-api-key  # base_url defaults to https://api.meta.ai/v1
 export HINDSIGHT_API_LLM_MODEL=muse-spark-1.3  # or muse-spark-1.2 / -contributor variants
 # Muse Spark always reasons — raise the deadlines (see "Meta Model API Setup" below)
 export HINDSIGHT_API_REFLECT_LLM_TIMEOUT=300
@@ -340,7 +340,7 @@ export HINDSIGHT_API_LLM_VERTEXAI_PROJECT_ID=your-gcp-project-id
 # Optional: region (default: us-central1)
 # export HINDSIGHT_API_LLM_VERTEXAI_REGION=us-central1
 # Optional: service account key (otherwise uses ADC)
-# export HINDSIGHT_API_LLM_VERTEXAI_SERVICE_ACCOUNT_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_11@@
+# export HINDSIGHT_API_LLM_VERTEXAI_SERVICE_ACCOUNT_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS@@
 ```
 
 **Note:** The LLM is the primary bottleneck for retain operations. See [Performance](./performance) for optimization strategies.
@@ -507,7 +507,7 @@ OpenAI-compatible endpoint. Get a key from the Model API dashboard, then:
 
 ```bash
 export HINDSIGHT_API_LLM_PROVIDER=meta
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_10@@
+export HINDSIGHT_API_LLM_API_KEY=your-meta-model-api-key
 export HINDSIGHT_API_LLM_MODEL=muse-spark-1.3
 ```
 
@@ -855,7 +855,7 @@ Google Cloud's Vertex AI provides access to Gemini models via the native Google 
    export HINDSIGHT_API_LLM_PROVIDER=vertexai
    export HINDSIGHT_API_LLM_MODEL=gemini-3.1-flash-lite
    export HINDSIGHT_API_LLM_VERTEXAI_PROJECT_ID=your-project-id
-   export HINDSIGHT_API_LLM_VERTEXAI_SERVICE_ACCOUNT_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_11@@
+   export HINDSIGHT_API_LLM_VERTEXAI_SERVICE_ACCOUNT_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS@@
    ```
 
 **Notes:**
@@ -945,17 +945,17 @@ export HINDSIGHT_API_EMBEDDINGS_ONNX_DIMENSIONS=384
 
 # OpenAI
 export HINDSIGHT_API_EMBEDDINGS_PROVIDER=openai
-export HINDSIGHT_API_EMBEDDINGS_OPENAI_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A@@
+export HINDSIGHT_API_EMBEDDINGS_OPENAI_API_KEY=sk-xxxxxxxxxxxx
 export HINDSIGHT_API_EMBEDDINGS_OPENAI_MODEL=text-embedding-3-small
 
 # Cohere
 export HINDSIGHT_API_EMBEDDINGS_PROVIDER=cohere
-export HINDSIGHT_API_COHERE_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_COHERE_API_KEY=your-api-key
 export HINDSIGHT_API_EMBEDDINGS_COHERE_MODEL=embed-english-v3.0
 
 # Google (API key auth)
 export HINDSIGHT_API_EMBEDDINGS_PROVIDER=google
-export HINDSIGHT_API_EMBEDDINGS_GEMINI_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_4@@
+export HINDSIGHT_API_EMBEDDINGS_GEMINI_API_KEY=xxxxxxxxxxxx
 export HINDSIGHT_API_EMBEDDINGS_GEMINI_MODEL=gemini-embedding-001
 
 # Google (Vertex AI auth - auto-detected when project ID is set)
@@ -969,7 +969,7 @@ export HINDSIGHT_API_EMBEDDINGS_TEI_URL=http://localhost:8080
 
 # ZeroEntropy
 export HINDSIGHT_API_EMBEDDINGS_PROVIDER=zeroentropy
-export HINDSIGHT_API_EMBEDDINGS_ZEROENTROPY_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_EMBEDDINGS_ZEROENTROPY_API_KEY=your-api-key
 export HINDSIGHT_API_EMBEDDINGS_ZEROENTROPY_MODEL=zembed-1
 export HINDSIGHT_API_EMBEDDINGS_ZEROENTROPY_DIMENSIONS=1280
 
@@ -980,7 +980,7 @@ export HINDSIGHT_API_EMBEDDINGS_LITELLM_MODEL=text-embedding-3-small
 
 # LiteLLM SDK (direct, no proxy)
 export HINDSIGHT_API_EMBEDDINGS_PROVIDER=litellm-sdk
-export HINDSIGHT_API_EMBEDDINGS_LITELLM_SDK_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_EMBED_MD_HINDSIGHT_A@@
+export HINDSIGHT_API_EMBEDDINGS_LITELLM_SDK_API_KEY=sk-xxxxxxxxxxxx
 export HINDSIGHT_API_EMBEDDINGS_LITELLM_SDK_MODEL=openai/text-embedding-3-small
 
 # AWS Bedrock (via LiteLLM SDK; credentials come from the environment or an IAM role)
@@ -1095,7 +1095,7 @@ export HINDSIGHT_API_RERANKER_LOCAL_MODEL=cross-encoder/ms-marco-MiniLM-L-6-v2
 
 # Cohere
 export HINDSIGHT_API_RERANKER_PROVIDER=cohere
-export HINDSIGHT_API_COHERE_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_COHERE_API_KEY=your-api-key
 export HINDSIGHT_API_RERANKER_COHERE_MODEL=rerank-english-v3.0
 
 # Cohere-compatible endpoint (Azure AI Foundry, Jina, Voyage, self-hosted BGE, ...)
@@ -1105,23 +1105,23 @@ export HINDSIGHT_API_RERANKER_COHERE_MODEL=rerank-english-v3.0
 #   {"model","query","documents","return_documents":false}
 #   -> {"results":[{"index","relevance_score"}, ...]}
 export HINDSIGHT_API_RERANKER_PROVIDER=cohere
-export HINDSIGHT_API_RERANKER_COHERE_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_RERANKER_COHERE_API_KEY=your-api-key
 export HINDSIGHT_API_RERANKER_COHERE_MODEL=rerank-v3.5  # whatever model the endpoint serves
 export HINDSIGHT_API_RERANKER_COHERE_BASE_URL=https://your-endpoint.example/rerank
 
 # ZeroEntropy (state-of-the-art accuracy)
 export HINDSIGHT_API_RERANKER_PROVIDER=zeroentropy
-export HINDSIGHT_API_RERANKER_ZEROENTROPY_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_RERANKER_ZEROENTROPY_API_KEY=your-api-key
 export HINDSIGHT_API_RERANKER_ZEROENTROPY_MODEL=zerank-2  # default, can omit
 
 # SiliconFlow (Cohere-compatible /rerank endpoint)
 export HINDSIGHT_API_RERANKER_PROVIDER=siliconflow
-export HINDSIGHT_API_RERANKER_SILICONFLOW_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_RERANKER_SILICONFLOW_API_KEY=your-api-key
 export HINDSIGHT_API_RERANKER_SILICONFLOW_MODEL=BAAI/bge-reranker-v2-m3  # default, can omit
 
 # Alibaba Cloud DashScope (qwen3-rerank)
 export HINDSIGHT_API_RERANKER_PROVIDER=alibaba
-export HINDSIGHT_API_RERANKER_ALIBABA_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_DEVELOPER_MODELS_MD_HINDS_13@@
+export HINDSIGHT_API_RERANKER_ALIBABA_API_KEY=your-dashscope-api-key
 export HINDSIGHT_API_RERANKER_ALIBABA_MODEL=qwen3-rerank  # default, can omit
 
 # TEI (self-hosted)

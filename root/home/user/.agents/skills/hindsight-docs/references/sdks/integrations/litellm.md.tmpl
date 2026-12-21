@@ -76,7 +76,7 @@ hindsight_litellm.configure(
     hindsight_api_url="http://localhost:8888",  # Hindsight API server URL
 
     # Optional - Authentication
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@",        # API key for Hindsight authentication
+    api_key="your-api-key",        # API key for Hindsight authentication
 
     # Optional - Memory behavior
     store_conversations=True,      # Store conversations after LLM calls
@@ -338,7 +338,7 @@ if debug:
     print(f"Mode: {debug.mode}")           # "reflect" or "recall"
     print(f"Injected: {debug.injected}")   # True/False
     print(f"Results: {debug.results_count}")
-    print(f"Memory context:\n{debug.@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_LANGGRA_2@@}")
+    print(f"Memory context:\n{debug.memory_context}")
     if debug.error:
         print(f"Error: {debug.error}")
 ```

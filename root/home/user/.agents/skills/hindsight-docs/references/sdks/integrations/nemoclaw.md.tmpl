@@ -15,7 +15,7 @@ NemoClaw runs [OpenClaw](https://openclaw.ai) inside an OpenShell sandbox with c
 ```bash
 npx @vectorize-io/hindsight-nemoclaw setup \
   --sandbox my-assistant \
-  --api-token <@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@> \
+  --api-token <your-api-key> \
   --bank-prefix my-sandbox
 ```
 
@@ -105,7 +105,7 @@ openclaw plugins install @vectorize-io/hindsight-openclaw
         "enabled": true,
         "config": {
           "hindsightApiUrl": "https://api.hindsight.vectorize.io",
-          "hindsightApiToken": "<@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@>",
+          "hindsightApiToken": "<your-api-key>",
           "llmProvider": "claude-code",
           "dynamicBankId": false,
           "bankIdPrefix": "my-sandbox"

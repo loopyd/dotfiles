@@ -28,7 +28,7 @@ Or configure manually:
 ```bash
 hermes config set memory.provider hindsight
 # Add your key and the API endpoint
-echo "HINDSIGHT_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_GROK_BU_2@@" >> ~/.hermes/.env
+echo "HINDSIGHT_API_KEY=your-key" >> ~/.hermes/.env
 echo "HINDSIGHT_API_URL=https://api.hindsight.vectorize.io" >> ~/.hermes/.env
 ```
 
@@ -71,7 +71,7 @@ Connect to Hindsight Cloud at `https://api.hindsight.vectorize.io`. Get an API k
 {
   "mode": "cloud",
   "api_url": "https://api.hindsight.vectorize.io",
-  "api_key": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_ZCODE_M@@",
+  "api_key": "hsk_your_token",
   "bank_id": "hermes"
 }
 ```
@@ -84,7 +84,7 @@ Runs an embedded Hindsight server with built-in PostgreSQL. Requires an LLM API 
 {
   "mode": "local",
   "llm_provider": "groq",
-  "llm_api_key": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_HERMES__2@@"
+  "llm_api_key": "your-groq-key"
 }
 ```
 

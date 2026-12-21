@@ -289,7 +289,7 @@ If you need explicit tag-based filtering on entity-like values, use **entity lab
 # Bank config: entity label group with tag: true
 {
     "entity_labels": [{
-        "key": "@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_FAQ_MD_KEY@@",
+        "key": "user",
         "type": "text",
         "tag": True,
         "description": "The user this memory belongs to"
@@ -319,7 +319,7 @@ If your bank mixes different shapes of memory (e.g., concise rules and detailed 
 
 1. Define a label group on the bank with `tag: true` and a controlled vocabulary (e.g., `rule` vs `procedure`)
 2. Retain normally — the LLM classifies each extracted fact automatically
-3. Pass `tags=["@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_BEST_PRACTICES_MD_KEY_3@@:rule"]` and `tags_match="any_strict"` at recall time to deterministically include only matching memories
+3. Pass `tags=["memory_type:rule"]` and `tags_match="any_strict"` at recall time to deterministically include only matching memories
 
 This is a SQL-level filter applied before ranking, not a scoring signal — the excluded memories never enter the retrieval pipeline. This is more reliable than adjusting ranking weights, which only nudge continuous scores and cannot guarantee ordering.
 

@@ -90,7 +90,7 @@ from hindsight_haystack import configure
 
 configure(
     hindsight_api_url="http://localhost:8888",
-    api_key="@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@",
+    api_key="your-api-key",
     budget="mid",
     tags=["source:haystack"],
     context="my-app",
@@ -118,6 +118,6 @@ A running Hindsight instance:
 
 ```bash
 pip install hindsight-all
-export HINDSIGHT_API_LLM_API_KEY=@@DOTFILES:SECRET_AGENTS_SKILLS_HINDSIGHT_DOCS_REFERENCES_SDKS_INTEGRATIONS_VAPI_MD_3@@
+export HINDSIGHT_API_LLM_API_KEY=your-api-key
 hindsight-api  # starts on http://localhost:8888
 ```
