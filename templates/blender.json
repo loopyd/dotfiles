@@ -1,0 +1,10 @@
+{
+  "extensions": [
+    {
+      "id": "looptools",
+      "version": "4.7.7",
+      "enabled": true,
+      "sha256": "ff1ca3b3fff73094379da8b1fa2c1acbc9d88d26b7dfc73bb9de5941a6b50108"
+    }
+  ]
+}

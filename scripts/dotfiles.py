@@ -117,6 +117,13 @@ def main():
     if missing:
         raise ValueError('Missing private values; no files written')
     rendered = [(entry, target, materialize(text, values, target)) for entry, target, text in plans]
+    if (home / '.local/state/dotfiles/lifecycle/blender.json').is_file():
+        from blender import codex_block
+        for index, (entry, target, text) in enumerate(rendered):
+            if entry['target'] == '.codex/config.toml':
+                text += codex_block(home)
+                tomllib.loads(text)
+                rendered[index] = (entry, target, text)
     link_plans = []
     for entry in manifest['symlinks']:
         target = beneath(home, entry['target'])

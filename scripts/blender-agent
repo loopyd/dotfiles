@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export BLENDER_MCP_DISABLE_TELEMETRY=1
+runtime="$HOME/.local/lib/dotfiles/blender_chat.py"
+case "${1:-ensure}" in
+    mcp|tools|call) exec uv run --no-project --with mcp-for-blender==2.7.0 python -B "$runtime" "$@" ;;
+    *) exec python3 -B "$runtime" "$@" ;;
+esac

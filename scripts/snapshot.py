@@ -167,6 +167,8 @@ def reason(path, is_dir=False):
         return None
     skill_asset = parts[:2] == ('.agents', 'skills')
     skill_document = skill_asset and path.suffix.lower() == '.md'
+    if parts == ('.agents', 'skills', 'blender-skills', 'LICENSE'):
+        return None
     if not skill_document and any(word in name for word in ('history', 'recent', 'session', 'cookie', 'usage', 'license', 'request-details', 'login data', 'model_catalog', 'models_cache')):
         return 'history/identity/runtime'
     if name in {'auth.json', 'installation_id', 'machine-id', 'jwt-secret', '.netrc', '.npmrc', '.pypirc'} or name.startswith(('id_rsa', 'id_ed25519')):
@@ -317,6 +319,9 @@ def capture(args):
         if game_document(relative, text):
             exclusions['game launcher'] += 1
             continue
+        if str(relative) == '.codex/config.toml':
+            from blender import codex_block
+            text = text.replace(codex_block(home), '', 1)
         text = clean_document(relative, text)
         scrubber.inspect(text, str(relative))
         collected[str(relative)] = (text, bool(source.stat().st_mode & stat.S_IXUSR))

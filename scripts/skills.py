@@ -21,12 +21,12 @@ def unreadable(error):
     raise error
 
 
-def plan(home, repo, values):
+def plan(home, repo, values, roots=ROOTS):
     scrubber = Scrubber(home)
     scrubber.values.update({key: value for key, value in values.items() if isinstance(value, str)})
     collected = {}
     excluded = []
-    for prefix in ROOTS:
+    for prefix in roots:
         base = beneath(home, prefix)
         if not base.is_dir() or base.is_symlink():
             raise ValueError('Missing or symlink source directory: ' + prefix)
@@ -125,16 +125,20 @@ def main():
     parser.add_argument('--repo', type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument('--values', type=Path, default=Path.home() / '.config/dotfiles/values.json')
     parser.add_argument('--dry-run', action='store_true')
+    parser.add_argument('--blender', action='store_true', help='Limit sync or check to the installed Blender skill pack')
     parser.add_argument('--prune', action='store_true', help='Remove captured files deleted upstream; preserve repository-authored Codex metadata')
     args = parser.parse_args()
     home, repo, values_path = args.home.resolve(), args.repo.resolve(), args.values.resolve()
+    roots = ('.agents/skills/blender-skills',) if args.blender else ROOTS
+    if args.action == 'backup' and args.blender:
+        parser.error('--blender applies only to sync and check')
     if args.action == 'backup':
         print(json.dumps(archive(home, dry_run=args.dry_run), indent=2))
         return
     if values_path.is_relative_to(repo) or any((p / '.git').exists() for p in values_path.parents):
         parser.error('Private values must remain outside Git working trees')
     values = json.loads(values_path.read_text()) if values_path.exists() else {}
-    outputs, additions, excluded = plan(home, repo, values)
+    outputs, additions, excluded = plan(home, repo, values, roots)
     manifest_path = beneath(repo, 'templates/manifest.json')
     manifest = json.loads(manifest_path.read_text())
     if manifest.get('format') != 1:
@@ -145,7 +149,7 @@ def main():
     changed = [source for source, (text, entry) in outputs.items()
                if not (repo / source).exists() or (repo / source).read_text() != text or entries.get(source) != entry]
     retained = sorted(source for source, entry in entries.items()
-                      if any(entry['target'].startswith(prefix + '/') for prefix in ROOTS) and source not in outputs)
+                      if any(entry['target'].startswith(prefix + '/') for prefix in roots) and source not in outputs)
     removed = [source for source in retained
                if not source.endswith('/agents/openai.yaml.tmpl')
                and not entries[source]['target'].startswith('.agents/skills/openspec-')

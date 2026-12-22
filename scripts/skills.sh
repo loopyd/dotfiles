@@ -9,13 +9,14 @@ source "${SCRIPT_DIR}/delib.sh"
 
 usage() {
     cat <<'EOF'
-Usage: ./scripts/skills.sh <sync|check|backup> [--dry-run] [--prune]
+Usage: ./scripts/skills.sh <sync|check|backup> [--dry-run] [--prune] [--blender]
 
 Maintain the shared skills captured under root/home/user/.agents/skills.
   sync    Capture ~/.agents/skills and ~/.pi/agent/agents into templates
   check   Fail when either capture is stale (with --prune: also upstream deletions)
   backup  Zip every live skill into ~/.agents/skills/archive/<skill>.zip
 
+--blender limits sync and check to the installed Blender skill pack.
 Options are forwarded to scripts/skills.py; --prune applies to sync and check only.
 EOF
 }

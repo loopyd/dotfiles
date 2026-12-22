@@ -30,7 +30,7 @@ Installer integrity checks stay environment-driven via pinned `*_SHA256` values 
 
 ## Configuration templates
 
-Games are outside deployment scope. Game/server configs, launchers, emulator settings and game package entries are excluded from capture and restoration, including Unity Horizon/DreadZone and Steam; system-package installs reject APT's `games` section. Graphics drivers, developer tools, audio config and unrelated Horizon-named themes/effects remain supported. Exclusions never uninstall games or alter live configuration. Blender, Ghidra, REAPER and Ollama are also out of scope.
+Games are outside deployment scope. Game/server configs, launchers, emulator settings and game package entries are excluded from capture and restoration, including Unity Horizon/DreadZone and Steam; system-package installs reject APT's `games` section. Graphics drivers, developer tools, audio config and unrelated Horizon-named themes/effects remain supported. Exclusions never uninstall games or alter live configuration. Ghidra, REAPER and Ollama are also out of scope. Blender has a separate opt-in installer.
 
 The snapshot holds user settings from `.config`, terminal/shell files, Codex config and rules, `.agents` skills, authored Pi agents, Hindsight integration settings, authored local launchers, desktop entries and user systemd units. 9router's configuration tables are private renderer values, not a live database in Git.
 
@@ -178,6 +178,32 @@ Successful component installs record their declared payload files and packages i
 ### Codex configuration
 
 The default Codex model is GPT-6.1 Sol at `xhigh`. Native compaction starts at 220,000 total tokens. Each tool result has an 8,000-token history limit.
+
+### Blender for Codex and Pi
+
+Run as the desktop user with uv installed. On a new machine, restore user tools and Pi settings first, including `pi-mcp-adapter`. Add `--with-blender` to bootstrap or select Blender alone.
+
+```sh
+./bootstrap.sh install --only blender
+./bootstrap.sh check --only blender
+```
+
+Restart Codex or reload Pi after installation. Ask `$blender-director` in Codex or `/skill:blender-director` in Pi to inspect a scene. The director runs its bundled Bash helper to check the current chat and launch `blender-agent` when needed. Open only trusted files.
+
+Each chat gets its own Blender window and a dynamically allocated loopback port. Codex supplies its thread ID. The Pi extension supplies the session ID on startup, reload and session changes. The helper verifies the process and probes the bridge before reuse. The native `blender_session_status` tool must match the helper's PID and port. If the MCP host omits the chat ID, the helper can run MCP calls directly from the chat shell. Missing identity stops the launcher. These checks prevent accidental crossover between chats under one desktop account. Processes with full access to that account can still read its runtime files.
+
+From the chat shell, `blender-agent status` checks readiness, `blender-agent ensure [file.blend]` starts or reuses the window and `blender-agent detach` disconnects the bridge without closing unsaved work. The bridge stays available for follow-ups until detach or window close. Ordinary Blender launches stay unchanged. The [MCP for Blender](https://github.com/ahujasid/blender-mcp) 2.7.0 package supplies the session-only add-on. A warning that it is absent from the preferences directory is expected.
+
+The [Blender skill pack](https://github.com/arjun988/blender-skills/tree/7b6c2b12b00c9774d4e504f785db32ce9761f250) lives in `~/.agents/skills/blender-skills/`. Edit the installed copy, then run the following commands to save and verify just this pack. The dotfiles renderer restores all 95 skills, shared references, helper and license. The Blender installer fills missing files and preserves local edits.
+
+```sh
+./scripts/skills.sh sync --blender
+./scripts/skills.sh check --blender --prune
+```
+
+Run `./scripts/blender.sh capture` after changing Blender.org add-ons. It records only installed add-on IDs, versions, catalog checksums and enabled states in `templates/blender.json`. The initial selection is LoopTools 4.7.7 enabled. Setup checks downloads before installation, leaves unlisted add-ons alone, and stops on version conflicts. Binary preferences, recent files, caches and runtime connection details stay outside the repository.
+
+The installer reuses Blender 5.0.1 in `/usr/local/blender` or restores the checksum-pinned Linux x64 archive there. It checks the system link `/usr/bin/blender` to `blender-launcher`, the user link `~/.local/bin/blender` to the binary, both desktop entries and the user icon. Generic package capture excludes Blender to avoid a second installation. Use `./bootstrap.sh update --only blender` to reapply the pins. Removal with `./bootstrap.sh uninstall --only blender` verifies the receipt and removes managed runtime files and agent entries. It retains pre-existing Blender files, shared skills and extension preferences.
 
 ### Shared skills and agents
 

@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+agent="$HOME/.local/bin/blender-agent"
+case "${1:-ensure}" in
+    ensure)
+        if state=$("$agent" status); then
+            [[ $# -lt 2 ]] || { echo "Window already open. Verify current file first." >&2; exit 1; }
+            printf '%s\n' "$state"
+            exit 0
+        else
+            result=$?
+        fi
+        [[ "$result" == 3 ]] || exit "$result"
+        exec "$agent" ensure "${@:2}" ;;
+    status|tools|call|detach) exec "$agent" "$@" ;;
+    *) echo "Usage: blender.sh [status|ensure [file.blend]|tools [name]|call name|detach]" >&2; exit 2 ;;
+esac
