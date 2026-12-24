@@ -4559,7 +4559,7 @@
       "source": "root/home/user/.config/easyllama/deployment.json.tmpl",
       "target": ".config/easyllama/deployment.json",
       "mode": "0600",
-      "sha256": "333a6cee975f644290822a3d1fd06875ec6382438271967616fc302247778109"
+      "sha256": "6d6c40b969c32d738ea3c4d0aacf1abf8c4d63ec1cfab2a495078205cd2c8b07"
     },
     {
       "source": "root/home/user/.config/easyllama/native/chat_template/qwen3.5.jinja.tmpl",
@@ -4655,13 +4655,13 @@
       "source": "root/home/user/.config/easyllama/native/config/config.qwen.yml.tmpl",
       "target": ".config/easyllama/native/config/config.qwen.yml",
       "mode": "0600",
-      "sha256": "cdd9b45b835d8ee07c0b209359a69d66b49f7a55045bb6f7caaf7884d9e70811"
+      "sha256": "4e571098465ea9386b289948188a78d59e5fcd4806b98010b0544549df78c9c0"
     },
     {
       "source": "root/home/user/.config/easyllama/native/config/config.qwen.yml.example.tmpl",
       "target": ".config/easyllama/native/config/config.qwen.yml.example",
       "mode": "0600",
-      "sha256": "cdd9b45b835d8ee07c0b209359a69d66b49f7a55045bb6f7caaf7884d9e70811"
+      "sha256": "4e571098465ea9386b289948188a78d59e5fcd4806b98010b0544549df78c9c0"
     },
     {
       "source": "root/home/user/.config/easyllama/native/config/config.spiritbuun.yml.tmpl",
