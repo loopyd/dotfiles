@@ -36,6 +36,16 @@ return {
 					["<C-Space>"] = cmp.mapping.complete(),
 					["<C-e>"] = cmp.mapping.abort(),
 					["<CR>"] = cmp.mapping.confirm({ select = true }),
+					-- Esc dismisses the suggestion menu when it is open and
+					-- keeps insert mode; with no menu open it falls through
+					-- to the normal mode switch.
+					["<Esc>"] = function(fallback)
+						if cmp.visible() then
+							cmp.abort()
+						else
+							fallback()
+						end
+					end,
 				}),
 				sources = cmp.config.sources({
 					{ name = "nvim_lsp" },

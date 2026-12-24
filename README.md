@@ -168,7 +168,7 @@ Successful component installs record their declared payload files and packages i
 - `scripts/hindsight.sh` installs the pinned CLI/runtime and activates the captured Docker-backed user units (details below).
 - `scripts/core.sh` installs base apt tooling and fish.
 - `scripts/gh.sh` configures the official GitHub CLI apt repo and installs `gh`.
-- `scripts/neovim.sh` builds and installs latest tagged Neovim from source.
+- `scripts/neovim.sh` builds and installs latest tagged Neovim from source. The captured configuration adds mouse support, a quit-all-panes command, buffer tabs, and `llama.vim` completion against a local EasyLlama model.
 - `scripts/docker.sh` configures official Docker apt repo and installs Docker Engine packages.
 - `scripts/nvidia.sh` installs and configures NVIDIA Container Toolkit for Docker.
 - `scripts/8bitdo.sh` provides optional controller setup.

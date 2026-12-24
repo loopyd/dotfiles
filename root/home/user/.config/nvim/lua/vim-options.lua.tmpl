@@ -4,3 +4,34 @@ vim.cmd("set softtabstop=2")
 vim.cmd("set shiftwidth=2")
 vim.g.mapleader = " "
 vim.g.localleader = "\\"
+-- Full mouse support in every mode: click-to-position, drag selection,
+-- wheel scroll and split resize. Alacritty already forwards mouse events
+-- (mouse.enabled = true, hide_when_typing = true, middle-click paste).
+vim.o.mouse = "a"
+-- Mirror selections, yanks and deletes into the system clipboard so mouse
+-- copy/paste interoperates with the rest of the desktop (xclip on X11).
+vim.o.clipboard = "unnamedplus"
+-- One status bar across the bottom of the screen: every window (including
+-- the left file explorer) carries its segment of the same bottom row, so
+-- the bar stays a single full-width line whether the tree is open or not.
+vim.o.laststatus = 3
+-- Baseline options referenced from nvim-lua/kickstart.nvim (a well-known,
+-- easy-to-use configuration): smart case-insensitive search, splits open
+-- right/below, always-reserved sign column, cursor line, scroll margin,
+-- visible tabs/trailing whitespace, and persistent undo kept out of the
+-- project tree.
+vim.o.ignorecase = true
+vim.o.smartcase = true
+vim.o.splitright = true
+vim.o.splitbelow = true
+vim.o.signcolumn = "yes"
+vim.o.cursorline = true
+vim.o.scrolloff = 10
+vim.o.list = true
+vim.opt.listchars = { tab = "» ", trail = "·", nbsp = "␣" }
+vim.o.undofile = true
+local undodir = vim.fn.stdpath("state") .. "/undo"
+if vim.fn.isdirectory(undodir) == 0 then
+  vim.fn.mkdir(undodir, "p")
+end
+vim.o.undodir = undodir

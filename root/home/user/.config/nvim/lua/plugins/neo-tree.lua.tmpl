@@ -11,7 +11,18 @@ return {
     },
     lazy = false,
     config = function()
-      vim.keymap.set('n', '<C-n>', ':Neotree filesystem reveal left<CR>')
+      -- <C-n> toggles the file explorer: reveal/focus it when closed,
+      -- close it when open. (Inside the tree, neo-tree's default `q`
+      -- also closes the window.)
+      vim.keymap.set('n', '<C-n>', function()
+        for _, w in ipairs(vim.api.nvim_list_wins()) do
+          if vim.bo[vim.api.nvim_win_get_buf(w)].filetype == 'neo-tree' then
+            require('neo-tree.command').execute({ action = 'close' })
+            return
+          end
+        end
+        vim.cmd('Neotree filesystem reveal left')
+      end, { desc = 'Toggle file explorer' })
     end,
   }
 }

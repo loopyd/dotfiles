@@ -1,0 +1,23 @@
+-- Local LLM code completion via llama.vim (ggml-org), backed by the
+-- EasyLlama Qwen profile: fill-in-the-middle ghost text from the
+-- qwen2.5-coder model served through the llama-swap proxy.
+-- The proxy API key is a credential: the template carries a
+-- @@DOTFILES marker and the private values file supplies it at render
+-- time, so the repository never stores the secret.
+return {
+  {
+    "ggml-org/llama.vim",
+    init = function()
+      vim.g.llama_config = {
+        endpoint_fim = "http://127.0.0.1:8080/infill",
+        endpoint_inst = "http://127.0.0.1:8080/v1/chat/completions",
+        model_fim = "qwen2.5-coder",
+        model_inst = "qwen2.5-coder",
+        api_key = "@@DOTFILES:SECRET_EASYLLAMA_CONFIG_JSON_API_KEY@@",
+        -- Friendly defaults: auto FIM on idle, <Tab> accepts, <S-Tab>
+        -- accepts the line, <leader>llf re-triggers manually.
+        show_info = 0,
+      }
+    end,
+  },
+}

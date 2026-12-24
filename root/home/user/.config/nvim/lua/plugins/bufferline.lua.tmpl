@@ -1,0 +1,36 @@
+-- Tab-based file interface: bufferline renders every open file as a tab
+-- across the top of the editor, offset past the neo-tree explorer column
+-- so the bar sits over the open editor area. Mouse: left click switches,
+-- middle click closes; <S-h>/<S-l> cycle tabs.
+return {
+  {
+    'akinsho/bufferline.nvim',
+    version = '*',
+    dependencies = { 'nvim-tree/nvim-web-devicons' },
+    lazy = false,
+    opts = {
+      options = {
+        mode = 'buffers',
+        numbers = 'none',
+        always_show_bufferline = true,
+        show_buffer_close_icons = true,
+        close_command = 'bdelete! %d',
+        left_mouse_command = 'buffer %d',
+        middle_mouse_command = 'bdelete! %d',
+        indicator = { style = 'underline' },
+        diagnostics = 'nvim_lsp',
+        max_name_length = 18,
+        max_prefix_length = 15,
+        tab_size = 18,
+        persist_buffer_sort = true,
+        offsets = {
+          { filetype = 'neo-tree', text = ' Files', text_align = 'left' },
+        },
+      },
+    },
+    keys = {
+      { '<S-l>', '<cmd>BufferLineCycleNext<cr>', desc = 'Next file tab' },
+      { '<S-h>', '<cmd>BufferLineCyclePrev<cr>', desc = 'Previous file tab' },
+    },
+  },
+}

@@ -2969,13 +2969,13 @@
       "source": "root/home/user/.config/nvim/init.lua.tmpl",
       "target": ".config/nvim/init.lua",
       "mode": "0600",
-      "sha256": "94e2335e098d23c0b5b66c33af4d9108bbe91f59288abb857b6c1197ceb7923a"
+      "sha256": "ee1b0e37d18a6185847281221e9508cf4a8211e64a77345b0a3c1953f15fed84"
     },
     {
       "source": "root/home/user/.config/nvim/lazy-lock.json.tmpl",
       "target": ".config/nvim/lazy-lock.json",
       "mode": "0600",
-      "sha256": "926c5b79e1c84101ad6a0147d7aa77c6a0cc993e6c536cc8e3b402c8598009f3"
+      "sha256": "5414c135078f8180eb82b6f884db06cb37096a4fd84346cd5c2d51c6910ca386"
     },
     {
       "source": "root/home/user/.config/nvim/lua/config/lazy.lua.tmpl",
@@ -2984,10 +2984,28 @@
       "sha256": "6e0d9fa417ebb6c82286f164473d06ecefe9efc22f55b5774eb4be82d9cc4137"
     },
     {
+      "source": "root/home/user/.config/nvim/lua/config/keymaps.lua.tmpl",
+      "target": ".config/nvim/lua/config/keymaps.lua",
+      "mode": "0600",
+      "sha256": "f08ac7cdbe73b3430b22cd8361c1d54849ba5b09b616d2134211d6a883751462"
+    },
+    {
+      "source": "root/home/user/.config/nvim/lua/plugins/bufferline.lua.tmpl",
+      "target": ".config/nvim/lua/plugins/bufferline.lua",
+      "mode": "0600",
+      "sha256": "d65a9ef5c980ed095848c46bd5c3006c408d0f61b84e1884934dd38ad12d1a34"
+    },
+    {
+      "source": "root/home/user/.config/nvim/lua/plugins/llama.lua.tmpl",
+      "target": ".config/nvim/lua/plugins/llama.lua",
+      "mode": "0600",
+      "sha256": "e0396077106275b88a86b9860acdc32572c98597422129e2b6620feff12b2c03"
+    },
+    {
       "source": "root/home/user/.config/nvim/lua/plugins/completions.lua.tmpl",
       "target": ".config/nvim/lua/plugins/completions.lua",
       "mode": "0600",
-      "sha256": "a3de5669521c0d69afd7252870f10a529fe73b13a05cc423ae3e7e70056d0882"
+      "sha256": "625bc886f97da36e1cc2b59bed0062a19bd4c1db775db4b63c54ba5b708d7bf8"
     },
     {
       "source": "root/home/user/.config/nvim/lua/plugins/debugging.lua.tmpl",
@@ -3017,7 +3035,7 @@
       "source": "root/home/user/.config/nvim/lua/plugins/neo-tree.lua.tmpl",
       "target": ".config/nvim/lua/plugins/neo-tree.lua",
       "mode": "0600",
-      "sha256": "00945508ac2b4668941ba7d3182656c4911d3c400626a0dd104a40fcc26683f4"
+      "sha256": "07615344688a581a1de58ba79781349d1853613a0b33160affd928a19b42568c"
     },
     {
       "source": "root/home/user/.config/nvim/lua/plugins/none-ls.lua.tmpl",
@@ -3041,7 +3059,7 @@
       "source": "root/home/user/.config/nvim/lua/vim-options.lua.tmpl",
       "target": ".config/nvim/lua/vim-options.lua",
       "mode": "0600",
-      "sha256": "4a184baf0b6501a56ca8d22cdcfa20abf06a86105ccd8cedbbb18dc3b8980580"
+      "sha256": "d75a491025cd213ce6e26985234c47cd0d1acf78abfc6eb329ca8a9e657ab431"
     },
     {
       "source": "root/home/user/.config/nvtop/interface.ini.tmpl",

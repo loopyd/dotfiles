@@ -1,0 +1,43 @@
+-- Friendly keymaps and commands, referencing the conventions of
+-- nvim-lua/kickstart.nvim (a well-known, easy-to-use configuration).
+local map = vim.keymap.set
+
+-- The quit command closes every pane: <leader>q quits all windows and tabs
+-- (prompting for unsaved changes); :Q is the same command, :Q! forces.
+map("n", "<leader>q", "<cmd>qa<cr>", { desc = "Quit: close all panes" })
+vim.api.nvim_create_user_command("Q", function(opts)
+  vim.cmd("qa" .. (opts.bang and "!" or ""))
+end, { bang = true, desc = "Quit: close all panes" })
+
+-- Clear the search highlight with Escape.
+map("n", "<Esc>", "<cmd>nohlsearch<cr>", { desc = "Clear search highlight" })
+
+-- Diagnostic navigation: jump between diagnostics and show them inline.
+map("n", "[d", function()
+  vim.diagnostic.jump({ count = -1, float = true })
+end, { desc = "Previous diagnostic" })
+map("n", "]d", function()
+  vim.diagnostic.jump({ count = 1, float = true })
+end, { desc = "Next diagnostic" })
+map("n", "<leader>e", vim.diagnostic.open_float, { desc = "Diagnostic details" })
+
+-- Move focus between split panes with Ctrl+h/j/k/l.
+map("n", "<C-h>", "<C-w><C-h>", { desc = "Focus left window" })
+map("n", "<C-l>", "<C-w><C-l>", { desc = "Focus right window" })
+map("n", "<C-j>", "<C-w><C-j>", { desc = "Focus lower window" })
+map("n", "<C-k>", "<C-w><C-k>", { desc = "Focus upper window" })
+
+-- Leave a terminal job easily.
+map("t", "<Esc><Esc>", "<C-\\><C-n>", { desc = "Exit terminal mode" })
+
+-- Paste over a visual selection without yanking it into the register.
+map("x", "p", '"_dP', { desc = "Paste without yanking" })
+
+-- Briefly highlight yanked text so copies are visible.
+vim.api.nvim_create_autocmd("TextYankPost", {
+  desc = "Highlight when yanking (copying) text",
+  group = vim.api.nvim_create_augroup("dotfiles-highlight-yank", { clear = true }),
+  callback = function()
+    vim.hl.on_yank()
+  end,
+})
