@@ -15,6 +15,10 @@ vim.o.clipboard = "unnamedplus"
 -- the left file explorer) carries its segment of the same bottom row, so
 -- the bar stays a single full-width line whether the tree is open or not.
 vim.o.laststatus = 3
+-- Keep buffers alive when their window closes: closing one file (tab row
+-- close icon, :bd) deletes only that buffer and the window switches to
+-- the next remaining buffer instead of tearing down the whole editor.
+vim.o.hidden = true
 -- Baseline options referenced from nvim-lua/kickstart.nvim (a well-known,
 -- easy-to-use configuration): smart case-insensitive search, splits open
 -- right/below, always-reserved sign column, cursor line, scroll margin,

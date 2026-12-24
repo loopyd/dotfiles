@@ -3059,7 +3059,7 @@
       "source": "root/home/user/.config/nvim/lua/vim-options.lua.tmpl",
       "target": ".config/nvim/lua/vim-options.lua",
       "mode": "0600",
-      "sha256": "d75a491025cd213ce6e26985234c47cd0d1acf78abfc6eb329ca8a9e657ab431"
+      "sha256": "a84d76261aa6059b83bfa5c51693680c00d97782c4e572765aff645ca94bfd9c"
     },
     {
       "source": "root/home/user/.config/nvtop/interface.ini.tmpl",
