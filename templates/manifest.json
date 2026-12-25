@@ -2885,7 +2885,7 @@
       "source": "root/home/user/.config/hindsight/server.env.tmpl",
       "target": ".config/hindsight/server.env",
       "mode": "0600",
-      "sha256": "2cce2ff8908da349b1e2f648becf4355292e2f89b9b5155ec455baf23119f363"
+      "sha256": "da5dab5498aa0cb64f560263bd4cc0bee4d6baf67fc85013d2de2a5b90d103b9"
     },
     {
       "source": "root/home/user/.config/htop/htoprc.tmpl",
