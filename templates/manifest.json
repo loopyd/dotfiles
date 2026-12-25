@@ -2975,7 +2975,7 @@
       "source": "root/home/user/.config/nvim/lazy-lock.json.tmpl",
       "target": ".config/nvim/lazy-lock.json",
       "mode": "0600",
-      "sha256": "5414c135078f8180eb82b6f884db06cb37096a4fd84346cd5c2d51c6910ca386"
+      "sha256": "6503e57ee935390f096c0c3ecae950c9b15e862240f99f850bb49918e3d8b4de"
     },
     {
       "source": "root/home/user/.config/nvim/lua/config/lazy.lua.tmpl",
@@ -3035,7 +3035,7 @@
       "source": "root/home/user/.config/nvim/lua/plugins/neo-tree.lua.tmpl",
       "target": ".config/nvim/lua/plugins/neo-tree.lua",
       "mode": "0600",
-      "sha256": "07615344688a581a1de58ba79781349d1853613a0b33160affd928a19b42568c"
+      "sha256": "75ffed5a85eebb22ba579dfa342d6a4c3ce0b8d363a26d56ba749fc04879553e"
     },
     {
       "source": "root/home/user/.config/nvim/lua/plugins/none-ls.lua.tmpl",

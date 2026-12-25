@@ -10,7 +10,15 @@ return {
       "3rd/image.nvim",
     },
     lazy = false,
-    config = function()
+    opts = {
+      trash = {
+        -- System trash: gio when available, otherwise neo-tree's built-in
+        -- XDG freedesktop trasher. Both support undo (u) and restore (U).
+        command = nil,
+      },
+    },
+    config = function(_, opts)
+      require('neo-tree').setup(opts)
       -- <C-n> toggles the file explorer: reveal/focus it when closed,
       -- close it when open. (Inside the tree, neo-tree's default `q`
       -- also closes the window.)
@@ -23,6 +31,13 @@ return {
         end
         vim.cmd('Neotree filesystem reveal left')
       end, { desc = 'Toggle file explorer' })
+      -- Trash integration (neo-tree native): in the tree, T moves the
+      -- selection to the trash, u undoes the most recent trash operation,
+      -- and U restores a selection from inside the trash bin. <leader>nt
+      -- opens the bin itself so items can be restored or examined.
+      vim.keymap.set('n', '<leader>nt', function()
+        vim.cmd('Neotree filesystem show ' .. vim.fn.expand('~/.local/share/Trash/files'))
+      end, { desc = 'Open trash bin in tree' })
     end,
   }
 }
